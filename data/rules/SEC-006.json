@@ -1,7 +1,7 @@
 {
   "id": "SEC-006",
   "version": "1.1.3",
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-30",
   "title": {
     "ja": "稼働環境の公開範囲を確認する",
     "en": "Inspect deployed exposure boundaries"
@@ -73,6 +73,7 @@
     "daiichi-life-hr-2026",
     "daiki-suisan-2026",
     "digital-agency-gss-2026",
+    "digital-agency-gss-file-sharing-2026",
     "education-software-dormant-2026",
     "epark-peakmanager-2026",
     "eplus-refund-2026",
@@ -80,6 +81,7 @@
     "france-refrigeration-2026",
     "fukuoka-editable-application-2026",
     "fuso-cloud-storage-2026",
+    "goqsystem-order-data-2026",
     "gyazo-2026",
     "hana-bank-2026",
     "his-thailand-2025",
