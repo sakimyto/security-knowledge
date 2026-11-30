@@ -59,8 +59,8 @@ function scopeErrors(records) {
     errors.push('GoQSystem scope must preserve the operator’s account unit and separate totals')
   }
   const oneImpact = one.claims.find(x => x.topic === 'impact').text
-  if (!/招待.*復旧.*トークン.*単体.*アクセスできず.*乗っ取り.*証拠.*確認していません/.test(oneImpact.ja) ||
-      !/tokens.*invitation.*recovery.*could not grant account access on their own.*no evidence.*takeovers/i.test(oneImpact.en)) {
+  if (!/招待.*復旧.*トークン.*単体.*アクセスできません.*プロビジョニング用トークン.*乗っ取り.*証拠.*確認していません/.test(oneImpact.ja) ||
+      !/tokens.*invitation.*recovery.*could not grant account access on their own.*no internal evidence.*takeovers.*using the exposed account provisioning tokens/i.test(oneImpact.en)) {
     errors.push('1Password impact must include the exposure and limit of the affected tokens')
   }
   return errors

@@ -3,7 +3,7 @@
   "schemaVersion": "1.2.0",
   "catalogVersion": "0.13.0",
   "updatedAt": "2026-11-30",
-  "catalogHash": "78fff4658a3a271584ea7be581c383399ea704c95174e76d93e18b88bcd184e6",
+  "catalogHash": "bd796a0fb90e6992308f63eb394319029ce236cc01f0504a8b4935471f60ce0d",
   "repository": "https://github.com/sakimyto/security-knowledge",
   "locales": [
     "ja",
@@ -14,15 +14,15 @@
       "path": "catalog.json",
       "kind": "catalog",
       "format": "json",
-      "bytes": 965117,
-      "sha256": "23d73cc4fb88bac283201b07c429514f050dd3c781b4f2fdc757f480a290865e"
+      "bytes": 965268,
+      "sha256": "6ec3246c9a50f282c9a64a4a598cbb249c380f1d2e48c876126c391ec6c603d7"
     },
     {
       "path": "index.json",
       "kind": "index",
       "format": "json",
       "bytes": 29082,
-      "sha256": "b785c66f07c15e5372ea24f4670364dd0978110925e1d297c40110e48fe7566a"
+      "sha256": "c81ca16a8dd6ee855c560062816a2703955fe74fa9f46ace4056bd2f0e600064"
     },
     {
       "path": "intake/domestic-20261009.json",
@@ -92,7 +92,7 @@
       "kind": "example",
       "format": "json",
       "bytes": 6775,
-      "sha256": "ceb74df8675b34d460fa86e3c04e8ec9f9dd193a3e1d831779c77378bc0b4e14"
+      "sha256": "66c9396a944bf64512c2063dbbd1cb51d4e761e6d5e44261aab78ca89fe519a4"
     },
     {
       "path": "decision-tasks.jsonl",
@@ -501,31 +501,31 @@
       "path": "incidents.jsonl",
       "kind": "jsonl",
       "format": "jsonl",
-      "bytes": 675835,
-      "sha256": "53f79832b7c5fa14eea0ef76d063492c80ca8d8d7d190e0200adea75565d3973"
+      "bytes": 675986,
+      "sha256": "272a350eb76d2ee8d339a80b83c44ae2758343a41d3924f29b178c40c1636401"
     },
     {
       "path": "incidents/1password-backend-2026.json",
       "kind": "incident",
       "format": "json",
-      "bytes": 4948,
-      "sha256": "3ee204456c5953ad59b91388b7d083e51bfe632e28e78809f89f3109ccc0c5ac"
+      "bytes": 5099,
+      "sha256": "788dcef8b9574f868b1dfa0b2df8ecfc8986ab1666562db4a27e3b89ee87bf8d"
     },
     {
       "path": "incidents/1password-backend-2026.ja.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "ja",
-      "bytes": 2808,
-      "sha256": "a85eec9ad84f96a8ff708994a981c2c97153318ec40ac87837c35a28a56fbe1e"
+      "bytes": 2895,
+      "sha256": "a5f699575148fdbac85ae248e16bfe8b3c005a136fa19a1fea11f3a6de22d20a"
     },
     {
       "path": "incidents/1password-backend-2026.en.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "en",
-      "bytes": 2453,
-      "sha256": "05f43ff4ed74cd04af6c15793643dcfb4c76b15b134ef6faab00118cb68b34e2"
+      "bytes": 2517,
+      "sha256": "16dc55410f1eff24bda16f9c1a51d299981005dde8bec3555cbbccfec99c3007"
     },
     {
       "path": "incidents/2rinkan-api-2026.json",
@@ -4465,8 +4465,8 @@
       "kind": "full-text",
       "format": "text",
       "locale": "ja",
-      "bytes": 506602,
-      "sha256": "28cb089f8661d6127d9ccd5e6b33ff56490e6ed3826f532c6a25b790ef5e51ea"
+      "bytes": 506689,
+      "sha256": "4db016431cbe68124d70ba5a02ff93ce823c7acdf77dce8cead1ad881f5c8e27"
     },
     {
       "path": "start-here.en.md",
@@ -4481,15 +4481,15 @@
       "kind": "full-text",
       "format": "text",
       "locale": "en",
-      "bytes": 456395,
-      "sha256": "e495303207f8f9d984b30dae8b26310adb67530910769917d95fa25d61b782ec"
+      "bytes": 456459,
+      "sha256": "4eac01d1b674cf3c1bab3a726573746492ea2dc27001b4dd850995f122ad33a2"
     },
     {
       "path": "llms.txt",
       "kind": "entry",
       "format": "text",
       "bytes": 2336,
-      "sha256": "96bde9a6ec0a5f61b63f146e97a118a3d7b3f54bcfb1cabeabadcb2549878dad"
+      "sha256": "219e485c65181b35b4baff046f4fcd2ac7ace5ef7dfa87b667596d26594eafb3"
     }
   ],
   "records": [
@@ -4729,7 +4729,7 @@
     {
       "kind": "incident",
       "id": "1password-backend-2026",
-      "hash": "8b31c59f5dbf5caed86bd5369fb525666307aa94e504e899ed4b2bde1e5ca877",
+      "hash": "2ac4947feff874bf710f8fa6540d5600a29180145aa9c63ef7c40c7c3fbe5765",
       "json": "incidents/1password-backend-2026.json",
       "markdown": {
         "ja": "incidents/1password-backend-2026.ja.md",

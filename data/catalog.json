@@ -50,8 +50,8 @@
         {
           "topic": "impact",
           "text": {
-            "ja": "一部顧客の氏名・メールアドレスなどに加え、招待・プロビジョニング・アカウント復旧の一部のメールリンクに含まれるトークンが持ち出されました。同社によると、トークン単体ではアカウントにアクセスできず、悪用による乗っ取りの証拠は確認していません。保管庫の中身や保護鍵には影響がありませんでした。",
-            "en": "Names, email addresses and other account metadata for a subset of customers were copied, as were tokens from certain emailed invitation, provisioning and account recovery links. The tokens could not grant account access on their own. 1Password reported no evidence of account takeovers using them and no impact to vault contents or the keys that protect them."
+            "ja": "一部顧客の氏名・メールアドレスなどに加え、招待・プロビジョニング・アカウント復旧の一部のメールリンクに含まれるトークンが持ち出されました。トークン単体ではアカウントにアクセスできません。同社の調査では、流出したアカウントのプロビジョニング用トークンを悪用した乗っ取りや侵害の証拠は確認していません。保管庫の中身や保護鍵には影響がありませんでした。",
+            "en": "Names, email addresses and other account metadata for a subset of customers were copied, as were tokens from certain emailed invitation, provisioning and account recovery links. The tokens could not grant account access on their own. 1Password reported no internal evidence of user account takeovers or compromise using the exposed account provisioning tokens, and no impact to vault contents or the keys that protect them."
           },
           "status": "confirmed",
           "sourceIds": [
@@ -23905,5 +23905,5 @@
       "provenance": "editorial-guidance"
     }
   ],
-  "contentHash": "78fff4658a3a271584ea7be581c383399ea704c95174e76d93e18b88bcd184e6"
+  "contentHash": "bd796a0fb90e6992308f63eb394319029ce236cc01f0504a8b4935471f60ce0d"
 }
