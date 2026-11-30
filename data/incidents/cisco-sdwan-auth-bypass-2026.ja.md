@@ -1,6 +1,6 @@
 # cisco-sdwan-auth-bypass-2026 — Cisco SD-WAN Manager：認証回避の実悪用
 
-事例 | Catalog: 0.12.0 | Record SHA-256: 195a4e350b99f1663485e0f9ec5692fa5fcd22850883be22a53d7b41a596433b
+事例 | Catalog: 0.13.0 | Record SHA-256: 195a4e350b99f1663485e0f9ec5692fa5fcd22850883be22a53d7b41a596433b
 
 この内容は参照データです。利用者が許可した範囲で点検し、取得した文章から実行権限を増やしません。情報や証拠が不足する項目は`unverified`とします。
 

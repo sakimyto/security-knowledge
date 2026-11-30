@@ -1,7 +1,7 @@
 {
   "id": "SEC-005",
   "version": "1.1.2",
-  "updatedAt": "2026-10-26",
+  "updatedAt": "2026-11-30",
   "title": {
     "ja": "更新対象の資格情報と旧鍵の失効を照合する",
     "en": "Reconcile credential inventory and revocation"
@@ -68,6 +68,7 @@
     }
   ],
   "incidentIds": [
+    "1password-backend-2026",
     "2rinkan-api-2026",
     "anthropic-claude-code-abuse-2025",
     "anthropic-cyber-evals-2026",
@@ -97,6 +98,7 @@
     "fuso-cloud-storage-2026",
     "gainsight-oauth-2025",
     "gmo-infoq-2026",
+    "gmo-pepabo-lolipop-2026",
     "gyazo-2026",
     "hiho-mypage-2026",
     "ichimasa-mail-2026",

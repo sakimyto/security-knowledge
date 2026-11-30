@@ -1,7 +1,7 @@
 {
   "id": "SEC-009",
   "version": "1.2.2",
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-30",
   "title": {
     "ja": "取得・管理操作のログが揃っているか確認する",
     "en": "Inspect coverage of access and administration logs"
@@ -95,6 +95,7 @@
     "dandm-vpn-ransomware-2026",
     "denmark-cpr-2026",
     "digital-agency-gss-2026",
+    "digital-agency-gss-file-sharing-2026",
     "discord-support-vendor-2025",
     "education-software-dormant-2026",
     "en-midcareer-credential-stuffing-2026",
@@ -113,6 +114,8 @@
     "gainsight-oauth-2025",
     "gex-ransomware-2026",
     "gmo-infoq-2026",
+    "gmo-pepabo-lolipop-2026",
+    "goqsystem-order-data-2026",
     "gpoint-2026",
     "gyazo-2026",
     "hana-bank-2026",

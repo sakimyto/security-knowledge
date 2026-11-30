@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.2.0",
-  "version": "0.12.0",
-  "updatedAt": "2026-11-16",
+  "version": "0.13.0",
+  "updatedAt": "2026-11-30",
   "title": {
     "ja": "Security Knowledge — 事故から点検へ",
     "en": "Security Knowledge — From incidents to checks"
@@ -10,10 +10,132 @@
   "repositoryPath": "",
   "license": "MIT",
   "coverage": {
-    "ja": "一次資料を確認した国内外160事例と16点検ルールの選定DBです。公表日が2025-11-16〜2026-11-16の141事例、期間外14事例、公表日不明5事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
-    "en": "A curated database of 160 primary-source records and 16 inspection rules: 141 disclosed during 2025-11-16–2026-11-16, 14 outside and 5 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
+    "ja": "一次資料を確認した国内外164事例と16点検ルールの選定DBです。公表日が2025-11-30〜2026-11-30の142事例、期間外17事例、公表日不明5事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
+    "en": "A curated database of 164 primary-source records and 16 inspection rules: 142 disclosed during 2025-11-30–2026-11-30, 17 outside and 5 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
   },
   "incidents": [
+    {
+      "id": "1password-backend-2026",
+      "organization": "1Password",
+      "title": {
+        "ja": "1Password：バックエンド侵害で一部の顧客アカウント情報が流出",
+        "en": "1Password: backend breach exposed some customer account data"
+      },
+      "summary": {
+        "ja": "従業員の業務用GitHubアカウントへの不正アクセスを起点に、一部の顧客アカウント情報が持ち出されました。同社によると、保管庫の中身と保護鍵に影響はありません。",
+        "en": "An intrusion involving an employee’s corporate GitHub account led to theft of some customer account data. 1Password reported no impact to vault contents or the keys that protect them."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-11-25",
+      "reviewedAt": "2026-11-30",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "credentials",
+        "supply-chain"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "entry",
+          "text": {
+            "ja": "業務用GitHubアカウントへの不正アクセス後、バックエンドが改変されました。非公開リポジトリのソースコードも持ち出され、CI/CD環境へのアクセスも確認されました。",
+            "en": "After unauthorized access to a corporate GitHub account, backend code was altered. Private repository source code was copied, and the actor accessed CI/CD."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "What happened; What information was affected"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "一部顧客の氏名・メールアドレスなどに加え、招待・プロビジョニング・アカウント復旧の一部のメールリンクに含まれるトークンが持ち出されました。トークン単体ではアカウントにアクセスできません。同社の調査では、流出したアカウントのプロビジョニング用トークンを悪用した乗っ取りや侵害の証拠は確認していません。保管庫の中身や保護鍵には影響がありませんでした。",
+            "en": "Names, email addresses and other account metadata for a subset of customers were copied, as were tokens from certain emailed invitation, provisioning and account recovery links. The tokens could not grant account access on their own. 1Password reported no internal evidence of user account takeovers or compromise using the exposed account provisioning tokens, and no impact to vault contents or the keys that protect them."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "What information was affected; What was not affected; What we’ve done"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-19",
+          "text": {
+            "ja": "従業員アカウントへの不正アクセスの兆候を受け、調査を始めました。",
+            "en": "Launched an investigation into signs of unauthorized access to an employee account."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "text": {
+            "ja": "バックエンドの侵害と影響範囲を公表しました。",
+            "en": "Published its disclosure of the backend breach and impact."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "影響を受けた業務アカウントを停止し、内部の認証情報を更新または失効させました。",
+            "en": "The company disabled the affected account and rotated or revoked internal credentials at risk."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "What we’ve done"
+        }
+      ],
+      "prevention": {
+        "classification": "operational-control",
+        "assessment": {
+          "ja": "業務用アカウントから本番に変更を反映できる経路と、CI/CDが参照できる認証情報を点検します。",
+          "en": "Review which corporate accounts can make production changes and what credentials the CI/CD environment can read."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "確認した公表資料では、攻撃者によるAI利用は不明です。",
+          "en": "The cited disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "最初に不正アクセスを受けた日、認証情報が奪われた経緯、対象者数は不明です。",
+          "en": "The initial access date, how credentials were obtained, and the number of affected people are unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "1Password backend security incident update",
+          "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+          "publisher": "1Password",
+          "kind": "organization",
+          "publishedAt": "2026-11-25",
+          "reviewedAt": "2026-11-30"
+        }
+      ],
+      "ruleIds": [
+        "SEC-003",
+        "SEC-005",
+        "SEC-008"
+      ]
+    },
     {
       "id": "2rinkan-api-2026",
       "organization": "2りんかんイエローハット",
@@ -4925,6 +5047,126 @@
       ]
     },
     {
+      "id": "digital-agency-gss-file-sharing-2026",
+      "organization": "デジタル庁",
+      "title": {
+        "ja": "デジタル庁GSS：ファイル共有サービスで共有相手以外のアクセスを確認",
+        "en": "Digital Agency GSS: unauthorized access to a file sharing service"
+      },
+      "summary": {
+        "ja": "デジタル庁はGSSのファイル共有サービスで正規の共有相手以外によるアクセスを確認しました。ファイルが流出したかは確定していません。",
+        "en": "The Digital Agency confirmed access by parties other than intended recipients through its GSS file sharing service. It disclosed possible file leakage."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-11-20",
+      "reviewedAt": "2026-11-30",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "entry",
+          "text": {
+            "ja": "7月30日から11月12日までの間に、正規の共有相手以外からのアクセスを確認しました。詳しい発生期間は調査中です。",
+            "en": "The agency confirmed access by parties other than intended recipients during July 30–November 12. The exact interval remains under investigation."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "1. 事案の概要"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "一部のファイルが流出した可能性があります。流出の有無と件数は未確定で、該当ファイルには個人情報が含まれる可能性があります。",
+            "en": "Access was confirmed, but file leakage remains unconfirmed. The agency said the files in question could contain personal information."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "1. 事案の概要、3. その他"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-12",
+          "text": {
+            "ja": "正規の共有相手以外がアクセスした可能性を検知し、外部との通信を遮断してサービス提供を停止しました。",
+            "en": "Detected possible unintended access, blocked external communications and suspended the service."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-11-20",
+          "text": {
+            "ja": "想定外のアクセスを確認したことと、ファイル流出の可能性を公表しました。",
+            "en": "Disclosed confirmed unintended access and possible file leakage."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "サービスを停止し、外部の専門事業者と調査を進めました。個人情報保護委員会に報告しました。",
+            "en": "The agency stopped the service, investigated with an external specialist, and reported to the Personal Information Protection Commission."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "1. 事案の概要、2. 調査状況、3. その他"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "共有先の指定とアクセス履歴を照合し、意図しない相手が共有ファイルを取得できないか、自組織の権限設定を確認します。",
+          "en": "Compare intended recipients with access logs and review your own permissions for unintended access to shared files."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "確認した公表資料では、攻撃者によるAI利用は不明です。",
+          "en": "The cited disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "個別のアクセス日、原因、流出ファイル数、影響を受けた人数は公表されていません。",
+          "en": "Individual access dates, the cause, the number of files taken, and affected people were not disclosed."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "GSSファイル共有サービスのファイル流出の可能性",
+          "url": "https://www.digital.go.jp/press/a966ee61-478c-4194-8f13-f97599fae986",
+          "publisher": "デジタル庁",
+          "kind": "government",
+          "publishedAt": "2026-11-20",
+          "reviewedAt": "2026-11-30"
+        }
+      ],
+      "ruleIds": [
+        "SEC-006",
+        "SEC-009"
+      ]
+    },
+    {
       "id": "discord-support-vendor-2025",
       "organization": "Discord / 委託先のカスタマーサポート",
       "title": {
@@ -7382,6 +7624,310 @@
         "SEC-008",
         "SEC-009",
         "SEC-014"
+      ]
+    },
+    {
+      "id": "gmo-pepabo-lolipop-2026",
+      "organization": "GMOペパボ",
+      "title": {
+        "ja": "GMOペパボ：ロリポップ！関連サービスの顧客情報が流出",
+        "en": "GMO Pepabo: customer data taken from Lolipop-related services"
+      },
+      "summary": {
+        "ja": "GMOペパボはデータ分析基盤から顧客情報が持ち出されたことを確認しました。対象は4サービスで516,564件です。一部の認証情報も流出し、同社が無効化しました。",
+        "en": "GMO Pepabo confirmed that customer data was taken through its analytics platform. The disclosed scope spans 516,564 records across four services. Some credentials were also exposed and subsequently invalidated."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-11-27",
+      "reviewedAt": "2026-11-30",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "credentials",
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "entry",
+          "text": {
+            "ja": "データ分析基盤を経由して顧客情報が持ち出されました。11月24日に監査ログで不審なダウンロードを検知しました。",
+            "en": "Data was taken through the analytics platform. Audit logs flagged a suspicious download on November 24."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "1. 概要、2. 経緯"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "4サービスの対象は516,564件で、人数とは公表されていません。FTP・WebDAVの初期パスワード8,322件、ユーザー専用ページの初期パスワード4,170件、Basic認証のID・パスワード105,608件の流出も公表しました。内訳は合算しません。",
+            "en": "The scope is 516,564 records across four services, not a published count of people. The disclosed credential counts are 8,322 initial FTP/WebDAV passwords, 4,170 initial user-page passwords, and 105,608 Basic Auth ID/password entries. These are not added together."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "locator": "3. 漏えいした可能性のあるお客様情報"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-24",
+          "text": {
+            "ja": "不審なダウンロードを検知し、使用された認証情報を無効化しました。",
+            "en": "Detected a suspicious download and disabled the credentials used in the access."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-11-25",
+          "text": {
+            "ja": "流出したおそれのあるパスワードのリセットを完了し、総務省へ報告しました。",
+            "en": "Completed password resets and reported to the communications ministry."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-11-27",
+          "text": {
+            "ja": "事故を公表し、対象の顧客に個別に連絡しました。",
+            "en": "Published the incident and contacted affected customers individually."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "不正アクセスの経路を遮断し、流出したおそれのあるパスワードを無効化しました。",
+            "en": "The company blocked the access route and invalidated potentially exposed passwords."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "4. 対応状況"
+        }
+      ],
+      "prevention": {
+        "classification": "operational-control",
+        "assessment": {
+          "ja": "分析基盤が読めるデータを棚卸しし、認証情報が用途外のデータセットに含まれないか確認します。取得ログと失効の記録を照合します。",
+          "en": "Inventory the data the analytics platform can read, keep credentials out of unrelated datasets, and verify download and revocation logs."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "確認した公表資料では、攻撃者によるAI利用は不明です。",
+          "en": "The cited disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "侵入の開始日、認証情報の取得経路、対象者の実人数は不明です。",
+          "en": "The intrusion start, how the credentials were obtained, and the number of distinct people are unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "GMOペパボの不正アクセス・顧客情報漏えいのお知らせ",
+          "url": "https://pepabo.com/news/information/202611271430",
+          "publisher": "GMOペパボ",
+          "kind": "organization",
+          "publishedAt": "2026-11-27",
+          "reviewedAt": "2026-11-30"
+        },
+        {
+          "id": "s2",
+          "title": "ロリポップ！の事故告知とQ&A",
+          "url": "https://lolipop.jp/info/news/8279/",
+          "publisher": "GMOペパボ",
+          "kind": "organization",
+          "publishedAt": "2026-11-27",
+          "reviewedAt": "2026-11-30"
+        }
+      ],
+      "ruleIds": [
+        "SEC-005",
+        "SEC-009"
+      ]
+    },
+    {
+      "id": "goqsystem-order-data-2026",
+      "organization": "GoQSystem",
+      "title": {
+        "ja": "GoQSystem：受注管理システムから注文データが流出",
+        "en": "GoQSystem: order data taken from its order management system"
+      },
+      "summary": {
+        "ja": "GoQSystemは受注管理システムから注文データの一部が持ち出されたと公表しました。第2報の「対象店舗（企業）数」は1,694で、公式FAQによるとアカウント単位の集計です。4,984,595注文、4,367,390人は別の集計です。",
+        "en": "GoQSystem confirmed that some order data was taken from its order management system. The second report listed 1,694 affected stores/businesses, counted by GoQSystem account, and separately reported 4,984,595 orders and 4,367,390 people."
+      },
+      "occurredAt": "2026-11-10",
+      "disclosedAt": "2026-11-12",
+      "reviewedAt": "2026-11-30",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "implementation",
+        "supply-chain"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "entry",
+          "text": {
+            "ja": "GoQSystemは、自社のお問い合わせフォームの脆弱性が悪用されたと説明しました。利用店舗の設定や操作が原因ではありません。",
+            "en": "GoQSystem attributed the access to a flaw in its own contact form, not any store’s configuration or actions."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s2"
+          ],
+          "locator": "原因について"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "11月13日の第2報にある「対象店舗（企業）数」は1,694です。公式FAQによると、法人ではなくGoQSystemのアカウント単位で集計しています。4,984,595注文と4,367,390人は別の集計です。発生期間より前の注文も含まれ、同社が保有しないクレジットカード情報は対象外です。",
+            "en": "The November 13 report listed 1,694 affected stores/businesses. The official FAQ clarifies that the count is by GoQSystem account, not by distinct legal entity. The report separately counted 4,984,595 orders and 4,367,390 people. Orders can predate the intrusion. GoQSystem did not hold credit card data, so it was out of scope."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1",
+            "s2",
+            "s3"
+          ],
+          "locator": "初報「概要および漏えい対象の情報」、第2報「対象規模について」、公式FAQ「影響の規模」「複数のアカウント」"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-10",
+          "text": {
+            "ja": "公表された不正アクセス発生期間の初日。期間は11月11日までです。",
+            "en": "First day of the stated November 10–11 intrusion period."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-11-11",
+          "text": {
+            "ja": "不正アクセスの経路を遮断し、サービスを一時停止しました。",
+            "en": "Blocked the access route and temporarily suspended the service."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-11-12",
+          "text": {
+            "ja": "注文データの流出を公表しました。",
+            "en": "Disclosed theft of order data."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-11-13",
+          "text": {
+            "ja": "第2報で原因と対象規模を公表しました。",
+            "en": "Published the cause and impact figures in its second notice."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "フォームを削除し、接続元を制限してサービスを再開しました。",
+            "en": "The provider removed the form and restored service with restrictions on connecting clients."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "locator": "初報「当社の対応状況」、第2報「原因について」"
+        }
+      ],
+      "prevention": {
+        "classification": "operational-control",
+        "assessment": {
+          "ja": "公開フォームの権限と業務データへの接続を点検し、フォームの実行環境が注文データを扱う必要があるか確認します。",
+          "en": "Review public form privileges and connections to operational data, and establish whether the form needs any access to order data."
+        },
+        "sourceIds": [
+          "s2"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "確認した公表資料では、攻撃者によるAI利用は不明です。",
+          "en": "The cited disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "脆弱性の種類や詳細、調査完了後の最終対象規模は、参照資料では確認できません。",
+          "en": "The cited notices do not establish the vulnerability type, technical details, or a final impact count."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "GoQSystemの不正アクセス・個人情報漏えいの初報",
+          "url": "https://goq.co.jp/security-incident.html",
+          "publisher": "株式会社GoQSystem",
+          "kind": "organization",
+          "publishedAt": "2026-11-12",
+          "reviewedAt": "2026-11-30"
+        },
+        {
+          "id": "s2",
+          "title": "GoQSystem第2報：対象規模と原因",
+          "url": "https://goq.co.jp/security-incident-2.html",
+          "publisher": "株式会社GoQSystem",
+          "kind": "organization",
+          "publishedAt": "2026-11-13",
+          "reviewedAt": "2026-11-30"
+        },
+        {
+          "id": "s3",
+          "title": "GoQSystemの特設案内とよくあるご質問",
+          "url": "https://goq.co.jp/security-incident/",
+          "publisher": "株式会社GoQSystem",
+          "kind": "organization",
+          "publishedAt": "2026-11-17",
+          "reviewedAt": "2026-11-30"
+        }
+      ],
+      "ruleIds": [
+        "SEC-006",
+        "SEC-008",
+        "SEC-009"
       ]
     },
     {
@@ -21707,7 +22253,7 @@
     {
       "id": "SEC-003",
       "version": "1.1.1",
-      "updatedAt": "2026-11-09",
+      "updatedAt": "2026-11-30",
       "title": {
         "ja": "端末とセッションの失効経路を確認する",
         "en": "Inspect endpoints and session revocation"
@@ -21765,6 +22311,7 @@
         }
       ],
       "incidentIds": [
+        "1password-backend-2026",
         "askul-2025",
         "axios-npm-2026",
         "circleci-2023",
@@ -21777,6 +22324,7 @@
         "kodansha-phishing-2026",
         "kyorin-remote-pc-2026",
         "logicvein-2025",
+        "medley-atlink-2026",
         "nice-mail-2026",
         "nikkei-m365-2026",
         "nikkei-workspace-2026",
@@ -21789,8 +22337,7 @@
         "rust-arrayref-2026",
         "toyobo-email-2026",
         "trunk-mail-2026",
-        "uber-2022",
-        "medley-atlink-2026"
+        "uber-2022"
       ],
       "references": [],
       "execution": "read-only-by-default",
@@ -21882,7 +22429,7 @@
     {
       "id": "SEC-005",
       "version": "1.1.2",
-      "updatedAt": "2026-10-26",
+      "updatedAt": "2026-11-30",
       "title": {
         "ja": "更新対象の資格情報と旧鍵の失効を照合する",
         "en": "Reconcile credential inventory and revocation"
@@ -21949,6 +22496,7 @@
         }
       ],
       "incidentIds": [
+        "1password-backend-2026",
         "2rinkan-api-2026",
         "anthropic-claude-code-abuse-2025",
         "anthropic-cyber-evals-2026",
@@ -21978,6 +22526,7 @@
         "fuso-cloud-storage-2026",
         "gainsight-oauth-2025",
         "gmo-infoq-2026",
+        "gmo-pepabo-lolipop-2026",
         "gyazo-2026",
         "hiho-mypage-2026",
         "ichimasa-mail-2026",
@@ -22037,7 +22586,7 @@
     {
       "id": "SEC-006",
       "version": "1.1.3",
-      "updatedAt": "2026-11-16",
+      "updatedAt": "2026-11-30",
       "title": {
         "ja": "稼働環境の公開範囲を確認する",
         "en": "Inspect deployed exposure boundaries"
@@ -22109,6 +22658,7 @@
         "daiichi-life-hr-2026",
         "daiki-suisan-2026",
         "digital-agency-gss-2026",
+        "digital-agency-gss-file-sharing-2026",
         "education-software-dormant-2026",
         "epark-peakmanager-2026",
         "eplus-refund-2026",
@@ -22116,6 +22666,7 @@
         "france-refrigeration-2026",
         "fukuoka-editable-application-2026",
         "fuso-cloud-storage-2026",
+        "goqsystem-order-data-2026",
         "gyazo-2026",
         "hana-bank-2026",
         "his-thailand-2025",
@@ -22246,7 +22797,7 @@
     {
       "id": "SEC-008",
       "version": "1.1.2",
-      "updatedAt": "2026-10-26",
+      "updatedAt": "2026-11-30",
       "title": {
         "ja": "侵害後に広がる管理権限を確認する",
         "en": "Inspect privileges enabling lateral access"
@@ -22305,6 +22856,7 @@
         }
       ],
       "incidentIds": [
+        "1password-backend-2026",
         "2rinkan-api-2026",
         "aflac-japan-2026",
         "ainokaze-reservations-2026",
@@ -22347,6 +22899,7 @@
         "gainsight-oauth-2025",
         "gex-ransomware-2026",
         "gmo-infoq-2026",
+        "goqsystem-order-data-2026",
         "gpoint-2026",
         "gyazo-2026",
         "hana-bank-2026",
@@ -22422,7 +22975,7 @@
     {
       "id": "SEC-009",
       "version": "1.2.2",
-      "updatedAt": "2026-11-16",
+      "updatedAt": "2026-11-30",
       "title": {
         "ja": "取得・管理操作のログが揃っているか確認する",
         "en": "Inspect coverage of access and administration logs"
@@ -22516,6 +23069,7 @@
         "dandm-vpn-ransomware-2026",
         "denmark-cpr-2026",
         "digital-agency-gss-2026",
+        "digital-agency-gss-file-sharing-2026",
         "discord-support-vendor-2025",
         "education-software-dormant-2026",
         "en-midcareer-credential-stuffing-2026",
@@ -22534,6 +23088,8 @@
         "gainsight-oauth-2025",
         "gex-ransomware-2026",
         "gmo-infoq-2026",
+        "gmo-pepabo-lolipop-2026",
+        "goqsystem-order-data-2026",
         "gpoint-2026",
         "gyazo-2026",
         "hana-bank-2026",
@@ -23349,5 +23905,5 @@
       "provenance": "editorial-guidance"
     }
   ],
-  "contentHash": "1ce313ede05ff62d5c582ed1e510762b27b1a53f6602f63548ba290b198e2f8e"
+  "contentHash": "bd796a0fb90e6992308f63eb394319029ce236cc01f0504a8b4935471f60ce0d"
 }

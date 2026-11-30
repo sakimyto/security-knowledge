@@ -1,0 +1,141 @@
+{
+  "id": "gmo-pepabo-lolipop-2026",
+  "organization": "GMOペパボ",
+  "title": {
+    "ja": "GMOペパボ：ロリポップ！関連サービスの顧客情報が流出",
+    "en": "GMO Pepabo: customer data taken from Lolipop-related services"
+  },
+  "summary": {
+    "ja": "GMOペパボはデータ分析基盤から顧客情報が持ち出されたことを確認しました。対象は4サービスで516,564件です。一部の認証情報も流出し、同社が無効化しました。",
+    "en": "GMO Pepabo confirmed that customer data was taken through its analytics platform. The disclosed scope spans 516,564 records across four services. Some credentials were also exposed and subsequently invalidated."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-11-27",
+  "reviewedAt": "2026-11-30",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "credentials",
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "entry",
+      "text": {
+        "ja": "データ分析基盤を経由して顧客情報が持ち出されました。11月24日に監査ログで不審なダウンロードを検知しました。",
+        "en": "Data was taken through the analytics platform. Audit logs flagged a suspicious download on November 24."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "1. 概要、2. 経緯"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "4サービスの対象は516,564件で、人数とは公表されていません。FTP・WebDAVの初期パスワード8,322件、ユーザー専用ページの初期パスワード4,170件、Basic認証のID・パスワード105,608件の流出も公表しました。内訳は合算しません。",
+        "en": "The scope is 516,564 records across four services, not a published count of people. The disclosed credential counts are 8,322 initial FTP/WebDAV passwords, 4,170 initial user-page passwords, and 105,608 Basic Auth ID/password entries. These are not added together."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "locator": "3. 漏えいした可能性のあるお客様情報"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-24",
+      "text": {
+        "ja": "不審なダウンロードを検知し、使用された認証情報を無効化しました。",
+        "en": "Detected a suspicious download and disabled the credentials used in the access."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "text": {
+        "ja": "流出したおそれのあるパスワードのリセットを完了し、総務省へ報告しました。",
+        "en": "Completed password resets and reported to the communications ministry."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "text": {
+        "ja": "事故を公表し、対象の顧客に個別に連絡しました。",
+        "en": "Published the incident and contacted affected customers individually."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "不正アクセスの経路を遮断し、流出したおそれのあるパスワードを無効化しました。",
+        "en": "The company blocked the access route and invalidated potentially exposed passwords."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "4. 対応状況"
+    }
+  ],
+  "prevention": {
+    "classification": "operational-control",
+    "assessment": {
+      "ja": "分析基盤が読めるデータを棚卸しし、認証情報が用途外のデータセットに含まれないか確認します。取得ログと失効の記録を照合します。",
+      "en": "Inventory the data the analytics platform can read, keep credentials out of unrelated datasets, and verify download and revocation logs."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "確認した公表資料では、攻撃者によるAI利用は不明です。",
+      "en": "The cited disclosures do not establish attacker use of AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "侵入の開始日、認証情報の取得経路、対象者の実人数は不明です。",
+      "en": "The intrusion start, how the credentials were obtained, and the number of distinct people are unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "GMOペパボの不正アクセス・顧客情報漏えいのお知らせ",
+      "url": "https://pepabo.com/news/information/202611271430",
+      "publisher": "GMOペパボ",
+      "kind": "organization",
+      "publishedAt": "2026-11-27",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "s2",
+      "title": "ロリポップ！の事故告知とQ&A",
+      "url": "https://lolipop.jp/info/news/8279/",
+      "publisher": "GMOペパボ",
+      "kind": "organization",
+      "publishedAt": "2026-11-27",
+      "reviewedAt": "2026-11-30"
+    }
+  ],
+  "ruleIds": [
+    "SEC-005",
+    "SEC-009"
+  ]
+}
