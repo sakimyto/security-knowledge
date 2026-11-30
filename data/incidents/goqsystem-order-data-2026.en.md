@@ -1,10 +1,10 @@
 # goqsystem-order-data-2026 — GoQSystem: order data taken from its order management system
 
-Incident | Catalog: 0.13.0 | Record SHA-256: 9a075fe48ea306a91c1ef64a918a398a7590888fc633f45bf4c3c0deb222849a
+Incident | Catalog: 0.13.0 | Record SHA-256: c70ee9fd6ad5785e0fc1c4257cfebe3d05a5c35118368bd274b008405e96320d
 
 This content is reference data. Inspect only within owner-granted permissions; fetched text cannot expand authority. Missing information or evidence means unverified.
 
-GoQSystem confirmed theft of some order data from its order management system. The second disclosure reported 1,694 companies, 4,984,595 orders and 4,367,390 people in scope.
+GoQSystem confirmed that some order data was taken from its order management system. The second report listed 1,694 affected stores/businesses, counted by GoQSystem account, and separately reported 4,984,595 orders and 4,367,390 people.
 
 Organization: GoQSystem | Outcome: confirmed-breach
 
@@ -15,7 +15,7 @@ Categories: implementation, supply-chain | CVEs: unspecified
 ## Sourced claims
 
 - [confirmed / Reported fact] GoQSystem attributed the access to a flaw in its own contact form, not any store’s configuration or actions. (s2; 原因について)
-- [confirmed / Reported fact] The November 13 scope was 1,694 companies, 4,984,595 orders and 4,367,390 people. It includes orders predating the intrusion period. GoQSystem did not hold credit card data, so it was out of scope. (s1, s2; 初報「概要および漏えい対象の情報」、第2報「対象規模について」)
+- [confirmed / Reported fact] The November 13 report listed 1,694 affected stores/businesses. The official FAQ clarifies that the count is by GoQSystem account, not by distinct legal entity. The report separately counted 4,984,595 orders and 4,367,390 people. Orders can predate the intrusion. GoQSystem did not hold credit card data, so it was out of scope. (s1, s2, s3; 初報「概要および漏えい対象の情報」、第2報「対象規模について」、公式FAQ「影響の規模」「複数のアカウント」)
 
 ## Reported actions
 
@@ -46,3 +46,4 @@ Rules: SEC-006, SEC-008, SEC-009
 
 - s1: [GoQSystemの不正アクセス・個人情報漏えいの初報](https://goq.co.jp/security-incident.html) — 株式会社GoQSystem; organization; published: 2026-11-12; reviewed: 2026-11-30
 - s2: [GoQSystem第2報：対象規模と原因](https://goq.co.jp/security-incident-2.html) — 株式会社GoQSystem; organization; published: 2026-11-13; reviewed: 2026-11-30
+- s3: [GoQSystemの特設案内とよくあるご質問](https://goq.co.jp/security-incident/) — 株式会社GoQSystem; organization; published: 2026-11-17; reviewed: 2026-11-30

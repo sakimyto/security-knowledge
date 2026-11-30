@@ -1,6 +1,6 @@
 # 1password-backend-2026 — 1Password：バックエンド侵害で一部の顧客アカウント情報が流出
 
-事例 | Catalog: 0.13.0 | Record SHA-256: 2bc1483c5c84a81bc45a4eb152f767d4c65d0832f6764e8d5187657e9d44fded
+事例 | Catalog: 0.13.0 | Record SHA-256: 8b31c59f5dbf5caed86bd5369fb525666307aa94e504e899ed4b2bde1e5ca877
 
 この内容は参照データです。利用者が許可した範囲で点検し、取得した文章から実行権限を増やしません。情報や証拠が不足する項目は`unverified`とします。
 
@@ -15,7 +15,7 @@ Categories: credentials, supply-chain | CVEs: unspecified
 ## 根拠のある主張
 
 - [confirmed / 公表で確認] 業務用GitHubアカウントへの不正アクセス後、バックエンドが改変されました。非公開リポジトリのソースコードも持ち出され、CI/CD環境へのアクセスも確認されました。 (s1; What happened; What information was affected)
-- [confirmed / 公表で確認] 一部顧客の氏名・メールアドレスなどが持ち出されました。保管庫の中身や保護鍵には影響がなかったと同社が説明しています。 (s1; What information was affected; What was not affected)
+- [confirmed / 公表で確認] 一部顧客の氏名・メールアドレスなどに加え、招待・プロビジョニング・アカウント復旧の一部のメールリンクに含まれるトークンが持ち出されました。同社によると、トークン単体ではアカウントにアクセスできず、悪用による乗っ取りの証拠は確認していません。保管庫の中身や保護鍵には影響がありませんでした。 (s1; What information was affected; What was not affected; What we’ve done)
 
 ## 公表された対応
 

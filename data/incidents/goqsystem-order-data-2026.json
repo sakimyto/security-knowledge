@@ -6,8 +6,8 @@
     "en": "GoQSystem: order data taken from its order management system"
   },
   "summary": {
-    "ja": "GoQSystemは受注管理システムから注文データの一部が持ち出されたと公表しました。第2報の対象規模は1,694社、4,984,595注文、4,367,390人です。",
-    "en": "GoQSystem confirmed theft of some order data from its order management system. The second disclosure reported 1,694 companies, 4,984,595 orders and 4,367,390 people in scope."
+    "ja": "GoQSystemは受注管理システムから注文データの一部が持ち出されたと公表しました。第2報の「対象店舗（企業）数」は1,694で、公式FAQによるとアカウント単位の集計です。4,984,595注文、4,367,390人は別の集計です。",
+    "en": "GoQSystem confirmed that some order data was taken from its order management system. The second report listed 1,694 affected stores/businesses, counted by GoQSystem account, and separately reported 4,984,595 orders and 4,367,390 people."
   },
   "occurredAt": "2026-11-10",
   "disclosedAt": "2026-11-12",
@@ -34,15 +34,16 @@
     {
       "topic": "impact",
       "text": {
-        "ja": "11月13日の第2報では、対象は1,694社、4,984,595注文、4,367,390人です。対象には発生期間より前の注文が含まれ、同社が保有しないクレジットカード情報は対象外です。",
-        "en": "The November 13 scope was 1,694 companies, 4,984,595 orders and 4,367,390 people. It includes orders predating the intrusion period. GoQSystem did not hold credit card data, so it was out of scope."
+        "ja": "11月13日の第2報にある「対象店舗（企業）数」は1,694です。公式FAQによると、法人ではなくGoQSystemのアカウント単位で集計しています。4,984,595注文と4,367,390人は別の集計です。発生期間より前の注文も含まれ、同社が保有しないクレジットカード情報は対象外です。",
+        "en": "The November 13 report listed 1,694 affected stores/businesses. The official FAQ clarifies that the count is by GoQSystem account, not by distinct legal entity. The report separately counted 4,984,595 orders and 4,367,390 people. Orders can predate the intrusion. GoQSystem did not hold credit card data, so it was out of scope."
       },
       "status": "confirmed",
       "sourceIds": [
         "s1",
-        "s2"
+        "s2",
+        "s3"
       ],
-      "locator": "初報「概要および漏えい対象の情報」、第2報「対象規模について」"
+      "locator": "初報「概要および漏えい対象の情報」、第2報「対象規模について」、公式FAQ「影響の規模」「複数のアカウント」"
     }
   ],
   "timeline": [
@@ -142,6 +143,15 @@
       "publisher": "株式会社GoQSystem",
       "kind": "organization",
       "publishedAt": "2026-11-13",
+      "reviewedAt": "2026-11-30"
+    },
+    {
+      "id": "s3",
+      "title": "GoQSystemの特設案内とよくあるご質問",
+      "url": "https://goq.co.jp/security-incident/",
+      "publisher": "株式会社GoQSystem",
+      "kind": "organization",
+      "publishedAt": "2026-11-17",
       "reviewedAt": "2026-11-30"
     }
   ],

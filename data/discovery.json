@@ -3,7 +3,7 @@
   "schemaVersion": "1.2.0",
   "catalogVersion": "0.13.0",
   "updatedAt": "2026-11-30",
-  "catalogHash": "d43bfbec2965642561ea659f915305049f39f6b0911dd01c6111f2ea03006cb6",
+  "catalogHash": "78fff4658a3a271584ea7be581c383399ea704c95174e76d93e18b88bcd184e6",
   "repository": "https://github.com/sakimyto/security-knowledge",
   "locales": [
     "ja",
@@ -14,15 +14,15 @@
       "path": "catalog.json",
       "kind": "catalog",
       "format": "json",
-      "bytes": 963802,
-      "sha256": "45e1b98d57df3389c5a8bd3b0931fb76fd71bce131aa7c41e1b240f43f809d53"
+      "bytes": 965117,
+      "sha256": "23d73cc4fb88bac283201b07c429514f050dd3c781b4f2fdc757f480a290865e"
     },
     {
       "path": "index.json",
       "kind": "index",
       "format": "json",
       "bytes": 29082,
-      "sha256": "1d2293e473bc05f73965c28dec3d0a340bebb77bb678e5613ad7dfd9a5b1a757"
+      "sha256": "b785c66f07c15e5372ea24f4670364dd0978110925e1d297c40110e48fe7566a"
     },
     {
       "path": "intake/domestic-20261009.json",
@@ -92,7 +92,7 @@
       "kind": "example",
       "format": "json",
       "bytes": 6775,
-      "sha256": "f6e1b84553b86af8e39b20a4d35cc853680f1e88f985d69d5ef0a90a746f52c0"
+      "sha256": "ceb74df8675b34d460fa86e3c04e8ec9f9dd193a3e1d831779c77378bc0b4e14"
     },
     {
       "path": "decision-tasks.jsonl",
@@ -501,31 +501,31 @@
       "path": "incidents.jsonl",
       "kind": "jsonl",
       "format": "jsonl",
-      "bytes": 674635,
-      "sha256": "31fdbdede2d343c06a47548bb81f4ead4159ce8c98df1a5637895950bc8cc661"
+      "bytes": 675835,
+      "sha256": "53f79832b7c5fa14eea0ef76d063492c80ca8d8d7d190e0200adea75565d3973"
     },
     {
       "path": "incidents/1password-backend-2026.json",
       "kind": "incident",
       "format": "json",
-      "bytes": 4467,
-      "sha256": "0b08497a642456f3a3e7ae7d0a077a0f0d28df16ca442eedd7a275449764d0ed"
+      "bytes": 4948,
+      "sha256": "3ee204456c5953ad59b91388b7d083e51bfe632e28e78809f89f3109ccc0c5ac"
     },
     {
       "path": "incidents/1password-backend-2026.ja.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "ja",
-      "bytes": 2531,
-      "sha256": "5210288d67680b669e29f781946c8e1f551c2989359bd7f00c0e1ff1184635fa"
+      "bytes": 2808,
+      "sha256": "a85eec9ad84f96a8ff708994a981c2c97153318ec40ac87837c35a28a56fbe1e"
     },
     {
       "path": "incidents/1password-backend-2026.en.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "en",
-      "bytes": 2230,
-      "sha256": "348172426a457db6f32452e090e049c3985acbe1fd804349d20555e49e1cc682"
+      "bytes": 2453,
+      "sha256": "05f43ff4ed74cd04af6c15793643dcfb4c76b15b134ef6faab00118cb68b34e2"
     },
     {
       "path": "incidents/2rinkan-api-2026.json",
@@ -1819,24 +1819,24 @@
       "path": "incidents/goqsystem-order-data-2026.json",
       "kind": "incident",
       "format": "json",
-      "bytes": 5279,
-      "sha256": "89bd5e2e2044669cee0015b8987b57e709bdd6ddbe81b2c6bbe69df1a9e01e9b"
+      "bytes": 6073,
+      "sha256": "f8f9ce742473aa3f738ae4950ad6a4a559d317f8fd99e49ea61f3e95ec76952c"
     },
     {
       "path": "incidents/goqsystem-order-data-2026.ja.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "ja",
-      "bytes": 2889,
-      "sha256": "359f212bd3489f2fc4dcf30156e75a8ac73ac2f663b03488cd4dbbd0ee0ef94a"
+      "bytes": 3367,
+      "sha256": "2f34dda672664765210a360e56807c4d227062697f66449599233f2ff71016b0"
     },
     {
       "path": "incidents/goqsystem-order-data-2026.en.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "en",
-      "bytes": 2608,
-      "sha256": "ffb8556507fd0f9593ee692183c4dee017bbe9ef206624e9bfc7d704b8794cd6"
+      "bytes": 3048,
+      "sha256": "160a87d199eec9e40c2ca47ec736831f742ed788987967d2254eab1219309f0a"
     },
     {
       "path": "incidents/gpoint-2026.json",
@@ -4465,8 +4465,8 @@
       "kind": "full-text",
       "format": "text",
       "locale": "ja",
-      "bytes": 505847,
-      "sha256": "31844e85aed4790bf73e06419a4e2fe6490c597d505bd32cfc67f4179875c736"
+      "bytes": 506602,
+      "sha256": "28cb089f8661d6127d9ccd5e6b33ff56490e6ed3826f532c6a25b790ef5e51ea"
     },
     {
       "path": "start-here.en.md",
@@ -4481,15 +4481,15 @@
       "kind": "full-text",
       "format": "text",
       "locale": "en",
-      "bytes": 455732,
-      "sha256": "11fdaf44f3c59028c89e3e956418064ef7dc00d3abe3a6834f36386dd94198d0"
+      "bytes": 456395,
+      "sha256": "e495303207f8f9d984b30dae8b26310adb67530910769917d95fa25d61b782ec"
     },
     {
       "path": "llms.txt",
       "kind": "entry",
       "format": "text",
       "bytes": 2336,
-      "sha256": "6dc501d1ced2675efdc95aa658792016db07065c9ee2eaaef60a8ddf65d97eb5"
+      "sha256": "96bde9a6ec0a5f61b63f146e97a118a3d7b3f54bcfb1cabeabadcb2549878dad"
     }
   ],
   "records": [
@@ -4729,7 +4729,7 @@
     {
       "kind": "incident",
       "id": "1password-backend-2026",
-      "hash": "2bc1483c5c84a81bc45a4eb152f767d4c65d0832f6764e8d5187657e9d44fded",
+      "hash": "8b31c59f5dbf5caed86bd5369fb525666307aa94e504e899ed4b2bde1e5ca877",
       "json": "incidents/1password-backend-2026.json",
       "markdown": {
         "ja": "incidents/1password-backend-2026.ja.md",
@@ -5299,7 +5299,7 @@
     {
       "kind": "incident",
       "id": "goqsystem-order-data-2026",
-      "hash": "9a075fe48ea306a91c1ef64a918a398a7590888fc633f45bf4c3c0deb222849a",
+      "hash": "c70ee9fd6ad5785e0fc1c4257cfebe3d05a5c35118368bd274b008405e96320d",
       "json": "incidents/goqsystem-order-data-2026.json",
       "markdown": {
         "ja": "incidents/goqsystem-order-data-2026.ja.md",

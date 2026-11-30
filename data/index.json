@@ -13,12 +13,12 @@
     "ja": "一次資料を確認した国内外164事例と16点検ルールの選定DBです。公表日が2025-11-30〜2026-11-30の142事例、期間外17事例、公表日不明5事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
     "en": "A curated database of 164 primary-source records and 16 inspection rules: 142 disclosed during 2025-11-30–2026-11-30, 17 outside and 5 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
   },
-  "contentHash": "d43bfbec2965642561ea659f915305049f39f6b0911dd01c6111f2ea03006cb6",
+  "contentHash": "78fff4658a3a271584ea7be581c383399ea704c95174e76d93e18b88bcd184e6",
   "entries": [
     {
       "kind": "incident",
       "id": "1password-backend-2026",
-      "hash": "2bc1483c5c84a81bc45a4eb152f767d4c65d0832f6764e8d5187657e9d44fded"
+      "hash": "8b31c59f5dbf5caed86bd5369fb525666307aa94e504e899ed4b2bde1e5ca877"
     },
     {
       "kind": "incident",
@@ -303,7 +303,7 @@
     {
       "kind": "incident",
       "id": "goqsystem-order-data-2026",
-      "hash": "9a075fe48ea306a91c1ef64a918a398a7590888fc633f45bf4c3c0deb222849a"
+      "hash": "c70ee9fd6ad5785e0fc1c4257cfebe3d05a5c35118368bd274b008405e96320d"
     },
     {
       "kind": "incident",
