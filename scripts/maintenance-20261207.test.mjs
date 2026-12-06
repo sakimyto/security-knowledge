@@ -42,4 +42,7 @@ test('Fukuroi keeps the supplied figure and records the city’s physical-regist
   assert.deepEqual(school.catalogIncidentIds, [])
   assert.equal(school.retry, false)
   assert.match(school.verified.summary.en, /physical graduation registers/)
+  assert.equal(school.verified.disclosedAt, '2026-10-05')
+  assert.ok(school.verified.sourceUrls.some(url => url.includes('/material/files/group/15/261101_all.pdf')))
+  assert.ok(school.verified.sourceUrls.some(url => url.startsWith('https://web.archive.org/') && url.endsWith('/15016.html')))
 })

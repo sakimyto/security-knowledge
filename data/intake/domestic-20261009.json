@@ -987,7 +987,8 @@
         },
         "disclosedAt": "2026-10-05",
         "sourceUrls": [
-          "https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html"
+          "https://www.city.fukuroi.shizuoka.jp/material/files/group/15/261101_all.pdf#page=18",
+          "https://web.archive.org/web/20261009032343/https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html"
         ],
         "claims": [
           {
@@ -998,16 +999,19 @@
               "en": "On October 5 Fukuroi City reported losing physical graduation registers covering 6,631 graduates. The city had received no reports of secondary harm such as external disclosure."
             },
             "sourceUrls": [
-              "https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html"
+              "https://www.city.fukuroi.shizuoka.jp/material/files/group/15/261101_all.pdf#page=18",
+              "https://web.archive.org/web/20261009032343/https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html"
             ],
-            "locator": "1 概要、2 紛失した情報、4 二次被害又はそのおそれの有無"
+            "locator": "広報ふくろい11月号18ページ（対象者・二次被害）。市公表資料の保存版「1 概要」（10月5日公表）"
           }
         ]
       },
       "gaps": [],
       "discoveryUrls": [],
       "attemptedSourceUrls": [
-        "https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html"
+        "https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html",
+        "https://www.city.fukuroi.shizuoka.jp/material/files/group/15/261101_all.pdf#page=18",
+        "https://web.archive.org/web/20261009032343/https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html"
       ],
       "retrievalFailures": [],
       "retry": false
