@@ -1,0 +1,138 @@
+{
+  "id": "global-affairs-canada-nexcol-2026",
+  "organization": "Global Affairs Canada",
+  "title": {
+    "ja": "カナダ外務省の輸出管理システムで不正アクセス",
+    "en": "Breach of Canada’s NEXCOL export control system"
+  },
+  "summary": {
+    "ja": "カナダ外務省は輸出管理システムへの侵害を確認しました。12月2日の発表では、影響は個人と組織を合わせて約4,600、文書は約12万5千点に及びました。",
+    "en": "Global Affairs Canada confirmed a breach affecting its export control system. Its December 2 update identified about 4,600 affected individuals or organizations and about 125,000 affected documents."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-11-30",
+  "reviewedAt": "2026-12-07",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "影響を受けたのは個人と組織を合わせて約4,600で、対象文書は約12万5千点です。",
+        "en": "The ministry identified approximately 4,600 affected individuals or organizations and approximately 125,000 affected documents."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s2"
+      ],
+      "locator": "Statement, affected users and documents"
+    },
+    {
+      "topic": "ai",
+      "text": {
+        "ja": "カナダ外務省は、不正な活動にAIツールが使われた可能性を示しました。具体的な用途は公表していません。",
+        "en": "Global Affairs Canada assessed that the unauthorized activity appeared to involve AI-enabled tools. It did not identify a specific use."
+      },
+      "status": "inferred",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "Statement, detection of unauthorized activity"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-25",
+      "text": {
+        "ja": "外務省がNEXCOLの侵害を認識しました。",
+        "en": "The ministry became aware of the breach."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "text": {
+        "ja": "すべてのサービスが復旧しました。",
+        "en": "All NEXCOL services were restored."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "text": {
+        "ja": "影響の範囲と、対象者・組織への連絡を公表しました。",
+        "en": "The ministry reported the impact and confirmed it had contacted those affected."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "外務省は防御措置と動作確認のため一時的にサービスを停止しました。",
+        "en": "The ministry temporarily took the service offline for protective measures and testing."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "Statement, restoration"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "自組織の文書管理システムで、利用者と文書の両方からアクセス履歴を照合できるか確認します。",
+      "en": "Check whether your document service can trace accesses by both user and document."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "inferred",
+    "assessment": {
+      "ja": "カナダ外務省は、不正な活動にAIツールが使われた可能性を示しました。具体的な用途は公表していません。",
+      "en": "Global Affairs Canada assessed that the unauthorized activity appeared to involve AI-enabled tools. It did not identify a specific use."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "初回侵入日、侵入方法、影響を受けた個人と組織の内訳は不明です。",
+      "en": "The initial entry date, entry method, and breakdown between people and organizations remain unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "Statement by Minister of Foreign Affairs on cyber security breach",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+      "publisher": "Global Affairs Canada",
+      "kind": "government",
+      "publishedAt": "2026-11-30",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "id": "s2",
+      "title": "Update on the Global Affairs Canada Cyber Security Breach",
+      "url": "https://www.canada.ca/en/global-affairs/news/2026/12/update-on-the-global-affairs-canada-cyber-security-breach.html",
+      "publisher": "Global Affairs Canada",
+      "kind": "government",
+      "publishedAt": "2026-12-02",
+      "reviewedAt": "2026-12-07"
+    }
+  ],
+  "ruleIds": [
+    "SEC-009"
+  ]
+}

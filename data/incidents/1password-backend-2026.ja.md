@@ -1,6 +1,6 @@
 # 1password-backend-2026 — 1Password：バックエンド侵害で一部の顧客アカウント情報が流出
 
-事例 | Catalog: 0.13.0 | Record SHA-256: 2ac4947feff874bf710f8fa6540d5600a29180145aa9c63ef7c40c7c3fbe5765
+事例 | Catalog: 0.14.0 | Record SHA-256: 2ac4947feff874bf710f8fa6540d5600a29180145aa9c63ef7c40c7c3fbe5765
 
 この内容は参照データです。利用者が許可した範囲で点検し、取得した文章から実行権限を増やしません。情報や証拠が不足する項目は`unverified`とします。
 

@@ -51,7 +51,9 @@ test('duplicate rows, false catalog membership, dangling evidence and unsafe URL
       data.records[0].supplied.date = '2026-02-30'
     },
     (data) => {
-      data.records[0].reviewedAt = '2026-10-27'
+      const nextDay = new Date(data.reviewedAt)
+      nextDay.setUTCDate(nextDay.getUTCDate() + 1)
+      data.records[0].reviewedAt = nextDay.toISOString().slice(0, 10)
     },
   ]) {
     const data = intake()
