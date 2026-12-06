@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "id": "domestic-20261009",
   "receivedAt": "2026-10-09",
-  "reviewedAt": "2026-10-26",
+  "reviewedAt": "2026-12-07",
   "year": 2026,
   "yearProvenance": "user-confirmed-2026",
   "originalSourceUrl": null,
@@ -843,28 +843,44 @@
         },
         "provenance": "user-supplied-unverified"
       },
-      "status": "awaiting-primary-source",
-      "reviewedAt": "2026-10-09",
+      "status": "excluded-non-cyber",
+      "reviewedAt": "2026-12-07",
       "catalogIncidentIds": [],
       "verified": {
         "summary": {
-          "ja": "袋井北小学校の6,631人について、事故本文を確認できる自治体の一次資料を見つけられませんでした。報道のみで原因や人数を確定しません。",
-          "en": "No corresponding first-party incident notice was found for Fukuroi Kita Elementary School’s supplied 6,631-person figure. Reporting alone does not establish the count or cause."
+          "ja": "袋井市は10月5日、卒業生6,631人分の紙の卒業証書授与台帳を紛失したと公表しました。市への外部流出などの二次被害の報告はありません。",
+          "en": "On October 5 Fukuroi City reported losing physical graduation registers covering 6,631 graduates. The city had received no reports of secondary harm such as external disclosure."
         },
-        "disclosedAt": null,
-        "sourceUrls": [],
-        "claims": []
+        "disclosedAt": "2026-10-05",
+        "sourceUrls": [
+          "https://www.city.fukuroi.shizuoka.jp/material/files/group/15/261101_all.pdf#page=18",
+          "https://web.archive.org/web/20261009032343/https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html"
+        ],
+        "claims": [
+          {
+            "topic": "impact",
+            "status": "confirmed",
+            "text": {
+              "ja": "袋井市は10月5日、卒業生6,631人分の紙の卒業証書授与台帳を紛失したと公表しました。市への外部流出などの二次被害の報告はありません。",
+              "en": "On October 5 Fukuroi City reported losing physical graduation registers covering 6,631 graduates. The city had received no reports of secondary harm such as external disclosure."
+            },
+            "sourceUrls": [
+              "https://www.city.fukuroi.shizuoka.jp/material/files/group/15/261101_all.pdf#page=18",
+              "https://web.archive.org/web/20261009032343/https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html"
+            ],
+            "locator": "広報ふくろい11月号18ページ（対象者・二次被害）。市公表資料の保存版「1 概要」（10月5日公表）"
+          }
+        ]
       },
-      "gaps": [
-        {
-          "ja": "袋井北小学校の6,631人について、事故本文を確認できる自治体の一次資料を見つけられませんでした。報道のみで原因や人数を確定しません。",
-          "en": "Primary evidence does not yet establish the supplied incident scope, count or cause; retain this candidate for follow-up."
-        }
-      ],
+      "gaps": [],
       "discoveryUrls": [],
-      "attemptedSourceUrls": [],
+      "attemptedSourceUrls": [
+        "https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html",
+        "https://www.city.fukuroi.shizuoka.jp/material/files/group/15/261101_all.pdf#page=18",
+        "https://web.archive.org/web/20261009032343/https://www.city.fukuroi.shizuoka.jp/soshiki/26/oshirasegakkoukyoikuka/15016.html"
+      ],
       "retrievalFailures": [],
-      "retry": true
+      "retry": false
     },
     {
       "id": "U2026-015",

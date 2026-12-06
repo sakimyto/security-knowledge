@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogHash": "bd796a0fb90e6992308f63eb394319029ce236cc01f0504a8b4935471f60ce0d",
+  "catalogHash": "7ab5bc9b80bb09cad8408c6c65a94c60822e4aa3199675880ad1d47e7065243e",
   "environment": "example-project",
   "environmentRevision": "replace-with-actual-environment-revision",
-  "checkedAt": "2026-11-30T00:00:00Z",
+  "checkedAt": "2026-12-07T00:00:00Z",
   "results": [
     {
       "ruleId": "SEC-001",
@@ -87,7 +87,7 @@
     },
     {
       "ruleId": "SEC-009",
-      "ruleHash": "e0da0b31e7ab7fe4783caa444587fe86c199a463d3293edcd8ddaa13738fff06",
+      "ruleHash": "8a5fa80d6ef60a2ed5e8ad422e994491a1b7bbee487fb1ae228f2119f62921b8",
       "assetId": "example-unspecified",
       "status": "unverified",
       "scope": "Example only; no inspection performed",

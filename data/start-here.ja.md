@@ -1,6 +1,6 @@
 # Security Knowledgeの使い方
 
-Catalog: 0.13.0 | Reviewed: 2026-11-30 | 16 rules / 164 incidents
+Catalog: 0.14.0 | Reviewed: 2026-12-07 | 16 rules / 166 incidents
 
 URLを読めるAIはこの案内と discovery.json を取得します。URLを読めないAIには、このファイルと必要なルールのMarkdownを添付または貼り付けてください。小さいモデルは1ルールずつ読み、結果を外部に保存してから次へ進めます。
 

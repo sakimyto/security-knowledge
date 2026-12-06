@@ -19,7 +19,7 @@ test('unknown disclosure dates remain null rather than using a supplied listing 
 
 test('primary sources, references, and bidirectional links validate', () => {
   assert.deepEqual(validateCatalog(catalog), [])
-  assert.equal(catalog.incidents.length, 164)
+  assert.equal(catalog.incidents.length, 166)
   assert.equal(catalog.rules.length, 16)
   assert.equal(
     catalog.incidents.filter((incident) => incident.outcome === 'exposure-only').length,
@@ -31,12 +31,12 @@ test('recent records preserve unknown causes and distinguish evaluated AI from a
   const recent = catalog.incidents.filter(
     (item) =>
       item.disclosedAt !== null &&
-      item.disclosedAt >= '2025-11-30' &&
-      item.disclosedAt <= '2026-11-30',
+      item.disclosedAt >= '2025-12-07' &&
+      item.disclosedAt <= '2026-12-07',
   )
-  assert.equal(recent.length, 142)
+  assert.equal(recent.length, 144)
   assert.equal(recent.filter((item) => item.ai.status === 'confirmed').length, 4)
-  assert.equal(recent.filter((item) => item.ai.status === 'inferred').length, 1)
+  assert.equal(recent.filter((item) => item.ai.status === 'inferred').length, 2)
   const evaluated = recent.find((item) => item.id === 'anthropic-unintended-model-actions-2026')
   assert.equal(evaluated.ai.status, 'confirmed')
   assert.match(evaluated.ai.assessment.en, /evaluations\/internal use/)

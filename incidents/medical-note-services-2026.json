@@ -1,0 +1,148 @@
+{
+  "id": "medical-note-services-2026",
+  "organization": "株式会社メディカルノート",
+  "title": {
+    "ja": "メディカルノートで予約・医療相談・会員情報などに不正アクセス",
+    "en": "Unauthorized access to Medical Note services"
+  },
+  "summary": {
+    "ja": "第三者がメディカルノートのシステムから情報を取得しました。同社が公表した予約、非公開の医療相談、会員などの件数には、漏えいの可能性があるものも含まれます。",
+    "en": "A third party obtained information from Medical Note’s systems. Its figures for reservations, private consultations and member information include possible exposure."
+  },
+  "occurredAt": "2026-11-25",
+  "disclosedAt": "2026-11-27",
+  "reviewedAt": "2026-12-07",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "同社が11月30日時点で集計した漏えいまたはそのおそれのある情報には、予約12,428件、非公開の医療相談5,858件（3,684人）、会員情報約57.7万件、受信メール14,624通があります。同じ人が複数のサービスに含まれ得ます。",
+        "en": "The November 30 figures for confirmed or possible exposure include 12,428 reservations, 5,858 private consultations from 3,684 people, about 577,000 member records, and 14,624 incoming emails. The same person may appear in multiple services."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "2. 漏洩した情報"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "一部の会員アカウントでパスワードの不正な変更を確認しました。12月2日の追記で、予約に添付した画像は漏えいしていないと説明しました。医師向けサービスの免許証画像等は取得された可能性を調査しています。",
+        "en": "Some member passwords were changed without authorization. The December 2 update confirmed that images attached to reservations had not leaked. Images such as medical licenses in the physician service remained potentially affected."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "2. 漏洩した情報、3. 二次被害とお願い"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-25",
+      "text": {
+        "ja": "同社が公表した11月25日から26日までの不正アクセス期間が始まりました。",
+        "en": "Start of the November 25–26 unauthorized access interval reported by the operator."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "text": {
+        "ja": "大阪母子医療センターが、事業者のクラウドへの不正アクセスと予約停止を公表しました。",
+        "en": "Osaka Women’s and Children’s Hospital reported unauthorized access to its provider’s cloud service and a booking suspension."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "text": {
+        "ja": "同社が情報漏えいを公表しました。大阪母子医療センターも、事業者名と予約情報の一部流出を公表しました。",
+        "en": "The operator disclosed a leak. The hospital named the provider and confirmed that some reservation information had leaked."
+      },
+      "sourceIds": [
+        "s1",
+        "s3"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "同社は不正なアクセスを遮断し、12月1日に全サービスを一時停止しました。警察に通報し、個人情報保護委員会に報告しました。",
+        "en": "The operator blocked unauthorized access, temporarily suspended all services on December 1, and notified the police and Japan’s Personal Information Protection Commission."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "1. 発生した事象、4. 当社の対応"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "予約・相談・会員情報に誰がアクセスしたか、サービスごとの記録から追えるかを点検します。",
+      "en": "Check whether each service logs who accessed reservation, consultation and member data."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The disclosures do not establish attacker use of AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "侵入方法と、サービスをまたいで重複を除いた影響人数は不明です。",
+      "en": "The entry method and deduplicated number of affected people across services are unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "当社サービスへの不正アクセスによる個人情報の漏洩に関するお詫びとお知らせ",
+      "url": "https://medicalnote.co.jp/posts/klyniEA8",
+      "publisher": "株式会社メディカルノート",
+      "kind": "organization",
+      "publishedAt": "2026-12-01",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "id": "s2",
+      "title": "産科初診WEB予約の一時停止に関するお詫びとお願い",
+      "url": "https://www.wch.opho.jp/data/media/opho/page/news/notice/pdf/20261127.pdf",
+      "publisher": "大阪母子医療センター",
+      "kind": "organization",
+      "publishedAt": "2026-11-27",
+      "reviewedAt": "2026-12-07"
+    },
+    {
+      "id": "s3",
+      "title": "事業者が提供するクラウドサービスへの第三者の不正アクセスによる患者の個人情報の一部流出について",
+      "url": "https://www.wch.opho.jp/data/media/opho/page/news/notice/pdf/20261202.pdf",
+      "publisher": "大阪母子医療センター",
+      "kind": "organization",
+      "publishedAt": "2026-12-01",
+      "reviewedAt": "2026-12-07"
+    }
+  ],
+  "ruleIds": [
+    "SEC-009"
+  ]
+}
