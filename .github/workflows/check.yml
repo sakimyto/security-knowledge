@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: 22
+      - name: Agent docs hygiene
+        run: python3 scripts/check-agent-docs-hygiene.py
       - run: node scripts/build.mjs --check
       - run: node --test scripts/*.test.mjs
       - run: node scripts/report.mjs examples/public-repository-review.json
