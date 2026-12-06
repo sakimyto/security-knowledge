@@ -13,7 +13,7 @@
     "ja": "一次資料を確認した国内外166事例と16点検ルールの選定DBです。公表日が2025-12-07〜2026-12-07の144事例、期間外17事例、公表日不明5事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
     "en": "A curated database of 166 primary-source records and 16 inspection rules: 144 disclosed during 2025-12-07–2026-12-07, 17 outside and 5 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
   },
-  "contentHash": "6e19bc75d27f9866d4b10eae09a27a4b3cfa26513bbc5accd2f4e6f294c535cf",
+  "contentHash": "7ab5bc9b80bb09cad8408c6c65a94c60822e4aa3199675880ad1d47e7065243e",
   "entries": [
     {
       "kind": "incident",
@@ -473,7 +473,7 @@
     {
       "kind": "incident",
       "id": "medical-note-services-2026",
-      "hash": "afd512af97c07746e3b1dad1b01f2117ef939079479b2db240a6ebb4f127448d"
+      "hash": "1ed517744af8bf0f65614d3e97982c74155f78a53f7ae2c9ec4bda40574514a0"
     },
     {
       "kind": "incident",

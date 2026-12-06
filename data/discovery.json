@@ -3,7 +3,7 @@
   "schemaVersion": "1.2.0",
   "catalogVersion": "0.14.0",
   "updatedAt": "2026-12-07",
-  "catalogHash": "6e19bc75d27f9866d4b10eae09a27a4b3cfa26513bbc5accd2f4e6f294c535cf",
+  "catalogHash": "7ab5bc9b80bb09cad8408c6c65a94c60822e4aa3199675880ad1d47e7065243e",
   "repository": "https://github.com/sakimyto/security-knowledge",
   "locales": [
     "ja",
@@ -14,15 +14,15 @@
       "path": "catalog.json",
       "kind": "catalog",
       "format": "json",
-      "bytes": 977608,
-      "sha256": "d6dba5989a0cc177c3ca651a6bb0027570b91d0bc8309c5b14bdc8be9bbb9a7a"
+      "bytes": 977625,
+      "sha256": "5e2de57279197035f7b7e38ff1b0a5ce2af2259605d04099cdb8dcc7d5a1b31d"
     },
     {
       "path": "index.json",
       "kind": "index",
       "format": "json",
       "bytes": 29413,
-      "sha256": "ac2a1c78de199e9a666dcb5ab58cd7091479e16d1c0f9fd6746421955e37efbf"
+      "sha256": "9532f66ca8f1fa36cd62b9e67b8fef78b4e173938350f83f868ec632c85746f9"
     },
     {
       "path": "intake/domestic-20261009.json",
@@ -92,7 +92,7 @@
       "kind": "example",
       "format": "json",
       "bytes": 6775,
-      "sha256": "c31c3fed6e3b4ead21ac57a8caca75ced4f6d7f5d89d917071a1c504e896771c"
+      "sha256": "2be969ad22b4b4e7df364b3a913675c33cf662c306c30770e36b9c8d3f3c9b1d"
     },
     {
       "path": "decision-tasks.jsonl",
@@ -501,8 +501,8 @@
       "path": "incidents.jsonl",
       "kind": "jsonl",
       "format": "jsonl",
-      "bytes": 685519,
-      "sha256": "9efd9f1ab5e390ef55ae599a6d5ccce75696b2d86d57e32b34d0be1ae3362c68"
+      "bytes": 685536,
+      "sha256": "b2b2571eb351d9ee047bfbad61f8e70ad8709baeb7d457693bc963d0cff2cafd"
     },
     {
       "path": "incidents/1password-backend-2026.json",
@@ -2601,8 +2601,8 @@
       "path": "incidents/medical-note-services-2026.json",
       "kind": "incident",
       "format": "json",
-      "bytes": 6228,
-      "sha256": "7de0b79a5acfea5034a9411f34fbb6d8d2772b29f16012ace6622c323bbd670c"
+      "bytes": 6245,
+      "sha256": "2517f1375079ada28142dcc4f1e3edf2e89d94f708b4051a7354ad219205f91a"
     },
     {
       "path": "incidents/medical-note-services-2026.ja.md",
@@ -2610,15 +2610,15 @@
       "format": "markdown",
       "locale": "ja",
       "bytes": 3606,
-      "sha256": "aa9c93a9b01331e59366f5fb26aac8e9bab094d013f89e2e8b966b3ff10faf77"
+      "sha256": "8f9116bd68fc35a242d4c77a887b31bc587e32253e88175f40404c9ee81ce40b"
     },
     {
       "path": "incidents/medical-note-services-2026.en.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "en",
-      "bytes": 3216,
-      "sha256": "0e053745ad7b3c922ef06c943c963cdee9aa737063f6f414c0dca12eede98ff3"
+      "bytes": 3233,
+      "sha256": "895730d1d80f6e9275a72df5085eaa9963fcc65e000a9966646daaacdfce0dfb"
     },
     {
       "path": "incidents/medley-atlink-2026.json",
@@ -4512,7 +4512,7 @@
       "format": "text",
       "locale": "ja",
       "bytes": 513091,
-      "sha256": "16453ace1f5a5db4d4a6bfd63507f8a7cc52486c8f71e04c06f1d0ae3c155007"
+      "sha256": "d7a36f1eeccafda105da95dc93c1c4d4782628e898bb1055f6cdd92a0bd2c54d"
     },
     {
       "path": "start-here.en.md",
@@ -4527,15 +4527,15 @@
       "kind": "full-text",
       "format": "text",
       "locale": "en",
-      "bytes": 462329,
-      "sha256": "5578500a38a5e7c430273715a6c9432ab2c3c182aeae3596fafd7df4db44c199"
+      "bytes": 462346,
+      "sha256": "fd612959e5a0a802ab7d1326913b1446bd92d6f78a25f9dd513b5cfd28caf2de"
     },
     {
       "path": "llms.txt",
       "kind": "entry",
       "format": "text",
       "bytes": 2336,
-      "sha256": "6ea5a714a762d097bd37afea84f6a95e177072985932415a5ec2f3eed39a623e"
+      "sha256": "cca5b20e977c21c0273f265a913d7eb7af08d65e76f9f81098f991474caea08f"
     }
   ],
   "records": [
@@ -5685,7 +5685,7 @@
     {
       "kind": "incident",
       "id": "medical-note-services-2026",
-      "hash": "afd512af97c07746e3b1dad1b01f2117ef939079479b2db240a6ebb4f127448d",
+      "hash": "1ed517744af8bf0f65614d3e97982c74155f78a53f7ae2c9ec4bda40574514a0",
       "json": "incidents/medical-note-services-2026.json",
       "markdown": {
         "ja": "incidents/medical-note-services-2026.ja.md",

@@ -27,6 +27,9 @@ test('NEXCOL preserves the discovery date, mixed population and tentative attrib
 test('Medical Note dates and units match the operator and hospital disclosures', () => {
   assert.equal(medical.occurredAt, '2026-11-25')
   assert.equal(medical.disclosedAt, '2026-11-27')
+  const attachments = medical.claims.find(c => c.text.ja.includes('予約に添付した画像'))
+  assert.match(attachments.text.en, /images attached to reservations had not leaked/i)
+  assert.match(attachments.text.en, /physician service remained potentially affected/)
   const impact = medical.claims.find(c => c.topic === 'impact')
   assert.match(impact.text.en, /possible exposure.*12,428 reservations.*5,858 private consultations from 3,684 people.*577,000 member records.*14,624 incoming emails/)
   assert.match(impact.text.ja, /おそれ.*予約12,428件.*5,858件（3,684人）.*会員情報約57.7万件.*受信メール14,624通/)

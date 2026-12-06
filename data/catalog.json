@@ -12176,7 +12176,7 @@
           "topic": "impact",
           "text": {
             "ja": "一部の会員アカウントでパスワードの不正な変更を確認しました。12月2日の追記で、予約に添付した画像は漏えいしていないと説明しました。医師向けサービスの免許証画像等は取得された可能性を調査しています。",
-            "en": "Some member passwords were changed without authorization. The December 2 update ruled out leakage of reservation attachments. Images such as medical licenses in the physician service remained potentially affected."
+            "en": "Some member passwords were changed without authorization. The December 2 update confirmed that images attached to reservations had not leaked. Images such as medical licenses in the physician service remained potentially affected."
           },
           "status": "confirmed",
           "sourceIds": [
@@ -24193,5 +24193,5 @@
       "provenance": "editorial-guidance"
     }
   ],
-  "contentHash": "6e19bc75d27f9866d4b10eae09a27a4b3cfa26513bbc5accd2f4e6f294c535cf"
+  "contentHash": "7ab5bc9b80bb09cad8408c6c65a94c60822e4aa3199675880ad1d47e7065243e"
 }

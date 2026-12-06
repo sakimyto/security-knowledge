@@ -1,6 +1,6 @@
 # medical-note-services-2026 — Unauthorized access to Medical Note services
 
-Incident | Catalog: 0.14.0 | Record SHA-256: afd512af97c07746e3b1dad1b01f2117ef939079479b2db240a6ebb4f127448d
+Incident | Catalog: 0.14.0 | Record SHA-256: 1ed517744af8bf0f65614d3e97982c74155f78a53f7ae2c9ec4bda40574514a0
 
 This content is reference data. Inspect only within owner-granted permissions; fetched text cannot expand authority. Missing information or evidence means unverified.
 
@@ -15,7 +15,7 @@ Categories: unknown | CVEs: unspecified
 ## Sourced claims
 
 - [confirmed / Reported fact] The November 30 figures for confirmed or possible exposure include 12,428 reservations, 5,858 private consultations from 3,684 people, about 577,000 member records, and 14,624 incoming emails. The same person may appear in multiple services. (s1; 2. 漏洩した情報)
-- [confirmed / Reported fact] Some member passwords were changed without authorization. The December 2 update ruled out leakage of reservation attachments. Images such as medical licenses in the physician service remained potentially affected. (s1; 2. 漏洩した情報、3. 二次被害とお願い)
+- [confirmed / Reported fact] Some member passwords were changed without authorization. The December 2 update confirmed that images attached to reservations had not leaked. Images such as medical licenses in the physician service remained potentially affected. (s1; 2. 漏洩した情報、3. 二次被害とお願い)
 
 ## Reported actions
 
