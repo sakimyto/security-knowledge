@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { loadCatalog } from './catalog.mjs'
 import { loadIntakes } from './intake.mjs'
@@ -52,4 +53,9 @@ test('the e-Tax figure remains unverified and does not count as a breach', () =>
   assert.equal(row.retry, true)
   assert.deepEqual(row.catalogIncidentIds, [])
   assert.equal(row.verified.disclosedAt, null)
+})
+
+test('the filing uses different bases for affected sales and consolidated sales', () => {
+  const report = readFileSync(new URL('../docs/maintenance-20261214.md', import.meta.url), 'utf8')
+  assert.match(report, /生産停止分野の売上高は韓国法人の数値で、直近の売上高は連結ベース/)
 })
