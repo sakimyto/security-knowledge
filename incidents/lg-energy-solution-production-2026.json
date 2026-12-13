@@ -1,0 +1,138 @@
+{
+  "id": "lg-energy-solution-production-2026",
+  "organization": "LG Energy Solution",
+  "title": {
+    "ja": "LG Energy Solutionがサイバー攻撃への対応で全拠点の生産を停止",
+    "en": "LG Energy Solution halted production worldwide to contain a cyberattack"
+  },
+  "summary": {
+    "ja": "LG Energy Solutionはサイバー攻撃の被害拡大を防ぐためにネットワークを遮断し、全拠点で生産を停止しました。12月8日の訂正開示によると、大半の拠点が生産を再開しました。",
+    "en": "LG Energy Solution disconnected its network to contain a cyberattack, halting production worldwide. Its December 8 correction reported that most sites had resumed production."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-12-07",
+  "reviewedAt": "2026-12-14",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "同社が被害拡大を防ぐためネットワークを遮断した結果、韓国を含む全生産拠点で操業が止まりました。",
+        "en": "A precautionary network shutdown halted production at all sites worldwide, including those in South Korea."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "생산중단, items 3–4 and 7"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "12月8日時点で、梧倉の第1・第2工場を含む大半の生産拠点が操業を再開しました。",
+        "en": "By December 8, most production sites had resumed operations, including Ochang plants 1 and 2."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s2"
+      ],
+      "locator": "정정신고, 재개 진행 상황"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "text": {
+        "ja": "同社がサイバー攻撃を確認し、生産を停止しました。",
+        "en": "The company detected a cyberattack and stopped production."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "ja": "同社が生産停止を開示しました。",
+        "en": "The company disclosed the production halt."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "text": {
+        "ja": "同社が訂正開示で再開状況を報告しました。",
+        "en": "A corrected filing reported progress in restarting production."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "同社は対策を施し、生産拠点ごとに安全性を確認して操業を再開しました。",
+        "en": "The company applied protective measures and checked safety at individual sites before restarting operations."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s2"
+      ],
+      "locator": "訂正後の開示、対策と再開状況"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "ネットワークを隔離したときに止まる工程と、拠点ごとに再開を判断する条件を確認します。",
+      "en": "Identify production steps affected by network isolation and check restart criteria for each site."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The disclosures do not establish attacker use of AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "攻撃の開始日と侵入方法は不明です。開示の売上高は損害額を示していません。",
+      "en": "The start date and entry method remain unknown. The sales figure in the filing does not measure losses."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "생산중단",
+      "url": "https://kind.krx.co.kr/external/2026/12/07/000244/20261207000421/61241.htm",
+      "publisher": "LG Energy Solution",
+      "kind": "organization",
+      "publishedAt": "2026-12-07",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "id": "s2",
+      "title": "[기재정정] 생산중단",
+      "url": "https://kind.krx.co.kr/external/2026/12/08/000200/20261208000347/61241.htm",
+      "publisher": "LG Energy Solution",
+      "kind": "organization",
+      "publishedAt": "2026-12-08",
+      "reviewedAt": "2026-12-14"
+    }
+  ],
+  "ruleIds": [
+    "SEC-013"
+  ]
+}

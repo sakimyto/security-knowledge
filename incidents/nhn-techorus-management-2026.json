@@ -1,0 +1,139 @@
+{
+  "id": "nhn-techorus-management-2026",
+  "organization": "NHN Techorus",
+  "title": {
+    "ja": "NHN テコラスの管理サーバーに不正アクセス",
+    "en": "Unauthorized access to NHN Techorus management servers"
+  },
+  "summary": {
+    "ja": "NHN テコラスは管理サーバーへの不正アクセスを確認しました。一部の顧客の認証情報が漏えいし、同社はメール配信サービスを停止しました。",
+    "en": "NHN Techorus confirmed unauthorized access to its management servers. Some customers’ credentials leaked, and the company suspended its mail delivery service."
+  },
+  "occurredAt": "2026-12-06",
+  "disclosedAt": "2026-12-07",
+  "reviewedAt": "2026-12-14",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "一部の顧客のシステム環境情報と認証情報が漏えいしました。",
+        "en": "System environment details and credentials leaked for some customers."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "第3報「現時点で把握している影響および被害状況」"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "同社は、メール配信サービス（MMDS）で個人情報が漏えいした可能性が高いと説明しました。",
+        "en": "For MMDS, the company assessed that a leak of personal data was likely."
+      },
+      "status": "inferred",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "第3報「メール配信サービス（MMDS）について」"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "text": {
+        "ja": "同社が第1報で示した不正アクセスの発生日です。",
+        "en": "The first notice dates the unauthorized access to December 6."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "ja": "同社は対応を開始し、管理サーバーへの不正アクセスの痕跡を公表しました。",
+        "en": "The company began its response and disclosed signs of unauthorized access."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "text": {
+        "ja": "一部の顧客環境で別の侵入経路も確認したと公表しました。",
+        "en": "The company reported a different access route in some customer environments."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "ja": "一部の顧客システムは順次再開し、MMDSは引き続き停止中と報告しました。",
+        "en": "The company reported that some customer systems were returning to service while MMDS remained suspended."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "同社は対象サーバーを隔離・停止し、安全を確認した顧客システムから順次再開しました。",
+        "en": "The company isolated and stopped affected servers and resumed operation of customer systems in stages after safety checks."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "第2報「対応状況」、第3報「現在の調査および対応状況」"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "委託先が管理する認証情報を特定し、更新後に古い認証情報を無効にできるか確認します。",
+      "en": "Identify credentials held by service providers and check whether old credentials can be revoked after rotation."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The disclosures do not establish attacker use of AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "最初の侵入方法、顧客ごとの影響範囲、漏えいした個人情報の総件数は不明です。",
+      "en": "The initial entry method, impact by customer and total number of personal records leaked remain unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "【第3報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ",
+      "url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
+      "publisher": "NHN テコラス",
+      "kind": "organization",
+      "publishedAt": "2026-12-07",
+      "reviewedAt": "2026-12-14"
+    }
+  ],
+  "ruleIds": [
+    "SEC-005"
+  ]
+}

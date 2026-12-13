@@ -1,7 +1,7 @@
 {
   "id": "SEC-007",
-  "version": "1.1.0",
-  "updatedAt": "2026-10-09",
+  "version": "1.1.1",
+  "updatedAt": "2026-12-14",
   "title": {
     "ja": "CIで実行する外部コードと権限を確認する",
     "en": "Inspect external CI code and permissions"
@@ -66,6 +66,7 @@
     "anthropic-cyber-evals-2026",
     "axios-npm-2026",
     "codecov-2021",
+    "hashicorp-ci-hcp-terraform-2026",
     "innovation-github-2026",
     "postman-shai-hulud-2025",
     "rust-arrayref-2026",

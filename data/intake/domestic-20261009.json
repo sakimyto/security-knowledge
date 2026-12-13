@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "id": "domestic-20261009",
   "receivedAt": "2026-10-09",
-  "reviewedAt": "2026-12-07",
+  "reviewedAt": "2026-12-14",
   "year": 2026,
   "yearProvenance": "user-confirmed-2026",
   "originalSourceUrl": null,
@@ -1371,12 +1371,12 @@
         "provenance": "user-supplied-unverified"
       },
       "status": "awaiting-primary-source",
-      "reviewedAt": "2026-10-09",
+      "reviewedAt": "2026-12-14",
       "catalogIncidentIds": [],
       "verified": {
         "summary": {
-          "ja": "e-Taxの203人に対応する一次資料を特定できませんでした。見つかった国税庁資料はシステムの処理遅延に関する別の内容です。",
-          "en": "The located tax-agency document concerns a system slowdown, not this 203-person incident. The corresponding first-party notice remains unidentified."
+          "ja": "国税庁の贈与税に関する機能案内とお知らせ一覧では、受付の203人に対応する事故の公表を確認できませんでした。",
+          "en": "The tax agency’s gift tax feature notice and announcements index did not establish the incident involving the supplied figure of 203 people."
         },
         "disclosedAt": null,
         "sourceUrls": [],
@@ -1384,15 +1384,17 @@
       },
       "gaps": [
         {
-          "ja": "e-Taxの203人に対応する一次資料を特定できませんでした。見つかった国税庁資料はシステムの処理遅延に関する別の内容です。",
-          "en": "Primary evidence does not yet establish the supplied incident scope, count or cause; retain this candidate for follow-up."
+          "ja": "誤表示の範囲、人数、公表日を裏付ける当事者の資料を引き続き確認します。",
+          "en": "The scope of the reported display error, number of people and disclosure date still require primary evidence."
         }
       ],
       "discoveryUrls": [
         "https://www.pahoo.org/e-soul/privacy/casestudy/case-023-02.shtm"
       ],
       "attemptedSourceUrls": [
-        "https://www.nta.go.jp/files/000041014.pdf"
+        "https://www.nta.go.jp/files/000041014.pdf",
+        "https://www.e-tax.nta.go.jp/topics/2026/topics_20260527.htm",
+        "https://www.e-tax.nta.go.jp/topics/index.html"
       ],
       "retrievalFailures": [],
       "retry": true

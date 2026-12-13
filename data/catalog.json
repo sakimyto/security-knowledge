@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.2.0",
-  "version": "0.14.0",
-  "updatedAt": "2026-12-07",
+  "version": "0.15.0",
+  "updatedAt": "2026-12-14",
   "title": {
     "ja": "Security Knowledge — 事故から点検へ",
     "en": "Security Knowledge — From incidents to checks"
@@ -10,8 +10,8 @@
   "repositoryPath": "",
   "license": "MIT",
   "coverage": {
-    "ja": "一次資料を確認した国内外166事例と16点検ルールの選定DBです。公表日が2025-12-07〜2026-12-07の144事例、期間外17事例、公表日不明5事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
-    "en": "A curated database of 166 primary-source records and 16 inspection rules: 144 disclosed during 2025-12-07–2026-12-07, 17 outside and 5 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
+    "ja": "一次資料を確認した国内外169事例と16点検ルールの選定DBです。公表日が2025-12-14〜2026-12-14の146事例、期間外18事例、公表日不明5事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
+    "en": "A curated database of 169 primary-source records and 16 inspection rules: 146 disclosed during 2025-12-14–2026-12-14, 18 outside and 5 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
   },
   "incidents": [
     {
@@ -8445,6 +8445,145 @@
       ]
     },
     {
+      "id": "hashicorp-ci-hcp-terraform-2026",
+      "organization": "HashiCorp",
+      "title": {
+        "ja": "HashiCorpのCIで不審な活動、HCP Terraformで不正アクセス",
+        "en": "Malicious CI activity and unauthorized access to HCP Terraform"
+      },
+      "summary": {
+        "ja": "HashiCorpはCIで不審な活動を検知し、その後、HCP Terraformへの不正アクセスを公表しました。同社は影響を受けた一部の顧客に直接通知しました。",
+        "en": "HashiCorp detected suspicious CI activity and later disclosed unauthorized access to HCP Terraform. It notified the affected subset of customers directly."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-12-07",
+      "reviewedAt": "2026-12-14",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "HCP Terraformへの不正アクセスで、一部の顧客が影響を受けました。",
+            "en": "Unauthorized access affected a small subset of HCP Terraform customers."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "December 9 and 11 updates, customer impact"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "同社は12月9日時点で、公開済みのコミュニティ版と企業向け製品が改ざんされた証拠を確認していません。",
+            "en": "As of December 9, HashiCorp had found no evidence of compromise of published community or enterprise product releases."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "December 9 update, scope and release integrity"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-05",
+          "text": {
+            "ja": "同社がCIで不審な活動を検知しました。",
+            "en": "HashiCorp detected suspicious activity involving its CI systems."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "text": {
+            "ja": "CIに関する調査を公表しました。",
+            "en": "HashiCorp disclosed its CI investigation."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-09",
+          "text": {
+            "ja": "HCP Terraformへの不正アクセスを公表しました。",
+            "en": "HashiCorp disclosed unauthorized access to HCP Terraform."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": {
+            "ja": "影響を受けた顧客への通知とサービス停止の継続を報告しました。",
+            "en": "HashiCorp reported notifying affected customers and continued service suspension."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "同社はHCP Terraformを停止し、自社が公開した製品やプロバイダーの完全性を調べました。",
+            "en": "HashiCorp suspended HCP Terraform and checked the integrity of its product releases and providers."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "December 9 update, containment and validation"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "CIから署名や配布に使う権限を確認し、各リリースを実行記録と照合します。",
+          "en": "Review CI permissions for signing and distribution and match each release to the corresponding run."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "初回侵入日と侵入方法は不明です。CIからHCP Terraformへ侵入したかどうかは公表資料からは判断できません。",
+          "en": "The initial entry date and method remain unknown. The bulletin does not establish a path from CI to HCP Terraform."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "HCSEC-2026-64 – Security Update Regarding HashiCorp CI Systems (updated December 11, 2026)",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+          "publisher": "HashiCorp",
+          "kind": "organization",
+          "publishedAt": "2026-12-07",
+          "reviewedAt": "2026-12-14"
+        }
+      ],
+      "ruleIds": [
+        "SEC-007"
+      ]
+    },
+    {
       "id": "hiho-mypage-2026",
       "organization": "ハイホー",
       "title": {
@@ -11790,6 +11929,144 @@
       ]
     },
     {
+      "id": "lg-energy-solution-production-2026",
+      "organization": "LG Energy Solution",
+      "title": {
+        "ja": "LG Energy Solutionがサイバー攻撃への対応で全拠点の生産を停止",
+        "en": "LG Energy Solution halted production worldwide to contain a cyberattack"
+      },
+      "summary": {
+        "ja": "LG Energy Solutionはサイバー攻撃の被害拡大を防ぐためにネットワークを遮断し、全拠点で生産を停止しました。12月8日の訂正開示によると、大半の拠点が生産を再開しました。",
+        "en": "LG Energy Solution disconnected its network to contain a cyberattack, halting production worldwide. Its December 8 correction reported that most sites had resumed production."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-12-07",
+      "reviewedAt": "2026-12-14",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "同社が被害拡大を防ぐためネットワークを遮断した結果、韓国を含む全生産拠点で操業が止まりました。",
+            "en": "A precautionary network shutdown halted production at all sites worldwide, including those in South Korea."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "생산중단, items 3–4 and 7"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "12月8日時点で、梧倉の第1・第2工場を含む大半の生産拠点が操業を再開しました。",
+            "en": "By December 8, most production sites had resumed operations, including Ochang plants 1 and 2."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s2"
+          ],
+          "locator": "정정신고, 재개 진행 상황"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-06",
+          "text": {
+            "ja": "同社がサイバー攻撃を確認し、生産を停止しました。",
+            "en": "The company detected a cyberattack and stopped production."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "text": {
+            "ja": "同社が生産停止を開示しました。",
+            "en": "The company disclosed the production halt."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "text": {
+            "ja": "同社が訂正開示で再開状況を報告しました。",
+            "en": "A corrected filing reported progress in restarting production."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "同社は対策を施し、生産拠点ごとに安全性を確認して操業を再開しました。",
+            "en": "The company applied protective measures and checked safety at individual sites before restarting operations."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s2"
+          ],
+          "locator": "訂正後の開示、対策と再開状況"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "ネットワークを隔離したときに止まる工程と、拠点ごとに再開を判断する条件を確認します。",
+          "en": "Identify production steps affected by network isolation and check restart criteria for each site."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "攻撃の開始日と侵入方法は不明です。開示の売上高は損害額を示していません。",
+          "en": "The start date and entry method remain unknown. The sales figure in the filing does not measure losses."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "생산중단",
+          "url": "https://kind.krx.co.kr/external/2026/12/07/000244/20261207000421/61241.htm",
+          "publisher": "LG Energy Solution",
+          "kind": "organization",
+          "publishedAt": "2026-12-07",
+          "reviewedAt": "2026-12-14"
+        },
+        {
+          "id": "s2",
+          "title": "[기재정정] 생산중단",
+          "url": "https://kind.krx.co.kr/external/2026/12/08/000200/20261208000347/61241.htm",
+          "publisher": "LG Energy Solution",
+          "kind": "organization",
+          "publishedAt": "2026-12-08",
+          "reviewedAt": "2026-12-14"
+        }
+      ],
+      "ruleIds": [
+        "SEC-013"
+      ]
+    },
+    {
       "id": "logicvein-2025",
       "organization": "ロジックベイン",
       "title": {
@@ -13560,6 +13837,145 @@
         "SEC-006",
         "SEC-009",
         "SEC-013"
+      ]
+    },
+    {
+      "id": "nhn-techorus-management-2026",
+      "organization": "NHN Techorus",
+      "title": {
+        "ja": "NHN テコラスの管理サーバーに不正アクセス",
+        "en": "Unauthorized access to NHN Techorus management servers"
+      },
+      "summary": {
+        "ja": "NHN テコラスは管理サーバーへの不正アクセスを確認しました。一部の顧客の認証情報が漏えいし、同社はメール配信サービスを停止しました。",
+        "en": "NHN Techorus confirmed unauthorized access to its management servers. Some customers’ credentials leaked, and the company suspended its mail delivery service."
+      },
+      "occurredAt": "2026-12-06",
+      "disclosedAt": "2026-12-07",
+      "reviewedAt": "2026-12-14",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "一部の顧客のシステム環境情報と認証情報が漏えいしました。",
+            "en": "System environment details and credentials leaked for some customers."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "第3報「現時点で把握している影響および被害状況」"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "同社は、メール配信サービス（MMDS）で個人情報が漏えいした可能性が高いと説明しました。",
+            "en": "For MMDS, the company assessed that a leak of personal data was likely."
+          },
+          "status": "inferred",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "第3報「メール配信サービス（MMDS）について」"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-06",
+          "text": {
+            "ja": "同社が第1報で示した不正アクセスの発生日です。",
+            "en": "The first notice dates the unauthorized access to December 6."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "text": {
+            "ja": "同社は対応を開始し、管理サーバーへの不正アクセスの痕跡を公表しました。",
+            "en": "The company began its response and disclosed signs of unauthorized access."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "text": {
+            "ja": "一部の顧客環境で別の侵入経路も確認したと公表しました。",
+            "en": "The company reported a different access route in some customer environments."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": {
+            "ja": "一部の顧客システムは順次再開し、MMDSは引き続き停止中と報告しました。",
+            "en": "The company reported that some customer systems were returning to service while MMDS remained suspended."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "同社は対象サーバーを隔離・停止し、安全を確認した顧客システムから順次再開しました。",
+            "en": "The company isolated and stopped affected servers and resumed operation of customer systems in stages after safety checks."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "第2報「対応状況」、第3報「現在の調査および対応状況」"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "委託先が管理する認証情報を特定し、更新後に古い認証情報を無効にできるか確認します。",
+          "en": "Identify credentials held by service providers and check whether old credentials can be revoked after rotation."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "最初の侵入方法、顧客ごとの影響範囲、漏えいした個人情報の総件数は不明です。",
+          "en": "The initial entry method, impact by customer and total number of personal records leaked remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "【第3報】弊社データセンター内の管理サーバーへの不正アクセスに関するお知らせ",
+          "url": "https://nhn-techorus.com/support/detail/QsLiJWT9",
+          "publisher": "NHN テコラス",
+          "kind": "organization",
+          "publishedAt": "2026-12-07",
+          "reviewedAt": "2026-12-14"
+        }
+      ],
+      "ruleIds": [
+        "SEC-005"
       ]
     },
     {
@@ -22714,8 +23130,8 @@
     },
     {
       "id": "SEC-005",
-      "version": "1.1.2",
-      "updatedAt": "2026-11-30",
+      "version": "1.1.3",
+      "updatedAt": "2026-12-14",
       "title": {
         "ja": "更新対象の資格情報と旧鍵の失効を照合する",
         "en": "Reconcile credential inventory and revocation"
@@ -22832,6 +23248,7 @@
         "metabase-2026",
         "mitsui-fudosan-directory-2026",
         "murauchi-2026",
+        "nhn-techorus-management-2026",
         "nice-mail-2026",
         "nikkei-m365-2026",
         "nikkei-workspace-2026",
@@ -23002,8 +23419,8 @@
     },
     {
       "id": "SEC-007",
-      "version": "1.1.0",
-      "updatedAt": "2026-10-09",
+      "version": "1.1.1",
+      "updatedAt": "2026-12-14",
       "title": {
         "ja": "CIで実行する外部コードと権限を確認する",
         "en": "Inspect external CI code and permissions"
@@ -23070,6 +23487,7 @@
         "anthropic-cyber-evals-2026",
         "axios-npm-2026",
         "codecov-2021",
+        "hashicorp-ci-hcp-terraform-2026",
         "innovation-github-2026",
         "postman-shai-hulud-2025",
         "rust-arrayref-2026",
@@ -23830,8 +24248,8 @@
     },
     {
       "id": "SEC-013",
-      "version": "1.1.2",
-      "updatedAt": "2026-11-09",
+      "version": "1.1.3",
+      "updatedAt": "2026-12-14",
       "title": {
         "ja": "隔離手順とバックアップの復元を確認する",
         "en": "Inspect containment and backup restoration"
@@ -23913,16 +24331,17 @@
         "gex-ransomware-2026",
         "idcf-ransomware-2026",
         "keio-ransomware-2026",
+        "lg-energy-solution-production-2026",
         "logicvein-2025",
         "medley-atlink-2026",
+        "nec-contractor-breach-2026",
         "nichirei-2026",
         "nihontelenet-ransomware-2026",
         "nishiyama-2026",
         "nostrum-smartspi-2026",
         "omu-ransomware-2026",
         "ryomo-systems-2026",
-        "sakura-hosting-2026",
-        "nec-contractor-breach-2026"
+        "sakura-hosting-2026"
       ],
       "references": [
         {
@@ -24193,5 +24612,5 @@
       "provenance": "editorial-guidance"
     }
   ],
-  "contentHash": "7ab5bc9b80bb09cad8408c6c65a94c60822e4aa3199675880ad1d47e7065243e"
+  "contentHash": "f3d6bd129ae5c8413e71f3318107959467ae7059e649881304749a3c32f50e5e"
 }
