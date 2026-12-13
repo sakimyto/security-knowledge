@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogHash": "7ab5bc9b80bb09cad8408c6c65a94c60822e4aa3199675880ad1d47e7065243e",
+  "catalogHash": "f3d6bd129ae5c8413e71f3318107959467ae7059e649881304749a3c32f50e5e",
   "environment": "security-knowledge local proposal; source and generated data only",
-  "environmentRevision": "catalog-source-v0.14.0-20261207",
-  "checkedAt": "2026-12-06T23:47:51.731Z",
+  "environmentRevision": "catalog-source-v0.15.0-20261214",
+  "checkedAt": "2026-12-13T23:49:05.737Z",
   "results": [
     {
       "ruleId": "SEC-001",
@@ -47,7 +47,7 @@
     },
     {
       "ruleId": "SEC-005",
-      "ruleHash": "d3f61046ed116e6b7b85f40467acf501023d1fc60b09542124824b733aea4bdd",
+      "ruleHash": "f5cbd3ab684629d7d7d630034615b7131e3ec604e63699aad6a71df01b5c73be",
       "assetId": "public-security-knowledge-repository",
       "status": "unverified",
       "scope": "Public repository source and distribution only; no production environment inspection",
@@ -67,7 +67,7 @@
     },
     {
       "ruleId": "SEC-007",
-      "ruleHash": "154186523c183ea0ec0059b951eb9b35f0ac41557c28df13c071663be3aef6ee",
+      "ruleHash": "6f1810869ab76143a8c9f08fcf54a0570e20d5e2a4e861e9d9b1dea4013b3440",
       "assetId": "public-security-knowledge-repository",
       "status": "unverified",
       "scope": "Public repository source and distribution only; no production environment inspection",
@@ -127,7 +127,7 @@
     },
     {
       "ruleId": "SEC-013",
-      "ruleHash": "630183526a6d030807db345f6214176c12ca911fb261bde3abebc1c355a21d98",
+      "ruleHash": "2d79130b4da671f7935a2802fa4874fd96d0173ee10fc226b55719560faa4a55",
       "assetId": "public-security-knowledge-repository",
       "status": "unverified",
       "scope": "Public repository source and distribution only; no production environment inspection",

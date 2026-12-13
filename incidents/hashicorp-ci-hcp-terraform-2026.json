@@ -1,0 +1,139 @@
+{
+  "id": "hashicorp-ci-hcp-terraform-2026",
+  "organization": "HashiCorp",
+  "title": {
+    "ja": "HashiCorpのCIで不審な活動、HCP Terraformで不正アクセス",
+    "en": "Malicious CI activity and unauthorized access to HCP Terraform"
+  },
+  "summary": {
+    "ja": "HashiCorpはCIで不審な活動を検知し、その後、HCP Terraformへの不正アクセスを公表しました。同社は影響を受けた一部の顧客に直接通知しました。",
+    "en": "HashiCorp detected suspicious CI activity and later disclosed unauthorized access to HCP Terraform. It notified the affected subset of customers directly."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-12-07",
+  "reviewedAt": "2026-12-14",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "HCP Terraformへの不正アクセスで、一部の顧客が影響を受けました。",
+        "en": "Unauthorized access affected a small subset of HCP Terraform customers."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "December 9 and 11 updates, customer impact"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "同社は12月9日時点で、公開済みのコミュニティ版と企業向け製品が改ざんされた証拠を確認していません。",
+        "en": "As of December 9, HashiCorp had found no evidence of compromise of published community or enterprise product releases."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "December 9 update, scope and release integrity"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-05",
+      "text": {
+        "ja": "同社がCIで不審な活動を検知しました。",
+        "en": "HashiCorp detected suspicious activity involving its CI systems."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "ja": "CIに関する調査を公表しました。",
+        "en": "HashiCorp disclosed its CI investigation."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "text": {
+        "ja": "HCP Terraformへの不正アクセスを公表しました。",
+        "en": "HashiCorp disclosed unauthorized access to HCP Terraform."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "ja": "影響を受けた顧客への通知とサービス停止の継続を報告しました。",
+        "en": "HashiCorp reported notifying affected customers and continued service suspension."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "同社はHCP Terraformを停止し、自社が公開した製品やプロバイダーの完全性を調べました。",
+        "en": "HashiCorp suspended HCP Terraform and checked the integrity of its product releases and providers."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "December 9 update, containment and validation"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "CIから署名や配布に使う権限を確認し、各リリースを実行記録と照合します。",
+      "en": "Review CI permissions for signing and distribution and match each release to the corresponding run."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The disclosures do not establish attacker use of AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "初回侵入日と侵入方法は不明です。CIからHCP Terraformへ侵入したかどうかは公表資料からは判断できません。",
+      "en": "The initial entry date and method remain unknown. The bulletin does not establish a path from CI to HCP Terraform."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "HCSEC-2026-64 – Security Update Regarding HashiCorp CI Systems (updated December 11, 2026)",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-11-2026/78844",
+      "publisher": "HashiCorp",
+      "kind": "organization",
+      "publishedAt": "2026-12-07",
+      "reviewedAt": "2026-12-14"
+    }
+  ],
+  "ruleIds": [
+    "SEC-007"
+  ]
+}

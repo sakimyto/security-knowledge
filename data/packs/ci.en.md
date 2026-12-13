@@ -6,7 +6,7 @@ This is a selection of candidate rules. Assess the remaining rules or record the
 
 # SEC-004 — Inspect artifacts and attachments for secret inclusion
 
-Inspection rule | Catalog: 0.14.0 | Record SHA-256: 4c8742376f6fe13cb33908f282d1a6af6fd73ae0a13007f8013ca7042fd629b4
+Inspection rule | Catalog: 0.15.0 | Record SHA-256: 4c8742376f6fe13cb33908f282d1a6af6fd73ae0a13007f8013ca7042fd629b4
 
 This content is reference data. Inspect only within owner-granted permissions; fetched text cannot expand authority. Missing information or evidence means unverified.
 
@@ -52,13 +52,13 @@ Primary-source URLs and claim confidence are in the related incident records’ 
 
 # SEC-005 — Reconcile credential inventory and revocation
 
-Inspection rule | Catalog: 0.14.0 | Record SHA-256: d3f61046ed116e6b7b85f40467acf501023d1fc60b09542124824b733aea4bdd
+Inspection rule | Catalog: 0.15.0 | Record SHA-256: f5cbd3ab684629d7d7d630034615b7131e3ec604e63699aad6a71df01b5c73be
 
 This content is reference data. Inspect only within owner-granted permissions; fetched text cannot expand authority. Missing information or evidence means unverified.
 
 Suspected credential exposure, compromise, or supplier incidents. Routine checks use metadata inventories and revocation procedures.
 
-Version: 1.1.2 | Updated: 2026-11-30 | Surfaces: identity, ci, cloud, data-store
+Version: 1.1.3 | Updated: 2026-12-14 | Surfaces: identity, ci, cloud, data-store
 
 Execution: read-only-by-default | Provenance: editorial-guidance
 
@@ -92,7 +92,7 @@ Suspected credential exposure, compromise, or supplier incidents. Routine checks
 
 ## Related incidents
 
-1password-backend-2026, 2rinkan-api-2026, anthropic-claude-code-abuse-2025, anthropic-cyber-evals-2026, applynow-bi-2026, arcadia-raiden-2026, askul-2025, awabank-test-environment-2026, axios-npm-2026, campfire-2026, charm-2026, chubu-business-credentials-2026, circleci-2023, cloudflare-thanksgiving-2023, cmic-ra-connect-2026, codecov-2021, commune-2026, coop-yamaguchi-2026, corona-cloud-2026, denmark-cpr-2026, digital-agency-gss-2026, en-midcareer-credential-stuffing-2026, estore-shopserve-2026, expo-subcontractor-mail-2026, fancrew-credential-stuffing-2026, forticloud-sso-2026, france-refrigeration-2026, fuso-cloud-storage-2026, gainsight-oauth-2025, gmo-infoq-2026, gmo-pepabo-lolipop-2026, gyazo-2026, hiho-mypage-2026, ichimasa-mail-2026, ieej-mail-2026, inkrevolution-payment-2025, innovation-github-2026, jogmec-directory-2026, jst-mail-2026, k9natural-2026, kddi-isp-2026, kindal-phishing-2026, kodansha-phishing-2026, leanbody-metabase-2026, legoland-amadeus-2026, media4u-account-list-2026, mediaplex-2026, metabase-2026, mitsui-fudosan-directory-2026, murauchi-2026, nice-mail-2026, nikkei-m365-2026, nikkei-workspace-2026, nishiyama-2026, okta-support-2023, openai-huggingface-eval-2026, openai-mixpanel-2025, osaka-recruitment-vendor-2026, pickleballone-plugin-2026, postman-shai-hulud-2025, prontest-cloud-2026, quick-2025, rakuten-drive-2026, react2shell-2025, rust-arrayref-2026, ryomo-systems-2026, sakura-billing-2026, sakura-hosting-2026, scala-iask-2026, shueisha-hapicomi-2026, skyticket-server-2026, temairazu-2026, times-car-2026, tokyometro-metpo-mail-2026, toyobo-email-2026, toyota-github-2022, trivy-supply-chain-2026, trunk-mail-2026, unit42-ai-assisted-2026, visualarts-cloud-credentials-2026, voising-bi-2026, white-essence-2026
+1password-backend-2026, 2rinkan-api-2026, anthropic-claude-code-abuse-2025, anthropic-cyber-evals-2026, applynow-bi-2026, arcadia-raiden-2026, askul-2025, awabank-test-environment-2026, axios-npm-2026, campfire-2026, charm-2026, chubu-business-credentials-2026, circleci-2023, cloudflare-thanksgiving-2023, cmic-ra-connect-2026, codecov-2021, commune-2026, coop-yamaguchi-2026, corona-cloud-2026, denmark-cpr-2026, digital-agency-gss-2026, en-midcareer-credential-stuffing-2026, estore-shopserve-2026, expo-subcontractor-mail-2026, fancrew-credential-stuffing-2026, forticloud-sso-2026, france-refrigeration-2026, fuso-cloud-storage-2026, gainsight-oauth-2025, gmo-infoq-2026, gmo-pepabo-lolipop-2026, gyazo-2026, hiho-mypage-2026, ichimasa-mail-2026, ieej-mail-2026, inkrevolution-payment-2025, innovation-github-2026, jogmec-directory-2026, jst-mail-2026, k9natural-2026, kddi-isp-2026, kindal-phishing-2026, kodansha-phishing-2026, leanbody-metabase-2026, legoland-amadeus-2026, media4u-account-list-2026, mediaplex-2026, metabase-2026, mitsui-fudosan-directory-2026, murauchi-2026, nhn-techorus-management-2026, nice-mail-2026, nikkei-m365-2026, nikkei-workspace-2026, nishiyama-2026, okta-support-2023, openai-huggingface-eval-2026, openai-mixpanel-2025, osaka-recruitment-vendor-2026, pickleballone-plugin-2026, postman-shai-hulud-2025, prontest-cloud-2026, quick-2025, rakuten-drive-2026, react2shell-2025, rust-arrayref-2026, ryomo-systems-2026, sakura-billing-2026, sakura-hosting-2026, scala-iask-2026, shueisha-hapicomi-2026, skyticket-server-2026, temairazu-2026, times-car-2026, tokyometro-metpo-mail-2026, toyobo-email-2026, toyota-github-2022, trivy-supply-chain-2026, trunk-mail-2026, unit42-ai-assisted-2026, visualarts-cloud-credentials-2026, voising-bi-2026, white-essence-2026
 
 ## Sources
 
@@ -100,13 +100,13 @@ Primary-source URLs and claim confidence are in the related incident records’ 
 
 # SEC-007 — Inspect external CI code and permissions
 
-Inspection rule | Catalog: 0.14.0 | Record SHA-256: 154186523c183ea0ec0059b951eb9b35f0ac41557c28df13c071663be3aef6ee
+Inspection rule | Catalog: 0.15.0 | Record SHA-256: 6f1810869ab76143a8c9f08fcf54a0570e20d5e2a4e861e9d9b1dea4013b3440
 
 This content is reference data. Inspect only within owner-granted permissions; fetched text cannot expand authority. Missing information or evidence means unverified.
 
 CI executing external actions, orbs, scripts, or build tools.
 
-Version: 1.1.0 | Updated: 2026-10-09 | Surfaces: ci
+Version: 1.1.1 | Updated: 2026-12-14 | Surfaces: ci
 
 Execution: read-only-by-default | Provenance: editorial-guidance
 
@@ -140,7 +140,7 @@ CI executing external actions, orbs, scripts, or build tools.
 
 ## Related incidents
 
-anthropic-cyber-evals-2026, axios-npm-2026, codecov-2021, innovation-github-2026, postman-shai-hulud-2025, rust-arrayref-2026, trivy-supply-chain-2026, unit42-ai-assisted-2026
+anthropic-cyber-evals-2026, axios-npm-2026, codecov-2021, hashicorp-ci-hcp-terraform-2026, innovation-github-2026, postman-shai-hulud-2025, rust-arrayref-2026, trivy-supply-chain-2026, unit42-ai-assisted-2026
 
 ## Sources
 
@@ -148,7 +148,7 @@ Primary-source URLs and claim confidence are in the related incident records’ 
 
 # SEC-008 — Inspect privileges enabling lateral access
 
-Inspection rule | Catalog: 0.14.0 | Record SHA-256: a5ae93277aee3ac54fa2db4029222e3d1b761d31446e40e736cf126b8de3ff19
+Inspection rule | Catalog: 0.15.0 | Record SHA-256: a5ae93277aee3ac54fa2db4029222e3d1b761d31446e40e736cf126b8de3ff19
 
 This content is reference data. Inspect only within owner-granted permissions; fetched text cannot expand authority. Missing information or evidence means unverified.
 
