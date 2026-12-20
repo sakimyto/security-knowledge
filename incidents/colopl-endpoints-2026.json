@@ -1,0 +1,121 @@
+{
+  "id": "colopl-endpoints-2026",
+  "organization": "コロプラ",
+  "title": {
+    "ja": "コロプラの業務用端末からファイル名の一部が流出",
+    "en": "File names leaked from COLOPL work devices"
+  },
+  "summary": {
+    "ja": "コロプラは、ジョーシスから盗まれた認証情報が一部の業務用端末への不正アクセスに使われたと公表しました。流出したファイル名には従業員の氏名など146件が含まれます。",
+    "en": "COLOPL reported that credentials stolen from Josys were used to access some work devices. Leaked file names included 146 entries containing employee names or similar information."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-12-15",
+  "reviewedAt": "2026-12-21",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "credentials",
+    "endpoint"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "entry",
+      "text": {
+        "ja": "コロプラによると、ジョーシスへの不正アクセスで盗まれた認証情報が使われ、一部の業務用端末で不正なプログラムが実行されました。",
+        "en": "According to COLOPL, credentials stolen in the Josys incident were used to run an unauthorized program on some work devices."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "本文第1段落"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "流出したファイル名の一部に従業員の氏名など146件が含まれます。ファイルの内容とゲーム利用者の情報は流出した情報に含まれません。",
+        "en": "Leaked file names included 146 entries with employee names or similar information. COLOPL reported no disclosure of file contents or game customer information."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "本文第2段落"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-08",
+      "text": {
+        "ja": "コロプラは不正なプログラムの実行を確認しました。",
+        "en": "COLOPL confirmed that an unauthorized program had run."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "text": {
+        "ja": "同社は情報の流出を公表しました。",
+        "en": "COLOPL disclosed the leak."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "コロプラは影響を調査し、該当者に個別に連絡すると発表しました。",
+        "en": "COLOPL investigated the impact and announced plans to contact those affected individually."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "本文第1・2段落"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "外部サービスに登録した認証情報で操作できる端末と権限を確認します。",
+      "en": "Check which devices and privileges are accessible through credentials held by external services."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The disclosures do not establish attacker use of AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "最初の不正アクセスの日付、対象端末の台数、重複を除いた人数は不明です。",
+      "en": "The initial access date, number of devices and number of distinct individuals remain unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "一部の業務用端末への不正アクセスについて",
+      "url": "https://colopl.co.jp/news/other/2026121502.php",
+      "publisher": "コロプラ",
+      "kind": "organization",
+      "publishedAt": "2026-12-15",
+      "reviewedAt": "2026-12-21"
+    }
+  ],
+  "ruleIds": [
+    "SEC-005",
+    "SEC-008"
+  ]
+}

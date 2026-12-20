@@ -1,0 +1,161 @@
+{
+  "id": "onamae-rental-server-2026",
+  "organization": "GMOインターネット",
+  "title": {
+    "ja": "お名前.com レンタルサーバーへの不正アクセスでサービスを停止",
+    "en": "Unauthorized access interrupted Onamae.com web hosting"
+  },
+  "summary": {
+    "ja": "GMOインターネットは不正アクセスを確認し、お名前.com レンタルサーバーを停止しました。環境を再構築し、12月20日に全サーバーを再開しましたが、一部のサイトで不具合が残りました。",
+    "en": "GMO Internet suspended Onamae.com hosting after confirming unauthorized access. It rebuilt the environment and restarted all servers on December 20, but some sites still had problems."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-12-14",
+  "reviewedAt": "2026-12-21",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "entry",
+      "text": {
+        "ja": "一部のWebサーバーで不正アクセスの可能性を検知し、翌日に不正アクセスを確認しました。",
+        "en": "GMO Internet detected signs of possible unauthorized access on some web servers and confirmed the incident the following day."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1",
+        "s2"
+      ],
+      "locator": "12月14日冒頭、12月20日更新「経緯」"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "全サーバーの再開後も一部のサイトでは、設定やカスタマイズに起因する表示や動作の不具合が残りました。復旧に使ったバックアップより後の更新が反映されていない可能性があります。",
+        "en": "Some sites still had display or functional problems after all servers restarted. Updates made after the backup may be missing."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s2"
+      ],
+      "locator": "12月20日16時時点、再開前の確認と利用者向け案内"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-12",
+      "text": {
+        "ja": "不正アクセスの可能性を検知しました。",
+        "en": "The provider detected possible unauthorized access."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "text": {
+        "ja": "不正アクセスを確認し、サービスを停止しました。",
+        "en": "The provider confirmed unauthorized access and suspended service."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "text": {
+        "ja": "不正アクセスの可能性を公表し、同日中にメールの送受信を全面再開しました。",
+        "en": "The provider disclosed possible unauthorized access and fully restored mail delivery that day."
+      },
+      "sourceIds": [
+        "s1",
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "text": {
+        "ja": "Web表示を順次再開しました。",
+        "en": "Web service began to resume in stages."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "text": {
+        "ja": "全サーバーを再開しました。",
+        "en": "The provider finished restarting all servers."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "同社はサーバー環境を再構築し、12月12日午前6時より前に取得したバックアップからデータを復旧しました。",
+        "en": "The provider rebuilt the servers and restored data from backups taken before 06:00 on December 12."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s2"
+      ],
+      "locator": "12月20日更新「環境の再構築」「データの復旧」"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "バックアップの取得時刻と復旧できる範囲を確認し、復元後にサイトの表示と主要な操作を試します。",
+      "en": "Verify the backup time and recovery window, then test pages and key functions after restoration."
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The disclosures do not establish attacker use of AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "最初の侵入日時、侵入方法、個々のサイトで復元できなかった更新の範囲は不明です。",
+      "en": "The initial access time, entry method and extent of any lost updates on individual sites remain unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "【重要】[お名前.com レンタルサーバー] サービスの停止に関するお知らせとお詫び",
+      "url": "https://www.onamae.com/news/article/11706/",
+      "publisher": "GMOインターネット",
+      "kind": "organization",
+      "publishedAt": "2026-12-14",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "id": "s2",
+      "title": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開のお知らせ（2026年12月20日 15時30分より再開）",
+      "url": "https://www.onamae.com/news/article/11718/",
+      "publisher": "GMOインターネット",
+      "kind": "organization",
+      "publishedAt": "2026-12-17",
+      "reviewedAt": "2026-12-21"
+    }
+  ],
+  "ruleIds": [
+    "SEC-013"
+  ]
+}

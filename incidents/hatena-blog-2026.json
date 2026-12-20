@@ -1,0 +1,153 @@
+{
+  "id": "hatena-blog-2026",
+  "organization": "はてな",
+  "title": {
+    "ja": "はてなブログへの不正アクセスで128人のアカウントを悪用",
+    "en": "Intruders used 128 accounts after a Hatena Blog breach"
+  },
+  "summary": {
+    "ja": "はてなは、最大18,835人の通信に関する情報を第三者が読み取ったおそれがあると公表しました。このうち128人のアカウントで、なりすましを確認しました。",
+    "en": "Hatena reported possible exposure of request data for up to 18,835 users. It confirmed impersonation of 128 users within that group."
+  },
+  "occurredAt": "2026-12-06",
+  "disclosedAt": "2026-12-11",
+  "reviewedAt": "2026-12-21",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "implementation",
+    "configuration"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "cause",
+      "text": {
+        "ja": "外部URLの内容を取得する機能に不備がありました。内部の稼働状況ページには処理中の通信情報が表示され、一部のURLにはセッション情報が含まれていました。",
+        "en": "Hatena identified a flaw in the external URL retrieval feature. An internal status page displayed request data, and some URLs contained session information."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "1. 概要、4. 原因"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "通信情報を読み取られたおそれがあるのは最大18,835人で、対象か判定できない4,102人を含みます。このうち128人のアカウントでなりすましを確認しました。",
+        "en": "The estimate of up to 18,835 users includes 4,102 whose exposure could not be determined. Hatena confirmed impersonation of 128 users within that group."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "2. 対象となるユーザー、区分①・②"
+    },
+    {
+      "topic": "scope",
+      "text": {
+        "ja": "従業員用の管理画面で92人の登録情報が閲覧され、検索用データベースから最大2,170人の下書きに関する情報が読み出されました。各区分は重複する場合があります。",
+        "en": "The intruder viewed registration data for 92 users in the staff console and read draft-related data for up to 2,170 users from the search database. The groups may overlap."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "2. 区分③・④、3. (2)・(3)"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-06",
+      "text": {
+        "ja": "記録で確認できる最初の不正アクセスがありました。",
+        "en": "Hatena logged the earliest known unauthorized access."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "text": {
+        "ja": "エラー監視で不審な操作を検知しました。",
+        "en": "Error monitoring detected suspicious activity."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "text": {
+        "ja": "該当機能を停止し、修正後に再開しました。",
+        "en": "Hatena suspended the affected feature and restored it after a fix."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "ja": "はてなは被害を公表しました。",
+        "en": "Hatena disclosed the breach."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "はてなは12月8日までに79,574人を予防的にログアウトさせ、URLにセッション情報を含める処理を廃止しました。",
+        "en": "By December 8, Hatena had signed out 79,574 users as a precaution and stopped including session data in URLs."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "2. 区分表の注記、8. 再発防止に向けて"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "セッションを一括で失効できるか、内部の管理画面に通信情報が不要に表示されていないかを確認します。",
+      "en": "Check bulk session revocation and whether internal dashboards expose unnecessary request data."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The disclosures do not establish attacker use of AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "通信情報を読み取られた正確な人数と、重複を除いた被害人数は不明です。",
+      "en": "The exact number of users whose request data was read and the total number of distinct affected users remain unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告",
+      "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+      "publisher": "はてな",
+      "kind": "organization",
+      "publishedAt": "2026-12-11",
+      "reviewedAt": "2026-12-21"
+    }
+  ],
+  "ruleIds": [
+    "SEC-003",
+    "SEC-006"
+  ]
+}

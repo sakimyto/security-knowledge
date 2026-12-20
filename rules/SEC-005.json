@@ -1,7 +1,7 @@
 {
   "id": "SEC-005",
-  "version": "1.1.3",
-  "updatedAt": "2026-12-14",
+  "version": "1.1.4",
+  "updatedAt": "2026-12-21",
   "title": {
     "ja": "更新対象の資格情報と旧鍵の失効を照合する",
     "en": "Reconcile credential inventory and revocation"
@@ -79,6 +79,7 @@
     "cloudflare-thanksgiving-2023",
     "cmic-ra-connect-2026",
     "codecov-2021",
+    "colopl-endpoints-2026",
     "commune-2026",
     "coop-yamaguchi-2026",
     "corona-cloud-2026",
@@ -101,6 +102,7 @@
     "inkrevolution-payment-2025",
     "innovation-github-2026",
     "jogmec-directory-2026",
+    "josys-integration-keys-2026",
     "jst-mail-2026",
     "k9natural-2026",
     "kddi-isp-2026",
