@@ -13,7 +13,7 @@
     "ja": "一次資料を確認した国内外174事例と16点検ルールの選定DBです。公表日が2025-12-21〜2026-12-21の150事例、期間外20事例、公表日不明4事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
     "en": "A curated database of 174 primary-source records and 16 inspection rules: 150 disclosed during 2025-12-21–2026-12-21, 20 outside and 4 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
   },
-  "contentHash": "02666a649665fc07fb95c0b6b6d53c5cb64d16e1d0f68275ca9743d81af334ca",
+  "contentHash": "3beffc7d4c14201c43b956a1a6928741aad9140da29905de8feb994ce7bdd74b",
   "entries": [
     {
       "kind": "incident",
@@ -603,7 +603,7 @@
     {
       "kind": "incident",
       "id": "ntt-west-certificates-2026",
-      "hash": "34d0961e82114c4f81e2e22384a5d7f10cd07445c502b9a15e1a8f905a51ad64"
+      "hash": "83c4494319e981a7791be0ae26ba130723544e261d95025e5d439a4087604627"
     },
     {
       "kind": "incident",

@@ -17,7 +17,7 @@
 ## 新たな事故として数えなかった5項目
 
 - [Europolの発表](https://www.europol.europa.eu/media-press/newsroom/news/ransomware-group-akira-targeted-in-global-operation)はAkiraに対する国際共同摘発の報告です。
-- [.NET Frameworkに関するJPCERT/CCの追記](https://www.jpcert.or.jp/at/2026/at260039.html)は国内の被害報告やAIを使う攻撃に触れています。個々の被害組織やAIの関与を特定できず、個別の事故には加えていません。
+- [.NET Frameworkに関するJPCERT/CCの追記](https://www.jpcert.or.jp/at/2026/at260039.html)によると、AIエージェントを使った攻撃が確認されています。国内の組織からも被害の報告がありますが、被害組織ごとの事案を識別できる情報が足りないため、個別の事故には加えていません。
 - [Samba](https://www.samba.org/samba/latest_news.html#4.25.3)と[MongoDB](https://www.mongodb.com/docs/manual/release-notes/9.0/#909---dec-8-2026)は修正の公表です。両資料から個別の被害を確認できません。
 - [米空軍のCloud Oneに関する候補](https://piyolog.hatenadiary.jp/entry/2026/12/01/110744)は当事者による公表資料を確認できず、再確認の対象に残しました。
 

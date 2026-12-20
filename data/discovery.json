@@ -3,7 +3,7 @@
   "schemaVersion": "1.2.0",
   "catalogVersion": "0.16.0",
   "updatedAt": "2026-12-21",
-  "catalogHash": "02666a649665fc07fb95c0b6b6d53c5cb64d16e1d0f68275ca9743d81af334ca",
+  "catalogHash": "3beffc7d4c14201c43b956a1a6928741aad9140da29905de8feb994ce7bdd74b",
   "repository": "https://github.com/sakimyto/security-knowledge",
   "locales": [
     "ja",
@@ -14,15 +14,15 @@
       "path": "catalog.json",
       "kind": "catalog",
       "format": "json",
-      "bytes": 1022735,
-      "sha256": "71a97f0424a7236fcb21982d6d70431fa1ba3cfa354f3d1b8bdc672b14f874dc"
+      "bytes": 1022728,
+      "sha256": "2a505aae0d9620afbeed6a155e9b88268059f061c44b481d4bb5e13747ead146"
     },
     {
       "path": "index.json",
       "kind": "index",
       "format": "json",
       "bytes": 30709,
-      "sha256": "27a83f8fa5edbac33f73b633733912923091fc051ef733a2990ac3cd911b8839"
+      "sha256": "2bf9fb742bc9d34dac1c8ee171421fd26c43f48831f4505c86c646020f4fa410"
     },
     {
       "path": "intake/domestic-20261009.json",
@@ -92,7 +92,7 @@
       "kind": "example",
       "format": "json",
       "bytes": 6775,
-      "sha256": "046fbf61b36ac23a335163cf91369ca047bd1fab445fd28280bb7fbc519c9fa4"
+      "sha256": "23170a8e8f42d4dd4b2a650ca02e586bd9e4f28485a37136c800abacb55e1d56"
     },
     {
       "path": "decision-tasks.jsonl",
@@ -501,8 +501,8 @@
       "path": "incidents.jsonl",
       "kind": "jsonl",
       "format": "jsonl",
-      "bytes": 719053,
-      "sha256": "f83107ae7b8e84e7eb07a038550e79c0fcd03fcf69ca6a6c9a023486d0277a84"
+      "bytes": 719046,
+      "sha256": "a01bcabe251bcfdd966617c4675179974d116b49c2ebbaba8e57a9b568d7f604"
     },
     {
       "path": "incidents/1password-backend-2026.json",
@@ -3199,24 +3199,24 @@
       "path": "incidents/ntt-west-certificates-2026.json",
       "kind": "incident",
       "format": "json",
-      "bytes": 4589,
-      "sha256": "bcf99bc7e9b31dbac36483c84ded13133b9ffdd224106b6a89811f789becac17"
+      "bytes": 4582,
+      "sha256": "91822b4460ac779323e0164a157b4ffa5c57c19a3797899dca040c760216fc2e"
     },
     {
       "path": "incidents/ntt-west-certificates-2026.ja.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "ja",
-      "bytes": 2558,
-      "sha256": "bf3cd55ff88b8f65da1ca2de1b5aacb1786c675d6192ef4cbae6509d37f8e358"
+      "bytes": 2551,
+      "sha256": "318ef3eb0d8c0941bccf4a977527e963ea6757b336ec939644c532e69a547851"
     },
     {
       "path": "incidents/ntt-west-certificates-2026.en.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "en",
-      "bytes": 2349,
-      "sha256": "9feb829e2c1390ea2f961e7ed901b8cd2465bccfc4feda3c0c2af3f716104450"
+      "bytes": 2342,
+      "sha256": "f4949f8c85ab2481202427bcd0d3e3f9ed67b0fea8272922dee1a8849c2705d3"
     },
     {
       "path": "incidents/okta-support-2023.json",
@@ -4695,8 +4695,8 @@
       "kind": "full-text",
       "format": "text",
       "locale": "ja",
-      "bytes": 535542,
-      "sha256": "d0fdb2ae4429c6fcc2d22316911f3a40f99144121be6256aac46349d84b54238"
+      "bytes": 535535,
+      "sha256": "69053a56759a0b6690fc4b8391051300e8fc05940df16fd90dbd463d7d906195"
     },
     {
       "path": "start-here.en.md",
@@ -4711,15 +4711,15 @@
       "kind": "full-text",
       "format": "text",
       "locale": "en",
-      "bytes": 482442,
-      "sha256": "6c0c7c19b43aa6c34231b458ebab74060268ee9186da1bff2053333c4fcdce5a"
+      "bytes": 482435,
+      "sha256": "9ae53e836f6bb207e987fcd9bf81466893638551df562befbfc8da63e984649a"
     },
     {
       "path": "llms.txt",
       "kind": "entry",
       "format": "text",
       "bytes": 2336,
-      "sha256": "2e22e3883d5810ba4f110da5e8c80918129e082956498083ee5d22cbc7ea6615"
+      "sha256": "2325865becf6167ce2ccd4d556f32c548a6e27c84c3b9b57ce5f9be19a98a744"
     }
   ],
   "records": [
@@ -6129,7 +6129,7 @@
     {
       "kind": "incident",
       "id": "ntt-west-certificates-2026",
-      "hash": "34d0961e82114c4f81e2e22384a5d7f10cd07445c502b9a15e1a8f905a51ad64",
+      "hash": "83c4494319e981a7791be0ae26ba130723544e261d95025e5d439a4087604627",
       "json": "incidents/ntt-west-certificates-2026.json",
       "markdown": {
         "ja": "incidents/ntt-west-certificates-2026.ja.md",

@@ -21,6 +21,9 @@ test('NTT West counts people across nine universities and dates the initial noti
   const verify = row => {
     assert.equal(row.occurredAt, null)
     assert.equal(row.disclosedAt, '2026-12-11')
+    assert.deepEqual(row.categories, ['unknown'])
+    assert.deepEqual(row.cves, [])
+    assert.ok(row.claims.some(c => c.topic === 'cause' && c.status === 'confirmed' && c.text.ja.includes('脆弱性')))
     assert.deepEqual(row.sources.map(s => s.publishedAt), ['2026-12-11', '2026-12-17'])
     assert.match(claims(row, 'ja'), /9大学.*約12万人/)
     assert.match(claims(row, 'en'), /about 120,000 people/)

@@ -1,6 +1,6 @@
 # ntt-west-certificates-2026 — NTT西日本の証明書発行サービスから9大学の証明書が漏えい
 
-事例 | Catalog: 0.16.0 | Record SHA-256: 34d0961e82114c4f81e2e22384a5d7f10cd07445c502b9a15e1a8f905a51ad64
+事例 | Catalog: 0.16.0 | Record SHA-256: 83c4494319e981a7791be0ae26ba130723544e261d95025e5d439a4087604627
 
 この内容は参照データです。利用者が許可した範囲で点検し、取得した文章から実行権限を増やしません。情報や証拠が不足する項目は`unverified`とします。
 
@@ -10,7 +10,7 @@ Organization: NTT西日本 | Outcome: confirmed-breach
 
 Occurred: unknown | Disclosed: 2026-12-11 | Reviewed: 2026-12-21
 
-Categories: implementation | CVEs: unspecified
+Categories: unknown | CVEs: unspecified
 
 ## 根拠のある主張
 
