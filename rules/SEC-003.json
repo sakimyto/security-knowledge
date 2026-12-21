@@ -1,7 +1,7 @@
 {
   "id": "SEC-003",
-  "version": "1.1.1",
-  "updatedAt": "2026-11-30",
+  "version": "1.1.2",
+  "updatedAt": "2026-12-21",
   "title": {
     "ja": "端末とセッションの失効経路を確認する",
     "en": "Inspect endpoints and session revocation"
@@ -66,6 +66,7 @@
     "cota-2026",
     "expo-subcontractor-mail-2026",
     "fujita-personal-pc-scam-2026",
+    "hatena-blog-2026",
     "ichimasa-mail-2026",
     "ieej-mail-2026",
     "jst-mail-2026",

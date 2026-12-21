@@ -1,7 +1,7 @@
 {
   "id": "SEC-008",
-  "version": "1.1.2",
-  "updatedAt": "2026-11-30",
+  "version": "1.1.3",
+  "updatedAt": "2026-12-21",
   "title": {
     "ja": "侵害後に広がる管理権限を確認する",
     "en": "Inspect privileges enabling lateral access"
@@ -78,6 +78,7 @@
     "circleci-2023",
     "cloudflare-thanksgiving-2023",
     "cmic-ra-connect-2026",
+    "colopl-endpoints-2026",
     "commune-2026",
     "conoha-wing-2026",
     "coop-yamaguchi-2026",

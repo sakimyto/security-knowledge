@@ -6,12 +6,12 @@
     "en": "セイコーマート: unauthorized access and impact"
   },
   "summary": {
-    "ja": "セイコーマートアプリのサーバーへの不正アクセスを確認しました。手法の詳細は非公表です。 閲覧の対象は574,647人分です。第三報の572,022人分から増加しました。9月24日までの退会者は対象外です。",
-    "en": "Unauthorized access to the app server was confirmed; the method is withheld. 574,647 people’s data was accessed, revised from 572,022 in the third notice; members withdrawn by September 24 are excluded."
+    "ja": "セイコーマートは9月29日にアプリを経由した不正アクセスを公表しました。個人情報を閲覧された対象は、第三報の572,022人から第四報の574,647人に増えました。",
+    "en": "Seicomart disclosed unauthorized access via its app server on September 29. The fourth notice revised the number of people whose information was viewed from 572,022 to 574,647."
   },
   "occurredAt": null,
-  "disclosedAt": null,
-  "reviewedAt": "2026-10-09",
+  "disclosedAt": "2026-09-29",
+  "reviewedAt": "2026-12-21",
   "outcome": "confirmed-breach",
   "categories": ["unknown"],
   "cves": [],
@@ -19,44 +19,83 @@
     {
       "topic": "entry",
       "text": {
-        "ja": "セイコーマートアプリのサーバーへの不正アクセスを確認しました。手法の詳細は非公表です。",
-        "en": "Unauthorized access to the app server was confirmed; the method is withheld."
+        "ja": "第三者がアプリのサーバーを経由して会員情報を保管するサーバーに不正アクセスしました。",
+        "en": "A third party accessed the membership server without authorization through the app server."
       },
       "status": "confirmed",
-      "sourceIds": ["s1"],
-      "locator": "10月5日第四報 / 9月30日第三報"
+      "sourceIds": [
+        "s3"
+      ],
+      "locator": "9月29日のお知らせ 冒頭"
     },
     {
       "topic": "impact",
       "text": {
-        "ja": "閲覧の対象は574,647人分です。第三報の572,022人分から増加しました。9月24日までの退会者は対象外です。",
-        "en": "574,647 people’s data was accessed, revised from 572,022 in the third notice; members withdrawn by September 24 are excluded."
+        "ja": "第三報で公表した閲覧対象は572,022人分でした。第四報では574,647人分に増え、9月24日までに退会した人は対象外と説明しました。",
+        "en": "The third notice reported that data for 572,022 people had been viewed. The fourth revised the scope to 574,647 people, excluding those who had canceled membership by September 24."
       },
       "status": "confirmed",
-      "sourceIds": ["s1"],
-      "locator": "10月5日第四報 / 9月30日第三報"
+      "sourceIds": [
+        "s2",
+        "s1"
+      ],
+      "locator": "第三報「対象アカウント」、第四報「対象となるアカウント」"
     }
   ],
   "timeline": [
     {
+      "date": "2026-09-28",
+      "text": {
+        "ja": "不正アクセスの可能性を把握し、サーバーへの接続を停止しました。",
+        "en": "Seicomart identified possible unauthorized access and cut connections to the server."
+      },
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "date": "2026-09-29",
+      "text": {
+        "ja": "会員情報が漏えいした可能性を公表しました。",
+        "en": "Seicomart disclosed a possible leak of member information."
+      },
+      "sourceIds": [
+        "s3"
+      ]
+    },
+    {
+      "date": "2026-09-30",
+      "text": {
+        "ja": "第三報で個人情報の閲覧を確認したと発表しました。",
+        "en": "Seicomart confirmed that personal information had been viewed."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
       "date": "2026-10-05",
       "text": {
-        "ja": "確認した追加報告の公表日。初報日は未確認です。",
-        "en": "Reviewed follow-up publication date; the first disclosure date remains unknown."
+        "ja": "第四報で対象人数を更新しました。",
+        "en": "The fourth notice revised the number of people affected."
       },
-      "sourceIds": ["s1"]
+      "sourceIds": [
+        "s1"
+      ]
     }
   ],
   "reportedActions": [
     {
       "topic": "response",
       "text": {
-        "ja": "対象の有無を全会員へ通知し、アプリ・Webでの会員情報閲覧・変更などの機能を終了します。",
-        "en": "Members were notified of exposure status; online account-viewing and modification functions are being discontinued."
+        "ja": "同社はアプリ会員への個別通知を開始し、アプリとWebで会員情報の閲覧や変更などの機能を終了すると発表しました。",
+        "en": "Seicomart announced the start of member notifications and plans to discontinue online viewing and editing of member details."
       },
       "status": "confirmed",
-      "sourceIds": ["s1", "s2"],
-      "locator": "10月5日第四報 / 9月30日第三報"
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "第四報 通知と機能終了の案内"
     }
   ],
   "prevention": {
@@ -65,7 +104,10 @@
       "ja": "侵入方法や修正の提供時期が分からず、防げたかは判断できません。関連ルールで権限、取得ログ、保存期限と稼働設定を点検します。",
       "en": "Undisclosed entry or patch timing prevents an avoidability assessment. Inspect privileges, retrieval logs, retention and deployed configuration using the linked rules."
     },
-    "sourceIds": ["s1"]
+    "sourceIds": [
+      "s2",
+      "s3"
+    ]
   },
   "ai": {
     "status": "unknown",
@@ -76,28 +118,37 @@
   },
   "unknowns": [
     {
-      "ja": "最初の公表日は一次資料で未確認です。詳細な侵入手法は開示を控えると説明しています。",
-      "en": "The first disclosure date remains unverified. The company explicitly withholds the intrusion method."
+      "ja": "第三報では侵入方法の詳細を公表していません。最初の侵入日時は不明です。",
+      "en": "The third notice withheld details of the intrusion method. The initial access time remains unknown."
     }
   ],
   "sources": [
     {
       "id": "s1",
-      "title": "セイコーマート：事故に関する公表資料",
+      "title": "「セイコーマートアプリ」への不正アクセスによる個人情報の閲覧に関するお詫びとお知らせ（第四報）",
       "url": "https://www.seicomart.co.jp/images/top/pdf/202610051430.pdf",
       "publisher": "セイコーマート",
       "kind": "organization",
-      "publishedAt": null,
-      "reviewedAt": "2026-10-09"
+      "publishedAt": "2026-10-05",
+      "reviewedAt": "2026-12-21"
     },
     {
       "id": "s2",
-      "title": "セイコーマート：事故に関する公表資料",
+      "title": "「セイコーマートアプリ」への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ（第三報）",
       "url": "https://www.secoma.co.jp/info/pdf/202609301908.pdf",
       "publisher": "セイコーマート",
       "kind": "organization",
-      "publishedAt": null,
-      "reviewedAt": "2026-10-09"
+      "publishedAt": "2026-09-30",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "id": "s3",
+      "title": "「セイコーマートアプリ」への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ",
+      "url": "https://online.seicomart.co.jp/delivery/cms/preview.php?pre_no=119",
+      "publisher": "セイコーマート",
+      "kind": "organization",
+      "publishedAt": "2026-09-29",
+      "reviewedAt": "2026-12-21"
     }
   ],
   "ruleIds": ["SEC-008", "SEC-009", "SEC-012", "SEC-014"]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.2.0",
-  "version": "0.15.0",
-  "updatedAt": "2026-12-14",
+  "version": "0.16.0",
+  "updatedAt": "2026-12-21",
   "title": {
     "ja": "Security Knowledge — 事故から点検へ",
     "en": "Security Knowledge — From incidents to checks"
@@ -10,8 +10,8 @@
   "repositoryPath": "",
   "license": "MIT",
   "coverage": {
-    "ja": "一次資料を確認した国内外169事例と16点検ルールの選定DBです。公表日が2025-12-14〜2026-12-14の146事例、期間外18事例、公表日不明5事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
-    "en": "A curated database of 169 primary-source records and 16 inspection rules: 146 disclosed during 2025-12-14–2026-12-14, 18 outside and 5 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
+    "ja": "一次資料を確認した国内外174事例と16点検ルールの選定DBです。公表日が2025-12-21〜2026-12-21の150事例、期間外20事例、公表日不明4事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
+    "en": "A curated database of 174 primary-source records and 16 inspection rules: 150 disclosed during 2025-12-21–2026-12-21, 20 outside and 4 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
   },
   "incidents": [
     {
@@ -3726,6 +3726,127 @@
         "SEC-004",
         "SEC-005",
         "SEC-007"
+      ]
+    },
+    {
+      "id": "colopl-endpoints-2026",
+      "organization": "コロプラ",
+      "title": {
+        "ja": "コロプラの業務用端末からファイル名の一部が流出",
+        "en": "File names leaked from COLOPL work devices"
+      },
+      "summary": {
+        "ja": "コロプラは、ジョーシスから盗まれた認証情報が一部の業務用端末への不正アクセスに使われたと公表しました。流出したファイル名には従業員の氏名など146件が含まれます。",
+        "en": "COLOPL reported that credentials stolen from Josys were used to access some work devices. Leaked file names included 146 entries containing employee names or similar information."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-12-15",
+      "reviewedAt": "2026-12-21",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "credentials",
+        "endpoint"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "entry",
+          "text": {
+            "ja": "コロプラによると、ジョーシスへの不正アクセスで盗まれた認証情報が使われ、一部の業務用端末で不正なプログラムが実行されました。",
+            "en": "According to COLOPL, credentials stolen in the Josys incident were used to run an unauthorized program on some work devices."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "本文第1段落"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "流出したファイル名の一部に従業員の氏名など146件が含まれます。ファイルの内容とゲーム利用者の情報は流出した情報に含まれません。",
+            "en": "Leaked file names included 146 entries with employee names or similar information. COLOPL reported no disclosure of file contents or game customer information."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "本文第2段落"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-08",
+          "text": {
+            "ja": "コロプラは不正なプログラムの実行を確認しました。",
+            "en": "COLOPL confirmed that an unauthorized program had run."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "text": {
+            "ja": "同社は情報の流出を公表しました。",
+            "en": "COLOPL disclosed the leak."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "コロプラは影響を調査し、該当者に個別に連絡すると発表しました。",
+            "en": "COLOPL investigated the impact and announced plans to contact those affected individually."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "本文第1・2段落"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "外部サービスに登録した認証情報で操作できる端末と権限を確認します。",
+          "en": "Check which devices and privileges are accessible through credentials held by external services."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "最初の不正アクセスの日付、対象端末の台数、重複を除いた人数は不明です。",
+          "en": "The initial access date, number of devices and number of distinct individuals remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "一部の業務用端末への不正アクセスについて",
+          "url": "https://colopl.co.jp/news/other/2026121502.php",
+          "publisher": "コロプラ",
+          "kind": "organization",
+          "publishedAt": "2026-12-15",
+          "reviewedAt": "2026-12-21"
+        }
+      ],
+      "ruleIds": [
+        "SEC-005",
+        "SEC-008"
       ]
     },
     {
@@ -8584,6 +8705,159 @@
       ]
     },
     {
+      "id": "hatena-blog-2026",
+      "organization": "はてな",
+      "title": {
+        "ja": "はてなブログへの不正アクセスで128人のアカウントを悪用",
+        "en": "Intruders used 128 accounts after a Hatena Blog breach"
+      },
+      "summary": {
+        "ja": "はてなは、最大18,835人の通信に関する情報を第三者が読み取ったおそれがあると公表しました。このうち128人のアカウントで、なりすましを確認しました。",
+        "en": "Hatena reported possible exposure of request data for up to 18,835 users. It confirmed impersonation of 128 users within that group."
+      },
+      "occurredAt": "2026-12-06",
+      "disclosedAt": "2026-12-11",
+      "reviewedAt": "2026-12-21",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "implementation",
+        "configuration"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "cause",
+          "text": {
+            "ja": "外部URLの内容を取得する機能に不備がありました。内部の稼働状況ページには処理中の通信情報が表示され、一部のURLにはセッション情報が含まれていました。",
+            "en": "Hatena identified a flaw in the external URL retrieval feature. An internal status page displayed request data, and some URLs contained session information."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "1. 概要、4. 原因"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "通信情報を読み取られたおそれがあるのは最大18,835人で、対象か判定できない4,102人を含みます。このうち128人のアカウントでなりすましを確認しました。",
+            "en": "The estimate of up to 18,835 users includes 4,102 whose exposure could not be determined. Hatena confirmed impersonation of 128 users within that group."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "2. 対象となるユーザー、区分①・②"
+        },
+        {
+          "topic": "scope",
+          "text": {
+            "ja": "従業員用の管理画面で92人の登録情報が閲覧され、検索用データベースから最大2,170人の下書きに関する情報が読み出されました。各区分は重複する場合があります。",
+            "en": "The intruder viewed registration data for 92 users in the staff console and read draft-related data for up to 2,170 users from the search database. The groups may overlap."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "2. 区分③・④、3. (2)・(3)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-06",
+          "text": {
+            "ja": "記録で確認できる最初の不正アクセスがありました。",
+            "en": "Hatena logged the earliest known unauthorized access."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "text": {
+            "ja": "エラー監視で不審な操作を検知しました。",
+            "en": "Error monitoring detected suspicious activity."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-08",
+          "text": {
+            "ja": "該当機能を停止し、修正後に再開しました。",
+            "en": "Hatena suspended the affected feature and restored it after a fix."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": {
+            "ja": "はてなは被害を公表しました。",
+            "en": "Hatena disclosed the breach."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "はてなは12月8日までに79,574人を予防的にログアウトさせ、URLにセッション情報を含める処理を廃止しました。",
+            "en": "By December 8, Hatena had signed out 79,574 users as a precaution and stopped including session data in URLs."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "2. 区分表の注記、8. 再発防止に向けて"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "セッションを一括で失効できるか、内部の管理画面に通信情報が不要に表示されていないかを確認します。",
+          "en": "Check bulk session revocation and whether internal dashboards expose unnecessary request data."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "通信情報を読み取られた正確な人数と、重複を除いた被害人数は不明です。",
+          "en": "The exact number of users whose request data was read and the total number of distinct affected users remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告",
+          "url": "https://hatena-announce.hatenastaff.com/entry/2026/12/11/163000",
+          "publisher": "はてな",
+          "kind": "organization",
+          "publishedAt": "2026-12-11",
+          "reviewedAt": "2026-12-21"
+        }
+      ],
+      "ruleIds": [
+        "SEC-003",
+        "SEC-006"
+      ]
+    },
+    {
       "id": "hiho-mypage-2026",
       "organization": "ハイホー",
       "title": {
@@ -10144,6 +10418,145 @@
         "SEC-008",
         "SEC-009",
         "SEC-012"
+      ]
+    },
+    {
+      "id": "josys-integration-keys-2026",
+      "organization": "ジョーシス",
+      "title": {
+        "ja": "ジョーシスへの不正アクセスで連携用の鍵が流出したおそれ",
+        "en": "Unauthorized access to Josys may have exposed integration keys"
+      },
+      "summary": {
+        "ja": "ジョーシスは、顧客が外部アプリとの連携に使うアクセスキーを第三者が盗んだ可能性があると公表しました。対象の顧客に鍵の無効化と再発行を求めました。",
+        "en": "Josys reported possible theft of customer access keys for external applications. It asked affected customers to revoke and reissue the keys."
+      },
+      "occurredAt": "2026-11-30",
+      "disclosedAt": "2026-12-04",
+      "reviewedAt": "2026-12-21",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "顧客がAPI連携用に登録したアクセスキーを第三者が盗んだ可能性があります。",
+            "en": "A third party may have stolen access keys registered by customers for API integrations."
+          },
+          "status": "inferred",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "冒頭、第2項 取得された可能性のある情報"
+        },
+        {
+          "topic": "scope",
+          "text": {
+            "ja": "ジョーシスは12月4日時点で、OAuth方式の連携とカスタムスクリプトによる連携には影響がないと説明しました。",
+            "en": "As of December 4, Josys reported no impact on OAuth or custom script integrations."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "第2項 取得された可能性のある情報"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-11-30",
+          "text": {
+            "ja": "ジョーシスが確認した不正アクセスの開始日です。",
+            "en": "The documented period of unauthorized access began."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-02",
+          "text": {
+            "ja": "同社が不正アクセスを確認し、調査を始めました。",
+            "en": "Josys detected unauthorized access and began investigating."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-03",
+          "text": {
+            "ja": "同じ経路からのアクセスを遮断しました。",
+            "en": "Josys blocked the access route."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-04",
+          "text": {
+            "ja": "同社は公表し、対象の可能性がある顧客に連絡を始めました。",
+            "en": "Josys disclosed the incident and began contacting potentially affected customers."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "同社は外部からのアクセスを制限し、顧客に連携用の鍵の無効化と再発行、ログの確認を求めました。",
+            "en": "Josys restricted external access and asked customers to revoke and reissue integration keys and review logs."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "第3項 対応状況、第5項 お客様へのご報告とお願い"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "連携先ごとに鍵の管理者を特定し、旧鍵の失効と利用履歴を確認します。",
+          "en": "Identify the owner of each integration key and verify revocation and usage history."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "初期の侵入方法と、顧客全体で盗まれた鍵の総数は不明です。",
+          "en": "The initial access method and the total number of stolen keys across customers remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "当社サービスへの不正アクセスに関するご報告",
+          "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+          "publisher": "ジョーシス",
+          "kind": "organization",
+          "publishedAt": "2026-12-04",
+          "reviewedAt": "2026-12-21"
+        }
+      ],
+      "ruleIds": [
+        "SEC-005"
       ]
     },
     {
@@ -15258,6 +15671,145 @@
       ]
     },
     {
+      "id": "ntt-west-certificates-2026",
+      "organization": "NTT西日本",
+      "title": {
+        "ja": "NTT西日本の証明書発行サービスから9大学の証明書が漏えい",
+        "en": "Certificates from nine universities leaked through NTT West’s issuance service"
+      },
+      "summary": {
+        "ja": "NTT西日本は、証明書発行サービスへの不正アクセスで、9大学の約12万人に関する証明書のPDFが一部漏えいしたと公表しました。",
+        "en": "NTT West confirmed that unauthorized access to its certificate service exposed some certificate PDFs concerning about 120,000 people at nine universities."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-12-11",
+      "reviewedAt": "2026-12-21",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "cause",
+          "text": {
+            "ja": "NTT西日本は、システムの脆弱性を突いた攻撃で不正アクセスがあったと説明しました。",
+            "en": "NTT West attributed the unauthorized access to exploitation of a vulnerability in the service."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s2"
+          ],
+          "locator": "第二報 p.1 第1項 12月14日以降"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "9大学の約12万人に関する証明書のPDFが一部漏えいしました。在学証明書や成績証明書などが含まれます。",
+            "en": "Some certificate PDFs concerning about 120,000 people at nine universities leaked. They included enrollment certificates and transcripts."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s2"
+          ],
+          "locator": "第二報 pp.1–2 第2項 (1)・(3)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-10",
+          "text": {
+            "ja": "不審なアクセスログを発見し、サービスを停止しました。",
+            "en": "NTT West found suspicious log entries and suspended the service."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "date": "2026-12-11",
+          "text": {
+            "ja": "初報で漏えいの可能性を公表しました。",
+            "en": "The first notice reported a possible leak."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "text": {
+            "ja": "第二報で漏えいを確認したと公表しました。",
+            "en": "The second notice confirmed the leak."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "同社はサービスを緊急停止し、調査結果を対象の大学に順次報告しました。",
+            "en": "NTT West suspended the service and reported its findings to affected universities in stages."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s2"
+          ],
+          "locator": "第二報 p.1 第1項"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "証明書を取得した利用者と対象、時刻を記録し、不審な取得を追跡できるか確認します。",
+          "en": "Check whether retrieval logs identify the requester, document and time for each download."
+        },
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "不正アクセスの開始日、具体的な脆弱性、漏えいしたPDFの総数は不明です。",
+          "en": "The initial access date, specific vulnerability and number of leaked PDF files remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "【初報】「証明書発行サービス」への不正アクセスについて",
+          "url": "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf",
+          "publisher": "NTT西日本",
+          "kind": "organization",
+          "publishedAt": "2026-12-11",
+          "reviewedAt": "2026-12-21"
+        },
+        {
+          "id": "s2",
+          "title": "【第二報】「証明書発行サービス」への不正アクセスについて",
+          "url": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+          "publisher": "NTT西日本",
+          "kind": "organization",
+          "publishedAt": "2026-12-17",
+          "reviewedAt": "2026-12-21"
+        }
+      ],
+      "ruleIds": [
+        "SEC-009"
+      ]
+    },
+    {
       "id": "okta-support-2023",
       "title": {
         "ja": "Okta：サポート添付ファイルのセッション情報を悪用",
@@ -15959,6 +16511,167 @@
         "SEC-002",
         "SEC-006",
         "SEC-009"
+      ]
+    },
+    {
+      "id": "onamae-rental-server-2026",
+      "organization": "GMOインターネット",
+      "title": {
+        "ja": "お名前.com レンタルサーバーへの不正アクセスでサービスを停止",
+        "en": "Unauthorized access interrupted Onamae.com web hosting"
+      },
+      "summary": {
+        "ja": "GMOインターネットは不正アクセスを確認し、お名前.com レンタルサーバーを停止しました。環境を再構築し、12月20日に全サーバーを再開しましたが、一部のサイトで不具合が残りました。",
+        "en": "GMO Internet suspended Onamae.com hosting after confirming unauthorized access. It rebuilt the environment and restarted all servers on December 20, but some sites still had problems."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-12-14",
+      "reviewedAt": "2026-12-21",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "entry",
+          "text": {
+            "ja": "一部のWebサーバーで不正アクセスの可能性を検知し、翌日に不正アクセスを確認しました。",
+            "en": "GMO Internet detected signs of possible unauthorized access on some web servers and confirmed the incident the following day."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1",
+            "s2"
+          ],
+          "locator": "12月14日冒頭、12月20日更新「経緯」"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "全サーバーの再開後も一部のサイトでは、設定やカスタマイズに起因する表示や動作の不具合が残りました。復旧に使ったバックアップより後の更新が反映されていない可能性があります。",
+            "en": "Some sites still had display or functional problems after all servers restarted. Updates made after the backup may be missing."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s2"
+          ],
+          "locator": "12月20日16時時点、再開前の確認と利用者向け案内"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-12",
+          "text": {
+            "ja": "不正アクセスの可能性を検知しました。",
+            "en": "The provider detected possible unauthorized access."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-13",
+          "text": {
+            "ja": "不正アクセスを確認し、サービスを停止しました。",
+            "en": "The provider confirmed unauthorized access and suspended service."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "date": "2026-12-14",
+          "text": {
+            "ja": "不正アクセスの可能性を公表し、同日中にメールの送受信を全面再開しました。",
+            "en": "The provider disclosed possible unauthorized access and fully restored mail delivery that day."
+          },
+          "sourceIds": [
+            "s1",
+            "s2"
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "text": {
+            "ja": "Web表示を順次再開しました。",
+            "en": "Web service began to resume in stages."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "text": {
+            "ja": "全サーバーを再開しました。",
+            "en": "The provider finished restarting all servers."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "同社はサーバー環境を再構築し、12月12日午前6時より前に取得したバックアップからデータを復旧しました。",
+            "en": "The provider rebuilt the servers and restored data from backups taken before 06:00 on December 12."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s2"
+          ],
+          "locator": "12月20日更新「環境の再構築」「データの復旧」"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "バックアップの取得時刻と復旧できる範囲を確認し、復元後にサイトの表示と主要な操作を試します。",
+          "en": "Verify the backup time and recovery window, then test pages and key functions after restoration."
+        },
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The disclosures do not establish attacker use of AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "最初の侵入日時、侵入方法、個々のサイトで復元できなかった更新の範囲は不明です。",
+          "en": "The initial access time, entry method and extent of any lost updates on individual sites remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "【重要】[お名前.com レンタルサーバー] サービスの停止に関するお知らせとお詫び",
+          "url": "https://www.onamae.com/news/article/11706/",
+          "publisher": "GMOインターネット",
+          "kind": "organization",
+          "publishedAt": "2026-12-14",
+          "reviewedAt": "2026-12-21"
+        },
+        {
+          "id": "s2",
+          "title": "【重要】[お名前.com レンタルサーバー] 不正アクセスとサービスの再開のお知らせ（2026年12月20日 15時30分より再開）",
+          "url": "https://www.onamae.com/news/article/11718/",
+          "publisher": "GMOインターネット",
+          "kind": "organization",
+          "publishedAt": "2026-12-17",
+          "reviewedAt": "2026-12-21"
+        }
+      ],
+      "ruleIds": [
+        "SEC-013"
       ]
     },
     {
@@ -18698,12 +19411,12 @@
         "en": "セイコーマート: unauthorized access and impact"
       },
       "summary": {
-        "ja": "セイコーマートアプリのサーバーへの不正アクセスを確認しました。手法の詳細は非公表です。 閲覧の対象は574,647人分です。第三報の572,022人分から増加しました。9月24日までの退会者は対象外です。",
-        "en": "Unauthorized access to the app server was confirmed; the method is withheld. 574,647 people’s data was accessed, revised from 572,022 in the third notice; members withdrawn by September 24 are excluded."
+        "ja": "セイコーマートは9月29日にアプリを経由した不正アクセスを公表しました。個人情報を閲覧された対象は、第三報の572,022人から第四報の574,647人に増えました。",
+        "en": "Seicomart disclosed unauthorized access via its app server on September 29. The fourth notice revised the number of people whose information was viewed from 572,022 to 574,647."
       },
       "occurredAt": null,
-      "disclosedAt": null,
-      "reviewedAt": "2026-10-09",
+      "disclosedAt": "2026-09-29",
+      "reviewedAt": "2026-12-21",
       "outcome": "confirmed-breach",
       "categories": [
         "unknown"
@@ -18713,34 +19426,65 @@
         {
           "topic": "entry",
           "text": {
-            "ja": "セイコーマートアプリのサーバーへの不正アクセスを確認しました。手法の詳細は非公表です。",
-            "en": "Unauthorized access to the app server was confirmed; the method is withheld."
+            "ja": "第三者がアプリのサーバーを経由して会員情報を保管するサーバーに不正アクセスしました。",
+            "en": "A third party accessed the membership server without authorization through the app server."
           },
           "status": "confirmed",
           "sourceIds": [
-            "s1"
+            "s3"
           ],
-          "locator": "10月5日第四報 / 9月30日第三報"
+          "locator": "9月29日のお知らせ 冒頭"
         },
         {
           "topic": "impact",
           "text": {
-            "ja": "閲覧の対象は574,647人分です。第三報の572,022人分から増加しました。9月24日までの退会者は対象外です。",
-            "en": "574,647 people’s data was accessed, revised from 572,022 in the third notice; members withdrawn by September 24 are excluded."
+            "ja": "第三報で公表した閲覧対象は572,022人分でした。第四報では574,647人分に増え、9月24日までに退会した人は対象外と説明しました。",
+            "en": "The third notice reported that data for 572,022 people had been viewed. The fourth revised the scope to 574,647 people, excluding those who had canceled membership by September 24."
           },
           "status": "confirmed",
           "sourceIds": [
+            "s2",
             "s1"
           ],
-          "locator": "10月5日第四報 / 9月30日第三報"
+          "locator": "第三報「対象アカウント」、第四報「対象となるアカウント」"
         }
       ],
       "timeline": [
         {
+          "date": "2026-09-28",
+          "text": {
+            "ja": "不正アクセスの可能性を把握し、サーバーへの接続を停止しました。",
+            "en": "Seicomart identified possible unauthorized access and cut connections to the server."
+          },
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "date": "2026-09-29",
+          "text": {
+            "ja": "会員情報が漏えいした可能性を公表しました。",
+            "en": "Seicomart disclosed a possible leak of member information."
+          },
+          "sourceIds": [
+            "s3"
+          ]
+        },
+        {
+          "date": "2026-09-30",
+          "text": {
+            "ja": "第三報で個人情報の閲覧を確認したと発表しました。",
+            "en": "Seicomart confirmed that personal information had been viewed."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        },
+        {
           "date": "2026-10-05",
           "text": {
-            "ja": "確認した追加報告の公表日。初報日は未確認です。",
-            "en": "Reviewed follow-up publication date; the first disclosure date remains unknown."
+            "ja": "第四報で対象人数を更新しました。",
+            "en": "The fourth notice revised the number of people affected."
           },
           "sourceIds": [
             "s1"
@@ -18751,15 +19495,14 @@
         {
           "topic": "response",
           "text": {
-            "ja": "対象の有無を全会員へ通知し、アプリ・Webでの会員情報閲覧・変更などの機能を終了します。",
-            "en": "Members were notified of exposure status; online account-viewing and modification functions are being discontinued."
+            "ja": "同社はアプリ会員への個別通知を開始し、アプリとWebで会員情報の閲覧や変更などの機能を終了すると発表しました。",
+            "en": "Seicomart announced the start of member notifications and plans to discontinue online viewing and editing of member details."
           },
           "status": "confirmed",
           "sourceIds": [
-            "s1",
-            "s2"
+            "s1"
           ],
-          "locator": "10月5日第四報 / 9月30日第三報"
+          "locator": "第四報 通知と機能終了の案内"
         }
       ],
       "prevention": {
@@ -18769,7 +19512,8 @@
           "en": "Undisclosed entry or patch timing prevents an avoidability assessment. Inspect privileges, retrieval logs, retention and deployed configuration using the linked rules."
         },
         "sourceIds": [
-          "s1"
+          "s2",
+          "s3"
         ]
       },
       "ai": {
@@ -18781,28 +19525,37 @@
       },
       "unknowns": [
         {
-          "ja": "最初の公表日は一次資料で未確認です。詳細な侵入手法は開示を控えると説明しています。",
-          "en": "The first disclosure date remains unverified. The company explicitly withholds the intrusion method."
+          "ja": "第三報では侵入方法の詳細を公表していません。最初の侵入日時は不明です。",
+          "en": "The third notice withheld details of the intrusion method. The initial access time remains unknown."
         }
       ],
       "sources": [
         {
           "id": "s1",
-          "title": "セイコーマート：事故に関する公表資料",
+          "title": "「セイコーマートアプリ」への不正アクセスによる個人情報の閲覧に関するお詫びとお知らせ（第四報）",
           "url": "https://www.seicomart.co.jp/images/top/pdf/202610051430.pdf",
           "publisher": "セイコーマート",
           "kind": "organization",
-          "publishedAt": null,
-          "reviewedAt": "2026-10-09"
+          "publishedAt": "2026-10-05",
+          "reviewedAt": "2026-12-21"
         },
         {
           "id": "s2",
-          "title": "セイコーマート：事故に関する公表資料",
+          "title": "「セイコーマートアプリ」への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ（第三報）",
           "url": "https://www.secoma.co.jp/info/pdf/202609301908.pdf",
           "publisher": "セイコーマート",
           "kind": "organization",
-          "publishedAt": null,
-          "reviewedAt": "2026-10-09"
+          "publishedAt": "2026-09-30",
+          "reviewedAt": "2026-12-21"
+        },
+        {
+          "id": "s3",
+          "title": "「セイコーマートアプリ」への不正アクセスによる個人情報流出の可能性に関するお詫びとお知らせ",
+          "url": "https://online.seicomart.co.jp/delivery/cms/preview.php?pre_no=119",
+          "publisher": "セイコーマート",
+          "kind": "organization",
+          "publishedAt": "2026-09-29",
+          "reviewedAt": "2026-12-21"
         }
       ],
       "ruleIds": [
@@ -22954,8 +23707,8 @@
     },
     {
       "id": "SEC-003",
-      "version": "1.1.1",
-      "updatedAt": "2026-11-30",
+      "version": "1.1.2",
+      "updatedAt": "2026-12-21",
       "title": {
         "ja": "端末とセッションの失効経路を確認する",
         "en": "Inspect endpoints and session revocation"
@@ -23020,6 +23773,7 @@
         "cota-2026",
         "expo-subcontractor-mail-2026",
         "fujita-personal-pc-scam-2026",
+        "hatena-blog-2026",
         "ichimasa-mail-2026",
         "ieej-mail-2026",
         "jst-mail-2026",
@@ -23130,8 +23884,8 @@
     },
     {
       "id": "SEC-005",
-      "version": "1.1.3",
-      "updatedAt": "2026-12-14",
+      "version": "1.1.4",
+      "updatedAt": "2026-12-21",
       "title": {
         "ja": "更新対象の資格情報と旧鍵の失効を照合する",
         "en": "Reconcile credential inventory and revocation"
@@ -23214,6 +23968,7 @@
         "cloudflare-thanksgiving-2023",
         "cmic-ra-connect-2026",
         "codecov-2021",
+        "colopl-endpoints-2026",
         "commune-2026",
         "coop-yamaguchi-2026",
         "corona-cloud-2026",
@@ -23236,6 +23991,7 @@
         "inkrevolution-payment-2025",
         "innovation-github-2026",
         "jogmec-directory-2026",
+        "josys-integration-keys-2026",
         "jst-mail-2026",
         "k9natural-2026",
         "kddi-isp-2026",
@@ -23288,8 +24044,8 @@
     },
     {
       "id": "SEC-006",
-      "version": "1.1.3",
-      "updatedAt": "2026-11-30",
+      "version": "1.1.4",
+      "updatedAt": "2026-12-21",
       "title": {
         "ja": "稼働環境の公開範囲を確認する",
         "en": "Inspect deployed exposure boundaries"
@@ -23372,6 +24128,7 @@
         "goqsystem-order-data-2026",
         "gyazo-2026",
         "hana-bank-2026",
+        "hatena-blog-2026",
         "his-thailand-2025",
         "idcf-ransomware-2026",
         "istyle-transfer-exposure-2026",
@@ -23500,8 +24257,8 @@
     },
     {
       "id": "SEC-008",
-      "version": "1.1.2",
-      "updatedAt": "2026-11-30",
+      "version": "1.1.3",
+      "updatedAt": "2026-12-21",
       "title": {
         "ja": "侵害後に広がる管理権限を確認する",
         "en": "Inspect privileges enabling lateral access"
@@ -23578,6 +24335,7 @@
         "circleci-2023",
         "cloudflare-thanksgiving-2023",
         "cmic-ra-connect-2026",
+        "colopl-endpoints-2026",
         "commune-2026",
         "conoha-wing-2026",
         "coop-yamaguchi-2026",
@@ -23678,8 +24436,8 @@
     },
     {
       "id": "SEC-009",
-      "version": "1.2.3",
-      "updatedAt": "2026-12-07",
+      "version": "1.2.4",
+      "updatedAt": "2026-12-21",
       "title": {
         "ja": "取得・管理操作のログが揃っているか確認する",
         "en": "Inspect coverage of access and administration logs"
@@ -23844,6 +24602,7 @@
         "nimoca-2026",
         "nishiyama-2026",
         "nostrum-smartspi-2026",
+        "ntt-west-certificates-2026",
         "okta-support-2023",
         "omic-support-scam-2026",
         "omu-ransomware-2026",
@@ -24248,8 +25007,8 @@
     },
     {
       "id": "SEC-013",
-      "version": "1.1.3",
-      "updatedAt": "2026-12-14",
+      "version": "1.1.4",
+      "updatedAt": "2026-12-21",
       "title": {
         "ja": "隔離手順とバックアップの復元を確認する",
         "en": "Inspect containment and backup restoration"
@@ -24340,6 +25099,7 @@
         "nishiyama-2026",
         "nostrum-smartspi-2026",
         "omu-ransomware-2026",
+        "onamae-rental-server-2026",
         "ryomo-systems-2026",
         "sakura-hosting-2026"
       ],
@@ -24612,5 +25372,5 @@
       "provenance": "editorial-guidance"
     }
   ],
-  "contentHash": "f3d6bd129ae5c8413e71f3318107959467ae7059e649881304749a3c32f50e5e"
+  "contentHash": "3beffc7d4c14201c43b956a1a6928741aad9140da29905de8feb994ce7bdd74b"
 }

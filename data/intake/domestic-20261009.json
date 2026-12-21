@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "id": "domestic-20261009",
   "receivedAt": "2026-10-09",
-  "reviewedAt": "2026-12-14",
+  "reviewedAt": "2026-12-21",
   "year": 2026,
   "yearProvenance": "user-confirmed-2026",
   "originalSourceUrl": null,
@@ -1994,54 +1994,51 @@
         },
         "provenance": "user-supplied-unverified"
       },
-      "status": "catalogued-partial",
-      "reviewedAt": "2026-10-09",
+      "status": "catalogued",
+      "reviewedAt": "2026-12-21",
       "catalogIncidentIds": [
         "seicomart-app-2026"
       ],
       "verified": {
         "summary": {
-          "ja": "セイコーマートアプリのサーバーへの不正アクセスを確認しました。手法の詳細は非公表です。 閲覧の対象は574,647人分です。第三報の572,022人分から増加しました。9月24日までの退会者は対象外です。",
-          "en": "Unauthorized access to the app server was confirmed; the method is withheld. 574,647 people’s data was accessed, revised from 572,022 in the third notice; members withdrawn by September 24 are excluded."
+          "ja": "セイコーマートは9月29日にアプリを経由した不正アクセスを公表しました。個人情報を閲覧された対象は、第三報の572,022人から第四報の574,647人に増えました。",
+          "en": "Seicomart disclosed unauthorized access via its app server on September 29. The fourth notice revised the number of people whose information was viewed from 572,022 to 574,647."
         },
-        "disclosedAt": null,
+        "disclosedAt": "2026-09-29",
         "sourceUrls": [
           "https://www.seicomart.co.jp/images/top/pdf/202610051430.pdf",
-          "https://www.secoma.co.jp/info/pdf/202609301908.pdf"
+          "https://www.secoma.co.jp/info/pdf/202609301908.pdf",
+          "https://online.seicomart.co.jp/delivery/cms/preview.php?pre_no=119"
         ],
         "claims": [
           {
             "topic": "entry",
             "status": "confirmed",
             "text": {
-              "ja": "セイコーマートアプリのサーバーへの不正アクセスを確認しました。手法の詳細は非公表です。",
-              "en": "Unauthorized access to the app server was confirmed; the method is withheld."
+              "ja": "第三者がアプリのサーバーを経由して会員情報を保管するサーバーに不正アクセスしました。",
+              "en": "A third party accessed the membership server without authorization through the app server."
             },
-            "locator": "10月5日第四報 / 9月30日第三報",
+            "locator": "9月29日のお知らせ 冒頭",
             "sourceUrls": [
-              "https://www.seicomart.co.jp/images/top/pdf/202610051430.pdf"
+              "https://online.seicomart.co.jp/delivery/cms/preview.php?pre_no=119"
             ]
           },
           {
             "topic": "impact",
             "status": "confirmed",
             "text": {
-              "ja": "閲覧の対象は574,647人分です。第三報の572,022人分から増加しました。9月24日までの退会者は対象外です。",
-              "en": "574,647 people’s data was accessed, revised from 572,022 in the third notice; members withdrawn by September 24 are excluded."
+              "ja": "第三報で公表した閲覧対象は572,022人分でした。第四報では574,647人分に増え、9月24日までに退会した人は対象外と説明しました。",
+              "en": "The third notice reported that data for 572,022 people had been viewed. The fourth revised the scope to 574,647 people, excluding those who had canceled membership by September 24."
             },
-            "locator": "10月5日第四報 / 9月30日第三報",
+            "locator": "第三報「対象アカウント」、第四報「対象となるアカウント」",
             "sourceUrls": [
+              "https://www.secoma.co.jp/info/pdf/202609301908.pdf",
               "https://www.seicomart.co.jp/images/top/pdf/202610051430.pdf"
             ]
           }
         ]
       },
-      "gaps": [
-        {
-          "ja": "初報日を一次資料で確認できていません。",
-          "en": "The first disclosure date is not established by primary evidence."
-        }
-      ],
+      "gaps": [],
       "discoveryUrls": [
         "https://www.pahoo.org/e-soul/privacy/casestudy/case-023-03.shtm"
       ],
@@ -2051,7 +2048,8 @@
         "https://www.seicomart.co.jp/info/",
         "https://www.seicomart.co.jp/info/?p=2",
         "https://www.seicomart.co.jp/info/pdf/202609290017.pdf",
-        "https://www.seicomart.co.jp/info/pdf/202609291545.pdf"
+        "https://www.seicomart.co.jp/info/pdf/202609291545.pdf",
+        "https://online.seicomart.co.jp/delivery/cms/preview.php?pre_no=119"
       ],
       "retrievalFailures": [
         {
@@ -2065,7 +2063,7 @@
           "reason": "TLS, HTTP or network retrieval failed; no body verification."
         }
       ],
-      "retry": true
+      "retry": false
     },
     {
       "id": "U2026-030",

@@ -1,0 +1,139 @@
+{
+  "id": "ntt-west-certificates-2026",
+  "organization": "NTT西日本",
+  "title": {
+    "ja": "NTT西日本の証明書発行サービスから9大学の証明書が漏えい",
+    "en": "Certificates from nine universities leaked through NTT West’s issuance service"
+  },
+  "summary": {
+    "ja": "NTT西日本は、証明書発行サービスへの不正アクセスで、9大学の約12万人に関する証明書のPDFが一部漏えいしたと公表しました。",
+    "en": "NTT West confirmed that unauthorized access to its certificate service exposed some certificate PDFs concerning about 120,000 people at nine universities."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-12-11",
+  "reviewedAt": "2026-12-21",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "cause",
+      "text": {
+        "ja": "NTT西日本は、システムの脆弱性を突いた攻撃で不正アクセスがあったと説明しました。",
+        "en": "NTT West attributed the unauthorized access to exploitation of a vulnerability in the service."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s2"
+      ],
+      "locator": "第二報 p.1 第1項 12月14日以降"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "9大学の約12万人に関する証明書のPDFが一部漏えいしました。在学証明書や成績証明書などが含まれます。",
+        "en": "Some certificate PDFs concerning about 120,000 people at nine universities leaked. They included enrollment certificates and transcripts."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s2"
+      ],
+      "locator": "第二報 pp.1–2 第2項 (1)・(3)"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-10",
+      "text": {
+        "ja": "不審なアクセスログを発見し、サービスを停止しました。",
+        "en": "NTT West found suspicious log entries and suspended the service."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "text": {
+        "ja": "初報で漏えいの可能性を公表しました。",
+        "en": "The first notice reported a possible leak."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "text": {
+        "ja": "第二報で漏えいを確認したと公表しました。",
+        "en": "The second notice confirmed the leak."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "同社はサービスを緊急停止し、調査結果を対象の大学に順次報告しました。",
+        "en": "NTT West suspended the service and reported its findings to affected universities in stages."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s2"
+      ],
+      "locator": "第二報 p.1 第1項"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "証明書を取得した利用者と対象、時刻を記録し、不審な取得を追跡できるか確認します。",
+      "en": "Check whether retrieval logs identify the requester, document and time for each download."
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The disclosures do not establish attacker use of AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "不正アクセスの開始日、具体的な脆弱性、漏えいしたPDFの総数は不明です。",
+      "en": "The initial access date, specific vulnerability and number of leaked PDF files remain unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "【初報】「証明書発行サービス」への不正アクセスについて",
+      "url": "https://www.ntt-west.co.jp/newscms/news/15628/1.20261211.pdf",
+      "publisher": "NTT西日本",
+      "kind": "organization",
+      "publishedAt": "2026-12-11",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "id": "s2",
+      "title": "【第二報】「証明書発行サービス」への不正アクセスについて",
+      "url": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+      "publisher": "NTT西日本",
+      "kind": "organization",
+      "publishedAt": "2026-12-17",
+      "reviewedAt": "2026-12-21"
+    }
+  ],
+  "ruleIds": [
+    "SEC-009"
+  ]
+}

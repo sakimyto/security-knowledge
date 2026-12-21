@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.2.0",
-  "version": "0.15.0",
-  "updatedAt": "2026-12-14",
+  "version": "0.16.0",
+  "updatedAt": "2026-12-21",
   "title": {
     "ja": "Security Knowledge — 事故から点検へ",
     "en": "Security Knowledge — From incidents to checks"
@@ -10,10 +10,10 @@
   "repositoryPath": "",
   "license": "MIT",
   "coverage": {
-    "ja": "一次資料を確認した国内外169事例と16点検ルールの選定DBです。公表日が2025-12-14〜2026-12-14の146事例、期間外18事例、公表日不明5事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
-    "en": "A curated database of 169 primary-source records and 16 inspection rules: 146 disclosed during 2025-12-14–2026-12-14, 18 outside and 5 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
+    "ja": "一次資料を確認した国内外174事例と16点検ルールの選定DBです。公表日が2025-12-21〜2026-12-21の150事例、期間外20事例、公表日不明4事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
+    "en": "A curated database of 174 primary-source records and 16 inspection rules: 150 disclosed during 2025-12-21–2026-12-21, 20 outside and 4 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
   },
-  "contentHash": "f3d6bd129ae5c8413e71f3318107959467ae7059e649881304749a3c32f50e5e",
+  "contentHash": "3beffc7d4c14201c43b956a1a6928741aad9140da29905de8feb994ce7bdd74b",
   "entries": [
     {
       "kind": "incident",
@@ -144,6 +144,11 @@
       "kind": "incident",
       "id": "codecov-2021",
       "hash": "8eddabe999ec0a13dcb7fa03264b806636affbbbaf6806b6faf99fe164fdb1be"
+    },
+    {
+      "kind": "incident",
+      "id": "colopl-endpoints-2026",
+      "hash": "7a63772820e997cffd0620b67fbccdc0775de970fc44f257338ec22f80ec5f07"
     },
     {
       "kind": "incident",
@@ -332,6 +337,11 @@
     },
     {
       "kind": "incident",
+      "id": "hatena-blog-2026",
+      "hash": "f37cfd99def022aa6ee9fde58d92d34297fcd526dd34dc850918a060226f3c0c"
+    },
+    {
+      "kind": "incident",
       "id": "hiho-mypage-2026",
       "hash": "3c6c37a3081a6965e25b582be577d1164ea9803c5a7f60f8013f04a4b51c061f"
     },
@@ -384,6 +394,11 @@
       "kind": "incident",
       "id": "jogmec-directory-2026",
       "hash": "6ae43cd9737c3f48847260b919a7815a8ddef8ee03a956335ea647da7bcca61d"
+    },
+    {
+      "kind": "incident",
+      "id": "josys-integration-keys-2026",
+      "hash": "2338ebe28bcdf2b0d45fbc00254a40323a23f2694a30489972674202ac5409b8"
     },
     {
       "kind": "incident",
@@ -587,6 +602,11 @@
     },
     {
       "kind": "incident",
+      "id": "ntt-west-certificates-2026",
+      "hash": "83c4494319e981a7791be0ae26ba130723544e261d95025e5d439a4087604627"
+    },
+    {
+      "kind": "incident",
       "id": "okta-support-2023",
       "hash": "ce2a745c071cd0822922d4da150d4c8c22b9b85503b2fc9041c1761718ea25de"
     },
@@ -604,6 +624,11 @@
       "kind": "incident",
       "id": "onamae-desktop-cloud-2026",
       "hash": "b0244225c8e0be46b858ad183ef65f866af30697f35747488054e063e5e615b5"
+    },
+    {
+      "kind": "incident",
+      "id": "onamae-rental-server-2026",
+      "hash": "fb89c394e6cc4e7fea23573871c168f9582d657113964aa8145cd4f21b0139b0"
     },
     {
       "kind": "incident",
@@ -708,7 +733,7 @@
     {
       "kind": "incident",
       "id": "seicomart-app-2026",
-      "hash": "67f8d18b06d61368a719e7c1ee5fa0be978bf32a0cac759445ee942f05968b79"
+      "hash": "ab4ac70f548ab6db2e2a93ae33bd7be7e67efb506e41507dd6b5fbc6792228cb"
     },
     {
       "kind": "incident",
@@ -873,7 +898,7 @@
     {
       "kind": "rule",
       "id": "SEC-003",
-      "hash": "9338917615feb263fe58055ec915a7faab6ae36ead0fec820ef792907397c759"
+      "hash": "9471805bbd45fb205798fa0ec0c81624c02c69be042b208518fb93ded5b3f631"
     },
     {
       "kind": "rule",
@@ -883,12 +908,12 @@
     {
       "kind": "rule",
       "id": "SEC-005",
-      "hash": "f5cbd3ab684629d7d7d630034615b7131e3ec604e63699aad6a71df01b5c73be"
+      "hash": "6a3a5d586303ff981135b0b1756f869a1edb57c4a0f1e5bead5b051e325271ad"
     },
     {
       "kind": "rule",
       "id": "SEC-006",
-      "hash": "e270077e9684c9ee2a9b4cb16663f5fafb29104a7a0a3ae150fb549c79f61e1f"
+      "hash": "ba8479bb723acc667d0c48511a59b036975b8495a63279d90d176545326aa984"
     },
     {
       "kind": "rule",
@@ -898,12 +923,12 @@
     {
       "kind": "rule",
       "id": "SEC-008",
-      "hash": "a5ae93277aee3ac54fa2db4029222e3d1b761d31446e40e736cf126b8de3ff19"
+      "hash": "6d1eedef7c2cf0d1f7586165967a4ace2e9a0b6853eb6ee7d6cdfd7c9c64fdb6"
     },
     {
       "kind": "rule",
       "id": "SEC-009",
-      "hash": "8a5fa80d6ef60a2ed5e8ad422e994491a1b7bbee487fb1ae228f2119f62921b8"
+      "hash": "968d15444a94f5d003dfe1915a5f4af6404520cdc0286f0c69daee0e84c5a9d2"
     },
     {
       "kind": "rule",
@@ -923,7 +948,7 @@
     {
       "kind": "rule",
       "id": "SEC-013",
-      "hash": "2d79130b4da671f7935a2802fa4874fd96d0173ee10fc226b55719560faa4a55"
+      "hash": "564e1d3b5df373711aa2f1a3d9e425c9e4caa07124ca46628649b449762cd304"
     },
     {
       "kind": "rule",

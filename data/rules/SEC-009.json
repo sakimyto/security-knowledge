@@ -1,7 +1,7 @@
 {
   "id": "SEC-009",
-  "version": "1.2.3",
-  "updatedAt": "2026-12-07",
+  "version": "1.2.4",
+  "updatedAt": "2026-12-21",
   "title": {
     "ja": "取得・管理操作のログが揃っているか確認する",
     "en": "Inspect coverage of access and administration logs"
@@ -166,6 +166,7 @@
     "nimoca-2026",
     "nishiyama-2026",
     "nostrum-smartspi-2026",
+    "ntt-west-certificates-2026",
     "okta-support-2023",
     "omic-support-scam-2026",
     "omu-ransomware-2026",
