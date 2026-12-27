@@ -1,7 +1,7 @@
 {
   "id": "SEC-013",
-  "version": "1.1.4",
-  "updatedAt": "2026-12-21",
+  "version": "1.1.5",
+  "updatedAt": "2026-12-28",
   "title": {
     "ja": "隔離手順とバックアップの復元を確認する",
     "en": "Inspect containment and backup restoration"
@@ -72,10 +72,12 @@
   "incidentIds": [
     "arcadia-raiden-2026",
     "askul-2025",
+    "benesse-members-2026",
     "conoha-wing-2026",
     "coop-yamaguchi-2026",
     "cota-2026",
     "dandm-vpn-ransomware-2026",
+    "digital-agency-applications-2026",
     "education-software-dormant-2026",
     "epark-peakmanager-2026",
     "five-foxes-2026",
@@ -94,7 +96,8 @@
     "omu-ransomware-2026",
     "onamae-rental-server-2026",
     "ryomo-systems-2026",
-    "sakura-hosting-2026"
+    "sakura-hosting-2026",
+    "smtb-life-guide-2026"
   ],
   "references": [
     {

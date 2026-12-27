@@ -1,0 +1,97 @@
+{
+  "id": "benesse-members-2026",
+  "organization": "ベネッセコーポレーション",
+  "title": {
+    "ja": "ベネッセが一部会員サイトで不正アクセスを検知",
+    "en": "Benesse detected unauthorized access to some membership sites"
+  },
+  "summary": {
+    "ja": "ベネッセは一部の会員サイトで不正アクセスを検知しました。安全を確かめるため、個人向けと学校向けのデジタルサービスをすべて停止すると発表しました。",
+    "en": "Benesse detected unauthorized access to some membership sites. It announced a precautionary shutdown of all digital services for individuals and schools."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-12-24",
+  "reviewedAt": "2026-12-28",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "entry",
+      "text": {
+        "ja": "同社が不正アクセスを検知したのは一部の会員サイトです。",
+        "en": "Benesse reported detecting unauthorized access to a subset of its membership sites."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "本文第1段落"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-24",
+      "text": {
+        "ja": "ベネッセは不正アクセスを検知し、同日中にサービスの停止を発表しました。",
+        "en": "Benesse detected unauthorized access and announced a shutdown that day."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "同社は安全確認のため、個人向けと学校向けの全デジタルサービスの停止を発表しました。",
+        "en": "Benesse announced it would suspend all digital services for individuals and schools for safety checks."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "本文第2段落"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "影響を調べる間にどのサービスを停止し、何を確認してから再開するかを決めておきます。",
+      "en": "Define which services to suspend during an investigation and what to verify before restoring them."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The notices do not establish whether the attacker used AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "初回の侵入日時、原因、個人情報の漏えいの有無は公表資料から分かりません。",
+      "en": "The notice does not establish when access began, how it happened or whether personal data leaked."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "【重要】弊社デジタルサービスの安全確認のための停止について",
+      "url": "https://company.benesse.co.jp/notice/post.html",
+      "publisher": "ベネッセコーポレーション",
+      "kind": "organization",
+      "publishedAt": "2026-12-24",
+      "reviewedAt": "2026-12-28"
+    }
+  ],
+  "ruleIds": [
+    "SEC-013"
+  ]
+}

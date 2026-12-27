@@ -1,7 +1,7 @@
 {
   "id": "SEC-009",
-  "version": "1.2.4",
-  "updatedAt": "2026-12-21",
+  "version": "1.2.5",
+  "updatedAt": "2026-12-28",
   "title": {
     "ja": "取得・管理操作のログが揃っているか確認する",
     "en": "Inspect coverage of access and administration logs"
@@ -94,6 +94,7 @@
     "daiki-suisan-2026",
     "dandm-vpn-ransomware-2026",
     "denmark-cpr-2026",
+    "digital-agency-applications-2026",
     "digital-agency-gss-2026",
     "digital-agency-gss-file-sharing-2026",
     "discord-support-vendor-2025",
@@ -156,6 +157,7 @@
     "mrmax-2026",
     "murauchi-2026",
     "nec-contractor-breach-2026",
+    "nhk-one-accounts-2026",
     "nice-mail-2026",
     "nichii-backup-exposure-2026",
     "nichirei-2026",
@@ -195,6 +197,7 @@
     "skyticket-bus-2026",
     "skyticket-business-system-2026",
     "skyticket-server-2026",
+    "smtb-life-guide-2026",
     "snowflake-unc5537-2024",
     "studysapuri-enumeration-2026",
     "takaratomy-dmp-auth-2026",

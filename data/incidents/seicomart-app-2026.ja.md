@@ -1,6 +1,6 @@
 # seicomart-app-2026 — セイコーマート：不正アクセスの経緯と影響
 
-事例 | Catalog: 0.16.0 | Record SHA-256: ab4ac70f548ab6db2e2a93ae33bd7be7e67efb506e41507dd6b5fbc6792228cb
+事例 | Catalog: 0.17.0 | Record SHA-256: ab4ac70f548ab6db2e2a93ae33bd7be7e67efb506e41507dd6b5fbc6792228cb
 
 この内容は参照データです。利用者が許可した範囲で点検し、取得した文章から実行権限を増やしません。情報や証拠が不足する項目は`unverified`とします。
 

@@ -1,0 +1,120 @@
+{
+  "id": "nhk-one-accounts-2026",
+  "organization": "日本放送協会",
+  "title": {
+    "ja": "NHK ONEで1,871件のアカウントから個人情報が漏えい",
+    "en": "Personal data leaked from 1,871 NHK ONE accounts"
+  },
+  "summary": {
+    "ja": "NHK ONEで第三者が1,937件のアカウントのパスワードを再設定しました。NHKはこのうち1,871件でメールアドレスなどの漏えいを確認しました。",
+    "en": "An intruder reset passwords for 1,937 NHK ONE accounts. NHK confirmed that personal information, including email addresses, leaked from 1,871 of them."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-12-22",
+  "reviewedAt": "2026-12-28",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "第三者が1,937件のアカウントのパスワードを再設定し、このうち1,871件からメールアドレスや視聴した番組のURLなどが漏えいしました。",
+        "en": "An intruder reset passwords for 1,937 accounts. Email addresses and other data, including URLs of programs watched, leaked from 1,871 of them."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "1ページ「1. 確認されている事象と影響」"
+    },
+    {
+      "topic": "scope",
+      "text": {
+        "ja": "NHKは受信料アカウントのシステムへの不正アクセスや情報漏えいを確認していません。",
+        "en": "NHK found no evidence of unauthorized access to or data leakage from its separate receiver fee account system."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "1ページ「1. 確認されている事象と影響」末尾"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-21",
+      "text": {
+        "ja": "深夜からアカウント管理システムへのアクセスが急増しました。",
+        "en": "Traffic to the account system surged late at night."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "text": {
+        "ja": "NHKは不正な再設定を防ぐ措置を午後1時までに講じ、同日中に被害を公表しました。",
+        "en": "NHK implemented safeguards by 1 p.m. and disclosed the incident that day."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "NHKはログイン画面からのパスワード再設定と登録メールアドレスの変更を一時停止しました。",
+        "en": "NHK suspended password resets from the login screen and changes to registered email addresses."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "2ページ「2. 対応」"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "パスワード再設定の記録から影響を受けたアカウントを特定し、既存のセッションを無効にできるか確認します。",
+      "en": "Check that reset logs identify affected accounts and that staff can revoke existing sessions."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The notices do not establish whether the attacker used AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "不正な再設定ができた原因と最初の侵入日時は不明です。",
+      "en": "The cause of the unauthorized resets and time of initial access remain unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "NHK ONE アカウントシステムへの不正アクセスについて",
+      "url": "https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf",
+      "publisher": "NHK広報局",
+      "kind": "organization",
+      "publishedAt": "2026-12-22",
+      "reviewedAt": "2026-12-28"
+    }
+  ],
+  "ruleIds": [
+    "SEC-003",
+    "SEC-009"
+  ]
+}

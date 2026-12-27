@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogHash": "3beffc7d4c14201c43b956a1a6928741aad9140da29905de8feb994ce7bdd74b",
+  "catalogHash": "ed12c6992f7b2ebb0caec192062a3c1b466a866da30456e695be3dd93f852f5f",
   "environment": "example-project",
   "environmentRevision": "replace-with-actual-environment-revision",
-  "checkedAt": "2026-12-21T00:00:00Z",
+  "checkedAt": "2026-12-28T00:00:00Z",
   "results": [
     {
       "ruleId": "SEC-001",
@@ -27,7 +27,7 @@
     },
     {
       "ruleId": "SEC-003",
-      "ruleHash": "9471805bbd45fb205798fa0ec0c81624c02c69be042b208518fb93ded5b3f631",
+      "ruleHash": "8bc7b829d38f5dcb4ba69a379d57d6083bbb6ce4b0a889c3bf3b419f3228d9a1",
       "assetId": "example-unspecified",
       "status": "unverified",
       "scope": "Example only; no inspection performed",
@@ -87,7 +87,7 @@
     },
     {
       "ruleId": "SEC-009",
-      "ruleHash": "968d15444a94f5d003dfe1915a5f4af6404520cdc0286f0c69daee0e84c5a9d2",
+      "ruleHash": "acbfa08d8cf65ef2b64339b6193b70d24e1c48fcb26fcc2d4193db91c10f54ea",
       "assetId": "example-unspecified",
       "status": "unverified",
       "scope": "Example only; no inspection performed",
@@ -127,7 +127,7 @@
     },
     {
       "ruleId": "SEC-013",
-      "ruleHash": "564e1d3b5df373711aa2f1a3d9e425c9e4caa07124ca46628649b449762cd304",
+      "ruleHash": "ff7de4c22410ed7f91a2e02ba2690e864bf9ce9dd2b3153a0420a07d1626de26",
       "assetId": "example-unspecified",
       "status": "unverified",
       "scope": "Example only; no inspection performed",
