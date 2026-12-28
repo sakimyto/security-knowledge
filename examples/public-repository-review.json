@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
-  "catalogHash": "ed12c6992f7b2ebb0caec192062a3c1b466a866da30456e695be3dd93f852f5f",
+  "catalogHash": "b43b0c7a2e163519bc4bcb4379b024808a44bdfe84c14540cce328f828147f5b",
   "environment": "security-knowledge local proposal; source and generated data only",
   "environmentRevision": "catalog-source-v0.17.0-20261228",
-  "checkedAt": "2026-12-27T23:53:47.964Z",
+  "checkedAt": "2026-12-28T00:00:58.943Z",
   "results": [
     {
       "ruleId": "SEC-001",

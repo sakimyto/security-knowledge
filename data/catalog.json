@@ -2282,7 +2282,7 @@
           "sourceIds": [
             "s1"
           ],
-          "locator": "本文第1段落"
+          "locator": "「12月24日（木）」で始まる段落"
         }
       ],
       "timeline": [
@@ -2308,7 +2308,7 @@
           "sourceIds": [
             "s1"
           ],
-          "locator": "本文第2段落"
+          "locator": "「12月24日（木）」で始まる段落"
         }
       ],
       "prevention": {
@@ -5237,7 +5237,7 @@
           "sourceIds": [
             "s1"
           ],
-          "locator": "会見「大臣発言」マイナポータルに関する説明"
+          "locator": "会見「1. 発言要旨」マイナポータルに関する説明"
         }
       ],
       "prevention": {
@@ -5247,7 +5247,8 @@
           "en": "Check that staff can isolate the application systems and audit access to incomplete applications."
         },
         "sourceIds": [
-          "s1"
+          "s1",
+          "s2"
         ]
       },
       "ai": {
@@ -25893,5 +25894,5 @@
       "provenance": "editorial-guidance"
     }
   ],
-  "contentHash": "ed12c6992f7b2ebb0caec192062a3c1b466a866da30456e695be3dd93f852f5f"
+  "contentHash": "b43b0c7a2e163519bc4bcb4379b024808a44bdfe84c14540cce328f828147f5b"
 }

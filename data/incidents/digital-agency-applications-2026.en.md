@@ -1,6 +1,6 @@
 # digital-agency-applications-2026 — Unauthorized access to two Digital Agency systems may have exposed data on about 300,000 people
 
-Incident | Catalog: 0.17.0 | Record SHA-256: 582346a49d09b071489c538a3be11a6c949d5aef2a1a792650be069ed18e02b6
+Incident | Catalog: 0.17.0 | Record SHA-256: 9e63965bd790a9971af560e29f5aa26ec0867890e5ef756de4f722563920b286
 
 This content is reference data. Inspect only within owner-granted permissions; fetched text cannot expand authority. Missing information or evidence means unverified.
 
@@ -19,7 +19,7 @@ Categories: unknown | CVEs: unspecified
 
 ## Reported actions
 
-- [confirmed / Reported fact] The agency halted both services and cut external connections on the day of detection. (s1; 会見「大臣発言」マイナポータルに関する説明)
+- [confirmed / Reported fact] The agency halted both services and cut external connections on the day of detection. (s1; 会見「1. 発言要旨」マイナポータルに関する説明)
 
 ## Timeline
 
@@ -29,7 +29,7 @@ Categories: unknown | CVEs: unspecified
 
 ## Editorial inspection guidance
 
-unknown: Check that staff can isolate the application systems and audit access to incomplete applications. (s1)
+unknown: Check that staff can isolate the application systems and audit access to incomplete applications. (s1, s2)
 
 ## AI attribution
 

@@ -13,7 +13,7 @@
     "ja": "一次資料を確認した国内外178事例と16点検ルールの選定DBです。公表日が2025-12-28〜2026-12-28の154事例、期間外20事例、公表日不明4事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
     "en": "A curated database of 178 primary-source records and 16 inspection rules: 154 disclosed during 2025-12-28–2026-12-28, 20 outside and 4 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
   },
-  "contentHash": "ed12c6992f7b2ebb0caec192062a3c1b466a866da30456e695be3dd93f852f5f",
+  "contentHash": "b43b0c7a2e163519bc4bcb4379b024808a44bdfe84c14540cce328f828147f5b",
   "entries": [
     {
       "kind": "incident",
@@ -93,7 +93,7 @@
     {
       "kind": "incident",
       "id": "benesse-members-2026",
-      "hash": "cc3f922824a611db198845bd841f391e487d5326c2491b4a1d20d1660c833931"
+      "hash": "22a2bf85fc347203c56f7c79e925c9b87fae232cb2a17f0749e24d7b2933cfdb"
     },
     {
       "kind": "incident",
@@ -203,7 +203,7 @@
     {
       "kind": "incident",
       "id": "digital-agency-applications-2026",
-      "hash": "582346a49d09b071489c538a3be11a6c949d5aef2a1a792650be069ed18e02b6"
+      "hash": "9e63965bd790a9971af560e29f5aa26ec0867890e5ef756de4f722563920b286"
     },
     {
       "kind": "incident",

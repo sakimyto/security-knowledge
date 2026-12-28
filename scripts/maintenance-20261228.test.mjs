@@ -64,3 +64,14 @@ test('Orix Life keeps the supplied unit separate and excludes misdirected email'
   assert.deepEqual(row.catalogIncidentIds, [])
   assert.equal(row.retry, false)
 })
+
+test('source references locate both the response and the affected application data', () => {
+  const agency = incident('digital-agency-applications-2026')
+  assert.match(agency.reportedActions[0].locator, /1\. 発言要旨/)
+  const evidence = agency.prevention.sourceIds.map(id => agency.sources.find(s => s.id === id).url)
+  assert.ok(evidence.includes('https://www.digital.go.jp/press/20261225_01'))
+  const benesse = incident('benesse-members-2026')
+  for (const claim of [...benesse.claims, ...benesse.reportedActions]) {
+    assert.match(claim.locator, /12月24日/)
+  }
+})

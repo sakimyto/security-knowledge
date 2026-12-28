@@ -86,7 +86,7 @@
       "sourceIds": [
         "s1"
       ],
-      "locator": "会見「大臣発言」マイナポータルに関する説明"
+      "locator": "会見「1. 発言要旨」マイナポータルに関する説明"
     }
   ],
   "prevention": {
@@ -96,7 +96,8 @@
       "en": "Check that staff can isolate the application systems and audit access to incomplete applications."
     },
     "sourceIds": [
-      "s1"
+      "s1",
+      "s2"
     ]
   },
   "ai": {

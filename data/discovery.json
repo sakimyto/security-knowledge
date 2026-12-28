@@ -3,7 +3,7 @@
   "schemaVersion": "1.2.0",
   "catalogVersion": "0.17.0",
   "updatedAt": "2026-12-28",
-  "catalogHash": "ed12c6992f7b2ebb0caec192062a3c1b466a866da30456e695be3dd93f852f5f",
+  "catalogHash": "b43b0c7a2e163519bc4bcb4379b024808a44bdfe84c14540cce328f828147f5b",
   "repository": "https://github.com/sakimyto/security-knowledge",
   "locales": [
     "ja",
@@ -14,15 +14,15 @@
       "path": "catalog.json",
       "kind": "catalog",
       "format": "json",
-      "bytes": 1043947,
-      "sha256": "b30c408ce94a93e400269bebe93b0b75b84d86a848afd3a224de393c6a704cf7"
+      "bytes": 1044020,
+      "sha256": "f725a433647c5e7ee242de2a57fa14e635643c899981a6ad6e9650f20d9900a4"
     },
     {
       "path": "index.json",
       "kind": "index",
       "format": "json",
       "bytes": 31346,
-      "sha256": "b84670be8daf79a7fa789cb38f50b8324731e602f8cf50d77066a02ee13f67bc"
+      "sha256": "458973e23f017f1190f08be3d0a6e84e077f4f8d2140a631c8359e1d91b74cb5"
     },
     {
       "path": "intake/domestic-20261009.json",
@@ -92,7 +92,7 @@
       "kind": "example",
       "format": "json",
       "bytes": 6775,
-      "sha256": "c3458556d011d01d7d62249f2ccfb4a1a5009e48975449e3e3970eedb3e072bb"
+      "sha256": "52303db92cc4ea1bea9e084f4b3bfe55f356a5c96bd4eab21677b671479f1c96"
     },
     {
       "path": "decision-tasks.jsonl",
@@ -501,8 +501,8 @@
       "path": "incidents.jsonl",
       "kind": "jsonl",
       "format": "jsonl",
-      "bytes": 735222,
-      "sha256": "8d648d2ba240d052c889c0a1715af9c01782b449b2eb086092925c9d50efab67"
+      "bytes": 735284,
+      "sha256": "f2bdde1e949b12cea36aebe45081d18a8a5d469280c76835c56287e448aeab73"
     },
     {
       "path": "incidents/1password-backend-2026.json",
@@ -853,24 +853,24 @@
       "path": "incidents/benesse-members-2026.json",
       "kind": "incident",
       "format": "json",
-      "bytes": 3307,
-      "sha256": "c063be393d20d144bd31354fdf5bd13bb5baf3274c1d5d5b5cf64fe07af38e83"
+      "bytes": 3361,
+      "sha256": "b0e17c2bf5cac69c44ce451c3f81f468d3bcfa67412e1d3d31768f3881f5f47e"
     },
     {
       "path": "incidents/benesse-members-2026.ja.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "ja",
-      "bytes": 2001,
-      "sha256": "41d695d6ef987065599a0a42b39cc6d4325c5d727b08e45e6724002f9f7c307d"
+      "bytes": 2055,
+      "sha256": "3d6b99b34780634fd19bfd5a13d0eeff0fe15aa06dd274591de018493904dbc9"
     },
     {
       "path": "incidents/benesse-members-2026.en.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "en",
-      "bytes": 1784,
-      "sha256": "9a2bb9b54075d154affef7a29fbfec36a7f44ae96da2b9d622d576f7887f2ae9"
+      "bytes": 1838,
+      "sha256": "f67eae5d7eddb2d57d695fa19aa27e320cfdef993613c6f6e924a6828a831de0"
     },
     {
       "path": "incidents/binance-breach-2026.json",
@@ -1359,24 +1359,24 @@
       "path": "incidents/digital-agency-applications-2026.json",
       "kind": "incident",
       "format": "json",
-      "bytes": 5790,
-      "sha256": "1cfebea6f75f5d0d11c52a1dca5bfd4a0a554c671ec51fb9b814aad4ed32fe2d"
+      "bytes": 5805,
+      "sha256": "49a5ff341ed2ac8c620216da764d3cc9f812f935b04a2dd993a607890860dfd0"
     },
     {
       "path": "incidents/digital-agency-applications-2026.ja.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "ja",
-      "bytes": 3394,
-      "sha256": "a7a1fe2bba7d2425843bfd296cb19843c5945adc68b5557dc649e7f2bf2c4589"
+      "bytes": 3401,
+      "sha256": "b89937da6b5fc48ba19e8078df07a0c6cbdb0bf594cc3175fa3954198ff88909"
     },
     {
       "path": "incidents/digital-agency-applications-2026.en.md",
       "kind": "incident",
       "format": "markdown",
       "locale": "en",
-      "bytes": 3135,
-      "sha256": "eb453a277266b0c283ac4e39e4b7314487e887ba62ac87e8ab365202837a00ae"
+      "bytes": 3142,
+      "sha256": "09f87cea01ee7bd85ed38bc008febea8fb9e7794e24b90c822aa6c547838528e"
     },
     {
       "path": "incidents/digital-agency-gss-2026.json",
@@ -4787,8 +4787,8 @@
       "kind": "full-text",
       "format": "text",
       "locale": "ja",
-      "bytes": 546726,
-      "sha256": "504aba5b793705e99bed95a745592e4536c5163e3edb3079bda82ceb937f8e5a"
+      "bytes": 546787,
+      "sha256": "71166c04dc4173cb74a3dc57c9345a57dee4e37c5b674ee08a394f2c09efa84e"
     },
     {
       "path": "start-here.en.md",
@@ -4803,15 +4803,15 @@
       "kind": "full-text",
       "format": "text",
       "locale": "en",
-      "bytes": 492554,
-      "sha256": "6a781620928beae9f78b72510d70b31a59efeba9bf9dc25820cdd43b24f1014f"
+      "bytes": 492615,
+      "sha256": "164b9f18d3d08e36adc3c98ab75c291a42896de4fbc29eba5ffbab30dee219e7"
     },
     {
       "path": "llms.txt",
       "kind": "entry",
       "format": "text",
       "bytes": 2336,
-      "sha256": "69b857375583a84463dd43d08a2c58305255daaa1ebbc3df7177fc864145c370"
+      "sha256": "b43959a69e8629689aba9b74ad476425dfaae1e40e1df1fdc880ec5e104b6883"
     }
   ],
   "records": [
@@ -5201,7 +5201,7 @@
     {
       "kind": "incident",
       "id": "benesse-members-2026",
-      "hash": "cc3f922824a611db198845bd841f391e487d5326c2491b4a1d20d1660c833931",
+      "hash": "22a2bf85fc347203c56f7c79e925c9b87fae232cb2a17f0749e24d7b2933cfdb",
       "json": "incidents/benesse-members-2026.json",
       "markdown": {
         "ja": "incidents/benesse-members-2026.ja.md",
@@ -5421,7 +5421,7 @@
     {
       "kind": "incident",
       "id": "digital-agency-applications-2026",
-      "hash": "582346a49d09b071489c538a3be11a6c949d5aef2a1a792650be069ed18e02b6",
+      "hash": "9e63965bd790a9971af560e29f5aa26ec0867890e5ef756de4f722563920b286",
       "json": "incidents/digital-agency-applications-2026.json",
       "markdown": {
         "ja": "incidents/digital-agency-applications-2026.ja.md",

@@ -28,7 +28,7 @@
       "sourceIds": [
         "s1"
       ],
-      "locator": "本文第1段落"
+      "locator": "「12月24日（木）」で始まる段落"
     }
   ],
   "timeline": [
@@ -54,7 +54,7 @@
       "sourceIds": [
         "s1"
       ],
-      "locator": "本文第2段落"
+      "locator": "「12月24日（木）」で始まる段落"
     }
   ],
   "prevention": {
