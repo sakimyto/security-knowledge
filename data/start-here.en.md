@@ -1,6 +1,6 @@
 # Using Security Knowledge
 
-Catalog: 0.16.0 | Reviewed: 2026-12-21 | 16 rules / 174 incidents
+Catalog: 0.17.0 | Reviewed: 2026-12-28 | 16 rules / 178 incidents
 
 URL-capable assistants can read this guide and discovery.json. For assistants without browsing, attach or paste this guide and the needed rule Markdown. For limited context, inspect one rule at a time and persist results outside the model.
 

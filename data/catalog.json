@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.2.0",
-  "version": "0.16.0",
-  "updatedAt": "2026-12-21",
+  "version": "0.17.0",
+  "updatedAt": "2026-12-28",
   "title": {
     "ja": "Security Knowledge — 事故から点検へ",
     "en": "Security Knowledge — From incidents to checks"
@@ -10,8 +10,8 @@
   "repositoryPath": "",
   "license": "MIT",
   "coverage": {
-    "ja": "一次資料を確認した国内外174事例と16点検ルールの選定DBです。公表日が2025-12-21〜2026-12-21の150事例、期間外20事例、公表日不明4事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
-    "en": "A curated database of 174 primary-source records and 16 inspection rules: 150 disclosed during 2025-12-21–2026-12-21, 20 outside and 4 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
+    "ja": "一次資料を確認した国内外178事例と16点検ルールの選定DBです。公表日が2025-12-28〜2026-12-28の154事例、期間外20事例、公表日不明4事例を含みます。国内169候補の台帳を別に公開しています。全事故の統計ではありません。6事例に編集者の原因・対策仮説11件を分けて収録しています。",
+    "en": "A curated database of 178 primary-source records and 16 inspection rules: 154 disclosed during 2025-12-28–2026-12-28, 20 outside and 4 with unknown dates. The separate domestic ledger contains 169 candidates. These are not representative incident statistics. Six records retain 11 editorial hypotheses."
   },
   "incidents": [
     {
@@ -2250,6 +2250,103 @@
       ],
       "ruleIds": [
         "SEC-014"
+      ]
+    },
+    {
+      "id": "benesse-members-2026",
+      "organization": "ベネッセコーポレーション",
+      "title": {
+        "ja": "ベネッセが一部会員サイトで不正アクセスを検知",
+        "en": "Benesse detected unauthorized access to some membership sites"
+      },
+      "summary": {
+        "ja": "ベネッセは一部の会員サイトで不正アクセスを検知しました。安全を確かめるため、個人向けと学校向けのデジタルサービスをすべて停止すると発表しました。",
+        "en": "Benesse detected unauthorized access to some membership sites. It announced a precautionary shutdown of all digital services for individuals and schools."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-12-24",
+      "reviewedAt": "2026-12-28",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "entry",
+          "text": {
+            "ja": "同社が不正アクセスを検知したのは一部の会員サイトです。",
+            "en": "Benesse reported detecting unauthorized access to a subset of its membership sites."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "「12月24日（木）」で始まる段落"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-24",
+          "text": {
+            "ja": "ベネッセは不正アクセスを検知し、同日中にサービスの停止を発表しました。",
+            "en": "Benesse detected unauthorized access and announced a shutdown that day."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "同社は安全確認のため、個人向けと学校向けの全デジタルサービスの停止を発表しました。",
+            "en": "Benesse announced it would suspend all digital services for individuals and schools for safety checks."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "「12月24日（木）」で始まる段落"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "影響を調べる間にどのサービスを停止し、何を確認してから再開するかを決めておきます。",
+          "en": "Define which services to suspend during an investigation and what to verify before restoring them."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The notices do not establish whether the attacker used AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "初回の侵入日時、原因、個人情報の漏えいの有無は公表資料から分かりません。",
+          "en": "The notice does not establish when access began, how it happened or whether personal data leaked."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "【重要】弊社デジタルサービスの安全確認のための停止について",
+          "url": "https://company.benesse.co.jp/notice/post.html",
+          "publisher": "ベネッセコーポレーション",
+          "kind": "organization",
+          "publishedAt": "2026-12-24",
+          "reviewedAt": "2026-12-28"
+        }
+      ],
+      "ruleIds": [
+        "SEC-013"
       ]
     },
     {
@@ -5050,6 +5147,155 @@
         "SEC-008",
         "SEC-009",
         "SEC-014"
+      ]
+    },
+    {
+      "id": "digital-agency-applications-2026",
+      "organization": "デジタル庁",
+      "title": {
+        "ja": "デジタル庁の申請用2システムで約30万人の情報が漏えいした可能性",
+        "en": "Unauthorized access to two Digital Agency systems may have exposed data on about 300,000 people"
+      },
+      "summary": {
+        "ja": "デジタル庁は自治体への電子申請と法人設立等ワンストップサービスで不正アクセスを検知しました。申請を途中でやめた人のデータなど、約30万人の情報が漏えいした可能性があります。",
+        "en": "The Digital Agency detected unauthorized access to its municipal application and business incorporation services. Records for about 300,000 people may have leaked, including data from unfinished applications."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-12-22",
+      "reviewedAt": "2026-12-28",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "scope",
+          "text": {
+            "ja": "不正アクセスがあったのは申請用の2システムです。デジタル庁はマイナポータル本体やマイナ保険証の仕組みへの不正アクセスはなかったと説明しています。",
+            "en": "The agency identified two application systems and said the main Mynaportal service and the health insurance card system did not experience unauthorized access."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s3"
+          ],
+          "locator": "FAQ「不正アクセスを受けたのはどのサービスですか」およびマイナ保険証に関する回答"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "漏えいの可能性がある約30万人のうち、マイナンバーは9,000人分、口座番号は11,000人分です。中断した申請のデータなどが含まれます。",
+            "en": "Of about 300,000 people potentially affected, 9,000 may have had their individual numbers exposed and 11,000 their bank account numbers. Some data came from incomplete applications."
+          },
+          "status": "inferred",
+          "sourceIds": [
+            "s2"
+          ],
+          "locator": "「2. 漏えいの可能性が確認された情報」総数と内訳"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-19",
+          "text": {
+            "ja": "デジタル庁は不正アクセスを検知し、外部との通信を遮断しました。",
+            "en": "The agency detected unauthorized access and cut off external communications."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": {
+            "ja": "担当大臣が会見で不正アクセスを公表しました。",
+            "en": "The minister disclosed the incident at a press conference."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-25",
+          "text": {
+            "ja": "デジタル庁が漏えいの可能性がある情報の内訳を公表しました。",
+            "en": "The agency published a breakdown of the potentially exposed data."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "デジタル庁は検知した当日に両システムを停止し、外部との通信を遮断しました。",
+            "en": "The agency halted both services and cut external connections on the day of detection."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "会見「1. 発言要旨」マイナポータルに関する説明"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "申請用のシステムだけを外部から切り離せるか、中断した申請の記録も調査できるかを確認します。",
+          "en": "Check that staff can isolate the application systems and audit access to incomplete applications."
+        },
+        "sourceIds": [
+          "s1",
+          "s2"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The notices do not establish whether the attacker used AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "初回の侵入日時、原因、実際に情報が漏えいした人数は不明です。",
+          "en": "The initial access date, cause and number of people whose data actually leaked remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "古川大臣記者会見（令和8年12月22日）",
+          "url": "https://www.digital.go.jp/speech/minister-261222-01",
+          "publisher": "デジタル庁",
+          "kind": "organization",
+          "publishedAt": "2026-12-22",
+          "reviewedAt": "2026-12-28"
+        },
+        {
+          "id": "s2",
+          "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
+          "url": "https://www.digital.go.jp/press/20261225_01",
+          "publisher": "デジタル庁",
+          "kind": "organization",
+          "publishedAt": "2026-12-25",
+          "reviewedAt": "2026-12-28"
+        },
+        {
+          "id": "s3",
+          "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性についてのFAQ",
+          "url": "https://www.digital.go.jp/press/20261225_01/FAQ",
+          "publisher": "デジタル庁",
+          "kind": "organization",
+          "publishedAt": "2026-12-25",
+          "reviewedAt": "2026-12-28"
+        }
+      ],
+      "ruleIds": [
+        "SEC-009",
+        "SEC-013"
       ]
     },
     {
@@ -14253,6 +14499,126 @@
       ]
     },
     {
+      "id": "nhk-one-accounts-2026",
+      "organization": "日本放送協会",
+      "title": {
+        "ja": "NHK ONEで1,871件のアカウントから個人情報が漏えい",
+        "en": "Personal data leaked from 1,871 NHK ONE accounts"
+      },
+      "summary": {
+        "ja": "NHK ONEで第三者が1,937件のアカウントのパスワードを再設定しました。NHKはこのうち1,871件でメールアドレスなどの漏えいを確認しました。",
+        "en": "An intruder reset passwords for 1,937 NHK ONE accounts. NHK confirmed that personal information, including email addresses, leaked from 1,871 of them."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-12-22",
+      "reviewedAt": "2026-12-28",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "第三者が1,937件のアカウントのパスワードを再設定し、このうち1,871件からメールアドレスや視聴した番組のURLなどが漏えいしました。",
+            "en": "An intruder reset passwords for 1,937 accounts. Email addresses and other data, including URLs of programs watched, leaked from 1,871 of them."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "1ページ「1. 確認されている事象と影響」"
+        },
+        {
+          "topic": "scope",
+          "text": {
+            "ja": "NHKは受信料アカウントのシステムへの不正アクセスや情報漏えいを確認していません。",
+            "en": "NHK found no evidence of unauthorized access to or data leakage from its separate receiver fee account system."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "1ページ「1. 確認されている事象と影響」末尾"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-21",
+          "text": {
+            "ja": "深夜からアカウント管理システムへのアクセスが急増しました。",
+            "en": "Traffic to the account system surged late at night."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "text": {
+            "ja": "NHKは不正な再設定を防ぐ措置を午後1時までに講じ、同日中に被害を公表しました。",
+            "en": "NHK implemented safeguards by 1 p.m. and disclosed the incident that day."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "NHKはログイン画面からのパスワード再設定と登録メールアドレスの変更を一時停止しました。",
+            "en": "NHK suspended password resets from the login screen and changes to registered email addresses."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "2ページ「2. 対応」"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "パスワード再設定の記録から影響を受けたアカウントを特定し、既存のセッションを無効にできるか確認します。",
+          "en": "Check that reset logs identify affected accounts and that staff can revoke existing sessions."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The notices do not establish whether the attacker used AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "不正な再設定ができた原因と最初の侵入日時は不明です。",
+          "en": "The cause of the unauthorized resets and time of initial access remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "NHK ONE アカウントシステムへの不正アクセスについて",
+          "url": "https://www.nhk.or.jp/info/pressrelease/assets/pdf/2026/20261222informationleak.pdf",
+          "publisher": "NHK広報局",
+          "kind": "organization",
+          "publishedAt": "2026-12-22",
+          "reviewedAt": "2026-12-28"
+        }
+      ],
+      "ruleIds": [
+        "SEC-003",
+        "SEC-009"
+      ]
+    },
+    {
       "id": "nhn-techorus-management-2026",
       "organization": "NHN Techorus",
       "title": {
@@ -20328,6 +20694,155 @@
       ]
     },
     {
+      "id": "smtb-life-guide-2026",
+      "organization": "三井住友信託銀行",
+      "title": {
+        "ja": "三井住友信託ライフガイドと関連システムに不正アクセス",
+        "en": "Unauthorized access to Sumitomo Mitsui Trust Bank’s Life Guide and related systems"
+      },
+      "summary": {
+        "ja": "三井住友信託銀行は確定拠出年金や積立貯蓄の情報を扱うシステムで、第三者が情報を閲覧した形跡を確認しました。外部に流出したかどうかは調査中です。",
+        "en": "Sumitomo Mitsui Trust Bank found traces of unauthorized viewing in systems handling pension and savings data. It was investigating whether data left the systems."
+      },
+      "occurredAt": null,
+      "disclosedAt": "2026-12-21",
+      "reviewedAt": "2026-12-28",
+      "outcome": "confirmed-breach",
+      "categories": [
+        "unknown"
+      ],
+      "cves": [],
+      "claims": [
+        {
+          "topic": "entry",
+          "text": {
+            "ja": "銀行は第三者が情報を閲覧した形跡を確認しました。12月21日時点で資産への被害や情報の不正利用は確認していません。",
+            "en": "The bank found traces of unauthorized viewing. As of December 21 it had found no related loss of customer assets or misuse of information."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "「1. 事態の概要」「3. 経緯」"
+        },
+        {
+          "topic": "impact",
+          "text": {
+            "ja": "漏えいの可能性を調べている確定拠出年金の加入者等の情報は約360万件で、うち約21万件は給付金の受給者情報です。積立貯蓄の申込者情報は約17万件で、うち850件は暗証番号も漏えいした可能性があります。",
+            "en": "The bank listed about 3.6 million pension records, including about 210,000 benefit recipient records, and about 170,000 savings applications, including 850 with possible PIN exposure. It was investigating whether any data leaked."
+          },
+          "status": "inferred",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "「2. 漏えいした可能性のある情報」DC、積立貯蓄の対象件数"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-12-18",
+          "text": {
+            "ja": "銀行が不正アクセスを検知し、外部ネットワークとの接続を遮断しました。",
+            "en": "The bank detected unauthorized access and disconnected the service from external networks."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "text": {
+            "ja": "銀行は情報を閲覧した形跡を確認しました。",
+            "en": "The bank found traces of unauthorized viewing."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-21",
+          "text": {
+            "ja": "銀行が情報漏えいの可能性を公表しました。",
+            "en": "The bank reported a possible leak."
+          },
+          "sourceIds": [
+            "s1"
+          ]
+        },
+        {
+          "date": "2026-12-24",
+          "text": {
+            "ja": "銀行はアプリからの接続停止と代替の手続き先を案内しました。",
+            "en": "The bank announced that access through its app was unavailable and explained alternative channels."
+          },
+          "sourceIds": [
+            "s2"
+          ]
+        }
+      ],
+      "reportedActions": [
+        {
+          "topic": "response",
+          "text": {
+            "ja": "銀行はシステムを外部から隔離してサービスを停止し、専門家と調査を始めました。",
+            "en": "The bank isolated the systems, suspended service and began investigating with outside specialists."
+          },
+          "status": "confirmed",
+          "sourceIds": [
+            "s1"
+          ],
+          "locator": "「1. 事態の概要」「3. 経緯」"
+        }
+      ],
+      "prevention": {
+        "classification": "unknown",
+        "assessment": {
+          "ja": "閲覧と外部への転送を記録から区別できるか、影響を受けたシステムを切り離せるか確認します。",
+          "en": "Check whether logs distinguish viewing from external transfers and whether staff can isolate affected systems."
+        },
+        "sourceIds": [
+          "s1"
+        ]
+      },
+      "ai": {
+        "status": "unknown",
+        "assessment": {
+          "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+          "en": "The notices do not establish whether the attacker used AI."
+        }
+      },
+      "unknowns": [
+        {
+          "ja": "初回の侵入日時、原因、外部に流出した情報の有無や件数は不明です。",
+          "en": "The initial access date, cause and extent of any external disclosure remain unknown."
+        }
+      ],
+      "sources": [
+        {
+          "id": "s1",
+          "title": "三井住友信託ライフガイド等への不正アクセスに伴う情報漏えいの可能性について",
+          "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf",
+          "publisher": "三井住友信託銀行",
+          "kind": "organization",
+          "publishedAt": "2026-12-21",
+          "reviewedAt": "2026-12-28"
+        },
+        {
+          "id": "s2",
+          "title": "三井住友信託銀行スマートフォンアプリ「スマートライフデザイナー」から「三井住友信託ライフガイド」へのアクセス停止のお知らせ",
+          "url": "https://www.smtb.jp/business/dc/web/kyoiku/261224_lg.pdf",
+          "publisher": "三井住友信託銀行",
+          "kind": "organization",
+          "publishedAt": "2026-12-24",
+          "reviewedAt": "2026-12-28"
+        }
+      ],
+      "ruleIds": [
+        "SEC-009",
+        "SEC-013"
+      ]
+    },
+    {
       "id": "snowflake-unc5537-2024",
       "title": {
         "ja": "Snowflake顧客：窃取済み認証情報でデータ取得",
@@ -23707,8 +24222,8 @@
     },
     {
       "id": "SEC-003",
-      "version": "1.1.2",
-      "updatedAt": "2026-12-21",
+      "version": "1.1.3",
+      "updatedAt": "2026-12-28",
       "title": {
         "ja": "端末とセッションの失効経路を確認する",
         "en": "Inspect endpoints and session revocation"
@@ -23781,6 +24296,7 @@
         "kyorin-remote-pc-2026",
         "logicvein-2025",
         "medley-atlink-2026",
+        "nhk-one-accounts-2026",
         "nice-mail-2026",
         "nikkei-m365-2026",
         "nikkei-workspace-2026",
@@ -24436,8 +24952,8 @@
     },
     {
       "id": "SEC-009",
-      "version": "1.2.4",
-      "updatedAt": "2026-12-21",
+      "version": "1.2.5",
+      "updatedAt": "2026-12-28",
       "title": {
         "ja": "取得・管理操作のログが揃っているか確認する",
         "en": "Inspect coverage of access and administration logs"
@@ -24530,6 +25046,7 @@
         "daiki-suisan-2026",
         "dandm-vpn-ransomware-2026",
         "denmark-cpr-2026",
+        "digital-agency-applications-2026",
         "digital-agency-gss-2026",
         "digital-agency-gss-file-sharing-2026",
         "discord-support-vendor-2025",
@@ -24592,6 +25109,7 @@
         "mrmax-2026",
         "murauchi-2026",
         "nec-contractor-breach-2026",
+        "nhk-one-accounts-2026",
         "nice-mail-2026",
         "nichii-backup-exposure-2026",
         "nichirei-2026",
@@ -24631,6 +25149,7 @@
         "skyticket-bus-2026",
         "skyticket-business-system-2026",
         "skyticket-server-2026",
+        "smtb-life-guide-2026",
         "snowflake-unc5537-2024",
         "studysapuri-enumeration-2026",
         "takaratomy-dmp-auth-2026",
@@ -25007,8 +25526,8 @@
     },
     {
       "id": "SEC-013",
-      "version": "1.1.4",
-      "updatedAt": "2026-12-21",
+      "version": "1.1.5",
+      "updatedAt": "2026-12-28",
       "title": {
         "ja": "隔離手順とバックアップの復元を確認する",
         "en": "Inspect containment and backup restoration"
@@ -25079,10 +25598,12 @@
       "incidentIds": [
         "arcadia-raiden-2026",
         "askul-2025",
+        "benesse-members-2026",
         "conoha-wing-2026",
         "coop-yamaguchi-2026",
         "cota-2026",
         "dandm-vpn-ransomware-2026",
+        "digital-agency-applications-2026",
         "education-software-dormant-2026",
         "epark-peakmanager-2026",
         "five-foxes-2026",
@@ -25101,7 +25622,8 @@
         "omu-ransomware-2026",
         "onamae-rental-server-2026",
         "ryomo-systems-2026",
-        "sakura-hosting-2026"
+        "sakura-hosting-2026",
+        "smtb-life-guide-2026"
       ],
       "references": [
         {
@@ -25372,5 +25894,5 @@
       "provenance": "editorial-guidance"
     }
   ],
-  "contentHash": "3beffc7d4c14201c43b956a1a6928741aad9140da29905de8feb994ce7bdd74b"
+  "contentHash": "b43b0c7a2e163519bc4bcb4379b024808a44bdfe84c14540cce328f828147f5b"
 }

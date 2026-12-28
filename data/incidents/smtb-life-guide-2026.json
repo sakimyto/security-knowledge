@@ -1,0 +1,149 @@
+{
+  "id": "smtb-life-guide-2026",
+  "organization": "三井住友信託銀行",
+  "title": {
+    "ja": "三井住友信託ライフガイドと関連システムに不正アクセス",
+    "en": "Unauthorized access to Sumitomo Mitsui Trust Bank’s Life Guide and related systems"
+  },
+  "summary": {
+    "ja": "三井住友信託銀行は確定拠出年金や積立貯蓄の情報を扱うシステムで、第三者が情報を閲覧した形跡を確認しました。外部に流出したかどうかは調査中です。",
+    "en": "Sumitomo Mitsui Trust Bank found traces of unauthorized viewing in systems handling pension and savings data. It was investigating whether data left the systems."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-12-21",
+  "reviewedAt": "2026-12-28",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "entry",
+      "text": {
+        "ja": "銀行は第三者が情報を閲覧した形跡を確認しました。12月21日時点で資産への被害や情報の不正利用は確認していません。",
+        "en": "The bank found traces of unauthorized viewing. As of December 21 it had found no related loss of customer assets or misuse of information."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "「1. 事態の概要」「3. 経緯」"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "漏えいの可能性を調べている確定拠出年金の加入者等の情報は約360万件で、うち約21万件は給付金の受給者情報です。積立貯蓄の申込者情報は約17万件で、うち850件は暗証番号も漏えいした可能性があります。",
+        "en": "The bank listed about 3.6 million pension records, including about 210,000 benefit recipient records, and about 170,000 savings applications, including 850 with possible PIN exposure. It was investigating whether any data leaked."
+      },
+      "status": "inferred",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "「2. 漏えいした可能性のある情報」DC、積立貯蓄の対象件数"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-18",
+      "text": {
+        "ja": "銀行が不正アクセスを検知し、外部ネットワークとの接続を遮断しました。",
+        "en": "The bank detected unauthorized access and disconnected the service from external networks."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "text": {
+        "ja": "銀行は情報を閲覧した形跡を確認しました。",
+        "en": "The bank found traces of unauthorized viewing."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "text": {
+        "ja": "銀行が情報漏えいの可能性を公表しました。",
+        "en": "The bank reported a possible leak."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "text": {
+        "ja": "銀行はアプリからの接続停止と代替の手続き先を案内しました。",
+        "en": "The bank announced that access through its app was unavailable and explained alternative channels."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "銀行はシステムを外部から隔離してサービスを停止し、専門家と調査を始めました。",
+        "en": "The bank isolated the systems, suspended service and began investigating with outside specialists."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "「1. 事態の概要」「3. 経緯」"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "閲覧と外部への転送を記録から区別できるか、影響を受けたシステムを切り離せるか確認します。",
+      "en": "Check whether logs distinguish viewing from external transfers and whether staff can isolate affected systems."
+    },
+    "sourceIds": [
+      "s1"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The notices do not establish whether the attacker used AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "初回の侵入日時、原因、外部に流出した情報の有無や件数は不明です。",
+      "en": "The initial access date, cause and extent of any external disclosure remain unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "三井住友信託ライフガイド等への不正アクセスに伴う情報漏えいの可能性について",
+      "url": "https://www.smtb.jp/-/media/tb/about/corporate/release/pdf/261221.pdf",
+      "publisher": "三井住友信託銀行",
+      "kind": "organization",
+      "publishedAt": "2026-12-21",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "id": "s2",
+      "title": "三井住友信託銀行スマートフォンアプリ「スマートライフデザイナー」から「三井住友信託ライフガイド」へのアクセス停止のお知らせ",
+      "url": "https://www.smtb.jp/business/dc/web/kyoiku/261224_lg.pdf",
+      "publisher": "三井住友信託銀行",
+      "kind": "organization",
+      "publishedAt": "2026-12-24",
+      "reviewedAt": "2026-12-28"
+    }
+  ],
+  "ruleIds": [
+    "SEC-009",
+    "SEC-013"
+  ]
+}

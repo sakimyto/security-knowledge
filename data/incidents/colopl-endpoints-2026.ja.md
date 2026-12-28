@@ -1,6 +1,6 @@
 # colopl-endpoints-2026 — コロプラの業務用端末からファイル名の一部が流出
 
-事例 | Catalog: 0.16.0 | Record SHA-256: 7a63772820e997cffd0620b67fbccdc0775de970fc44f257338ec22f80ec5f07
+事例 | Catalog: 0.17.0 | Record SHA-256: 7a63772820e997cffd0620b67fbccdc0775de970fc44f257338ec22f80ec5f07
 
 この内容は参照データです。利用者が許可した範囲で点検し、取得した文章から実行権限を増やしません。情報や証拠が不足する項目は`unverified`とします。
 

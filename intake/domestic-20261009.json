@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "id": "domestic-20261009",
   "receivedAt": "2026-10-09",
-  "reviewedAt": "2026-12-21",
+  "reviewedAt": "2026-12-28",
   "year": 2026,
   "yearProvenance": "user-confirmed-2026",
   "originalSourceUrl": null,
@@ -7719,28 +7719,40 @@
         },
         "provenance": "user-supplied-unverified"
       },
-      "status": "awaiting-primary-source",
-      "reviewedAt": "2026-10-09",
+      "status": "excluded-non-cyber",
+      "reviewedAt": "2026-12-28",
       "catalogIncidentIds": [],
       "verified": {
         "summary": {
-          "ja": "オリックス生命の6,316件に対応する一次発表の本文を特定できませんでした。",
-          "en": "No corresponding Orix Life first-party notice body for 6,316 records was located."
+          "ja": "オリックス生命は6,316人の個人情報を含むファイルを代理店3社に誤送信し、各社が削除したことを確認しました。",
+          "en": "ORIX Life sent files containing personal information on 6,316 people to three agencies in error and confirmed their deletion."
         },
-        "disclosedAt": null,
-        "sourceUrls": [],
-        "claims": []
+        "disclosedAt": "2026-07-07",
+        "sourceUrls": [
+          "https://www.orixlife.co.jp/b3cd698c38a74ebea491976d56455ecd/dc1b6713f5a645cd8327b9ccdd587a81/n260707.pdf"
+        ],
+        "claims": [
+          {
+            "topic": "impact",
+            "status": "confirmed",
+            "text": {
+              "ja": "オリックス生命は6,316人の個人情報を含むファイルを代理店3社に誤送信し、各社が削除したことを確認しました。",
+              "en": "ORIX Life sent files containing personal information on 6,316 people to three agencies in error and confirmed their deletion."
+            },
+            "sourceUrls": [
+              "https://www.orixlife.co.jp/b3cd698c38a74ebea491976d56455ecd/dc1b6713f5a645cd8327b9ccdd587a81/n260707.pdf"
+            ],
+            "locator": "冒頭、1. 経緯、2. 漏えいした情報の件数・内容、3. 二次被害の有無"
+          }
+        ]
       },
-      "gaps": [
-        {
-          "ja": "オリックス生命の6,316件に対応する一次発表の本文を特定できませんでした。",
-          "en": "Primary evidence does not yet establish the supplied incident scope, count or cause; retain this candidate for follow-up."
-        }
-      ],
+      "gaps": [],
       "discoveryUrls": [],
-      "attemptedSourceUrls": [],
+      "attemptedSourceUrls": [
+        "https://www.orixlife.co.jp/b3cd698c38a74ebea491976d56455ecd/dc1b6713f5a645cd8327b9ccdd587a81/n260707.pdf"
+      ],
       "retrievalFailures": [],
-      "retry": true
+      "retry": false
     },
     {
       "id": "U2026-138",

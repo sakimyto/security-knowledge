@@ -1,0 +1,149 @@
+{
+  "id": "digital-agency-applications-2026",
+  "organization": "デジタル庁",
+  "title": {
+    "ja": "デジタル庁の申請用2システムで約30万人の情報が漏えいした可能性",
+    "en": "Unauthorized access to two Digital Agency systems may have exposed data on about 300,000 people"
+  },
+  "summary": {
+    "ja": "デジタル庁は自治体への電子申請と法人設立等ワンストップサービスで不正アクセスを検知しました。申請を途中でやめた人のデータなど、約30万人の情報が漏えいした可能性があります。",
+    "en": "The Digital Agency detected unauthorized access to its municipal application and business incorporation services. Records for about 300,000 people may have leaked, including data from unfinished applications."
+  },
+  "occurredAt": null,
+  "disclosedAt": "2026-12-22",
+  "reviewedAt": "2026-12-28",
+  "outcome": "confirmed-breach",
+  "categories": [
+    "unknown"
+  ],
+  "cves": [],
+  "claims": [
+    {
+      "topic": "scope",
+      "text": {
+        "ja": "不正アクセスがあったのは申請用の2システムです。デジタル庁はマイナポータル本体やマイナ保険証の仕組みへの不正アクセスはなかったと説明しています。",
+        "en": "The agency identified two application systems and said the main Mynaportal service and the health insurance card system did not experience unauthorized access."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s3"
+      ],
+      "locator": "FAQ「不正アクセスを受けたのはどのサービスですか」およびマイナ保険証に関する回答"
+    },
+    {
+      "topic": "impact",
+      "text": {
+        "ja": "漏えいの可能性がある約30万人のうち、マイナンバーは9,000人分、口座番号は11,000人分です。中断した申請のデータなどが含まれます。",
+        "en": "Of about 300,000 people potentially affected, 9,000 may have had their individual numbers exposed and 11,000 their bank account numbers. Some data came from incomplete applications."
+      },
+      "status": "inferred",
+      "sourceIds": [
+        "s2"
+      ],
+      "locator": "「2. 漏えいの可能性が確認された情報」総数と内訳"
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-12-19",
+      "text": {
+        "ja": "デジタル庁は不正アクセスを検知し、外部との通信を遮断しました。",
+        "en": "The agency detected unauthorized access and cut off external communications."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "text": {
+        "ja": "担当大臣が会見で不正アクセスを公表しました。",
+        "en": "The minister disclosed the incident at a press conference."
+      },
+      "sourceIds": [
+        "s1"
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "text": {
+        "ja": "デジタル庁が漏えいの可能性がある情報の内訳を公表しました。",
+        "en": "The agency published a breakdown of the potentially exposed data."
+      },
+      "sourceIds": [
+        "s2"
+      ]
+    }
+  ],
+  "reportedActions": [
+    {
+      "topic": "response",
+      "text": {
+        "ja": "デジタル庁は検知した当日に両システムを停止し、外部との通信を遮断しました。",
+        "en": "The agency halted both services and cut external connections on the day of detection."
+      },
+      "status": "confirmed",
+      "sourceIds": [
+        "s1"
+      ],
+      "locator": "会見「1. 発言要旨」マイナポータルに関する説明"
+    }
+  ],
+  "prevention": {
+    "classification": "unknown",
+    "assessment": {
+      "ja": "申請用のシステムだけを外部から切り離せるか、中断した申請の記録も調査できるかを確認します。",
+      "en": "Check that staff can isolate the application systems and audit access to incomplete applications."
+    },
+    "sourceIds": [
+      "s1",
+      "s2"
+    ]
+  },
+  "ai": {
+    "status": "unknown",
+    "assessment": {
+      "ja": "公表資料からは攻撃者のAI利用を確認できません。",
+      "en": "The notices do not establish whether the attacker used AI."
+    }
+  },
+  "unknowns": [
+    {
+      "ja": "初回の侵入日時、原因、実際に情報が漏えいした人数は不明です。",
+      "en": "The initial access date, cause and number of people whose data actually leaked remain unknown."
+    }
+  ],
+  "sources": [
+    {
+      "id": "s1",
+      "title": "古川大臣記者会見（令和8年12月22日）",
+      "url": "https://www.digital.go.jp/speech/minister-261222-01",
+      "publisher": "デジタル庁",
+      "kind": "organization",
+      "publishedAt": "2026-12-22",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "id": "s2",
+      "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性について",
+      "url": "https://www.digital.go.jp/press/20261225_01",
+      "publisher": "デジタル庁",
+      "kind": "organization",
+      "publishedAt": "2026-12-25",
+      "reviewedAt": "2026-12-28"
+    },
+    {
+      "id": "s3",
+      "title": "マイナポータルを利用した電子申請システム及び法人設立等ワンストップサービスへの不正アクセスによる個人情報の漏えいの可能性についてのFAQ",
+      "url": "https://www.digital.go.jp/press/20261225_01/FAQ",
+      "publisher": "デジタル庁",
+      "kind": "organization",
+      "publishedAt": "2026-12-25",
+      "reviewedAt": "2026-12-28"
+    }
+  ],
+  "ruleIds": [
+    "SEC-009",
+    "SEC-013"
+  ]
+}
